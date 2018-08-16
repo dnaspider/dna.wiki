@@ -13,7 +13,7 @@ ShowSettings:0
 <br>Ignore_A-Z:0
 <br>Ignore_0-9:0
 ## Note:
-se.txt does not auto create and must be created manually.<br> To create se.txt, right click in c:/ root, new folder named dna, and in the dna folder, right click, new, text document named se.txt. <br>Copy values to se.txt, save, then start dnaspider.exe
+se.txt does not auto create and must be created manually. <br>To create se.txt, right click in c:/ root, new folder named dna, and in the dna folder, right click, new, text document named se.txt. <br>Copy values to se.txt, save, then start dnaspider.exe
 ## Explained
 Setting | Value | Description
 --- | --- | ---
@@ -22,10 +22,10 @@ ShowIntro: | 0 | Show intro text when program starts
 ShowStrand: | 0 | Show input keys when pressed
 ShowOuts: | 0 | Show output messages
 CtrlScanOnlyMode: | 1 | If set to true (1), Ignore input unless CtrlKey is pressed. <br>Input must start with &lt;
-CtrlKey: | 163 | Shimmy input (163: RCtrl Key)
+CtrlKey: | 163 | Shimmy input. 163: RCtrl Key. <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">Value list</a></strong>
 StrandLengthMode: | 0 | If true (1), the input can only be StrandLenth's value. <br>Excluding shortcuts that start with &lt;
 StrandLength: | 3 | Value for StrandLenghthMode. <br>Hard coded length of inputs to cycle through
 RepeatKey: | 145 | Press RepeatKey to repeat last ran. <br>145: Scroll lock key
-Frequency: | 150 | Input speed (default 150)
+Frequency: | 150 | Input frequency. Default 150
 Ignore_A-Z: | 0 | Ignore a-z input
 Ignore_0-9: | 0 | Ignore 0-9 input
