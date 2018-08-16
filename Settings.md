@@ -1,4 +1,4 @@
-# dnaspider.exe
+# dnaspider.exe Settings
 ## C:\dna\se.txt
 ShowSettings:0
 <br>ShowIntro:0
