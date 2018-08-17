@@ -3,8 +3,8 @@
 &lt;h-Hello
 <br>&lt;i:&lt;bs&gt;&lt;h-&gt;!
 ## Note
-db.txt does not auto create and must be created manually. 
-<br>To create db.txt, Right click in c:/ drive, new folder named dna, and in the dna folder, right click, new, text document named db.txt.
+Database db.txt does not auto create and must be created manually. 
+<br>To create db.txt, right click in c:/ drive, new folder named dna, and in the dna folder, right click, new, text document named db.txt.
 <br>Each line in db.txt is for its own custom shortcut.
 ## Explained
 Custom Shortcut (input) | Functionality (output) | Description
