@@ -13,7 +13,7 @@ ShowSettings:0
 <br>Ignore_A-Z:0
 <br>Ignore_0-9:0
 ## Note
-se.txt does not auto create and must be created manually. <br>To create se.txt, right click in c:/ root, new folder named dna, and in the dna folder, right click, new, text document named se.txt. <br>Copy values to se.txt, save, then start dnaspider.exe
+Settings se.txt does not auto create and must be created manually. <br>To create se.txt, right click in c:/ root, new folder named dna, and in the dna folder, right click, new, text document named se.txt. <br>Copy values to se.txt, save, then start dnaspider.exe
 ## Explained
 Setting | Value | Description
 --- | --- | ---
