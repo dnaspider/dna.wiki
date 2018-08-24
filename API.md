@@ -15,3 +15,4 @@ Code | Description
 &lt;ps&gt; | Press Print Screen
 &lt;f1&gt; | Press F1 (F1-F12)
 &lt;app:title&gt; | Activate app via title
+&lt;'comments like this&gt; | Comments
