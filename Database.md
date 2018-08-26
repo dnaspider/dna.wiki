@@ -1,7 +1,7 @@
 # dnaspider.exe Database
 ## C:\dna\db.txt example
-&lt;h->Hello
-<br>&lt;i:>&lt;bs&gt;&lt;h-&gt;!
+`<h->Hello`
+<br>`<i:><bs><h->!`
 ## Note
 Database db.txt does not auto create and must be created manually. 
 <br>To create db.txt, right click in c:/ drive, new folder named dna, and in the dna folder, right click, new, text document named db.txt.
