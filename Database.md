@@ -9,5 +9,5 @@ Database db.txt does not auto create and must be created manually.
 ## Explained
 Custom Shortcut (input) | Functionality (output) | Description
 --- | --- | ---
-&lt;h-> | Hello | Basic example: Press ctrl `<`, release, then press `h` to run the proceeding functionality `Hello`. The `-` sign auto backspaces the amount of characters before it and marks the end of custom shortcut. Can also look like this: `<h-Hello` , `<h><bs>Hello` , `<h:<bs>Hello`, or `<h:><bs>Hello`
-&lt;i:> | &lt;bs&gt;&lt;h-&gt;! | Connected example: Press ctrl `<`, release, then press `i` to run the functionality. Functionality starts with a backspace `<bs>` then `<h->` pretty much searches db.txt for a matching `<h->` in the beginning of a line and if found outputs that lines functionality/output and stops running when reaches `!` at the end of line. 
+`<h->` | `Hello` | Basic example: Press ctrl `<`, release, then press `h` to run the proceeding functionality `Hello`. The `-` sign auto backspaces the amount of characters before it and marks the end of custom shortcut. Can also look like this: `<h-Hello` , `<h><bs>Hello` , `<h:<bs>Hello`, or `<h:><bs>Hello`
+`<i:>` | `<bs><h->!` | Connected example: Press ctrl `<`, release, then press `i` to run the functionality. Functionality starts with a backspace `<bs>` then `<h->` pretty much searches db.txt for a matching `<h->` in the beginning of a line and if found outputs that lines functionality/output and stops running when reaches `!` at the end of line. 
