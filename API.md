@@ -2,17 +2,18 @@
 ## API
 Code | Description
 --- | ---
-`<ms:1500>` | Milliseconds sleep
-`<,>` | 150 milliseconds sleep
+`<ms:>` | Milliseconds sleep<br><sub>\<ms:1500> \<sleep:1500>
+`<,>` | 150 milliseconds sleep<br><sub>🐱‍👤 \<,*7><br>Press esc to stop
 `<xy:0-0>` | Move pointer
 `<rp>` | Return pointer
 `<lc><rc><lh><rh><lr><rr>` | left right click hold release
 `<ctrl><shift><alt><win>` | Hold key
-`<ctrl-><shift-><alt-><win->` | Release key
-`<up><right><down><left><delete><esc>`<br>`<bs><home><end><space><tab>` | Press key
+`<ctrl-><shift-><alt-><win->` | Release key<br><sub>\<ctrl>v\<ctrl->
+`<up><right><down><left><delete><esc>` <br>`<bs><home><end><space><tab>` | Press key
 `<bs*2>` | Press twice
 `<menu>` | Press Menu key
 `<ps>` | Press Print Screen
 `<f1>` | Press F1 (F1-F12)
-`<app:title>` | Activate app via title
-`<'comments like this>` | Comments
+`<app:>` | Show and set app to foreground<br><sub>\<app:Untitled - Notepad>
+`<App:>` | Continue if app in foreground
+`<'>` | Comments<br><sub>\<'comments like this>
