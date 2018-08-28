@@ -1,14 +1,14 @@
 # dnaspider.exe
 ## Interface
-Shortcut <br>(user input) | Description
+Keyboard Shortcut | Command
 --- | ---
-`<se` | Press `ctrl` `s` `e`<br>Output settings
-`<db` | Press `ctrl` `d` `b`<br>Output database
-`<xy` | Press `ctrl` `x` `y`<br>Print cursor `xy:0-0>` 
+`<se`<br><sub>`Ctrl` `S` `E` | Output settings
+`<db`<br><sub>`Ctrl` `D` `B` | Output database
+`<odb`<br><sub>`Ctrl` `O` `D` `B` | Open database: C:\dna\db.txt
+`<ose`<br><sub>`Ctrl` `O` `S` `E` | Open settings: C:\dna\se.txt
+`<xy`<br><sub>`Ctrl` `X` `Y` | Print out cursor X, Y coordinates<br>`xy:0-0>`
 `Esc` | Stop
 `Esc + H` | Toggle visibility
-`Ctrl` | Toggle `<`
-`Scroll Lock` | Repeat
-`Pause Break` | Clear
-`<odb` | Press `ctrl` `o` `d` `b`<br>Open database: C:\dna\db.txt
-`<ose` | Press `ctrl` `o` `s` `e`<br>Open settings: C:\dna\se.txt
+`Ctrl` | Toggle `<`<br>CtrlKey: 17
+`Scroll Lock` | Repeat<br>RepeatKey: 145
+`Pause Break` | Clear strand
