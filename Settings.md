@@ -13,8 +13,6 @@
 <br>`Ignore_A-Z:0`
 <br>`Ignore_0-9:0`
 <br>`StartHidden:0`
-## Note
-Settings se.txt does not auto create and must be created manually. <br>To create se.txt, right click in c:/ root, new folder named dna, and in the dna folder, right click, new, text document named se.txt. <br>Copy values to se.txt, save, then start dnaspider.exe
 ## Explained
 Setting | Value | Description
 --- | --- | ---
@@ -31,3 +29,7 @@ Setting | Value | Description
 `Ignore_A-Z:` | `0` | Ignore a-z input
 `Ignore_0-9:` | `0` | Ignore 0-9 input
 `StartHidden:` | `0` | Auto hide program when started
+## 🐱‍👤 Note
+Settings se.txt does not auto create and must be created manually. 
+<br><br>To create se.txt, right click in c:/ root, new folder -> named dna, and in the dna folder, right click, new, text document -> named se.txt.
+<br><br>Copy values to se.txt, save, then start dnaspider.exe
