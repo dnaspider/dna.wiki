@@ -2,12 +2,12 @@
 ## C:\dna\db.txt example
 `<h->Hello`
 <br>`<i:><bs><h->!`
-## Note
-Database db.txt does not auto create and must be created manually. 
-<br>To create db.txt, right click in c:/ drive, new folder named dna, and in the dna folder, right click, new, text document named db.txt.
-<br>Each line in db.txt is for its own custom shortcut.
 ## Explained
-Custom Shortcut (input) | Functionality (output) | Description
+Custom Keyboard Shortcut (input) | Functionality (output) | Description
 --- | --- | ---
-`<h->` | `Hello` | Basic example: Press ctrl `<`, release, then press `h` to run the proceeding functionality `Hello`. The `-` sign auto backspaces the amount of characters before it and marks the end of custom shortcut. Can also look like this: `<h-Hello` , `<h><bs>Hello` , `<h:<bs>Hello`, or `<h:><bs>Hello`
-`<i:>` | `<bs><h->!` | Connected example: Press ctrl `<`, release, then press `i` to run the functionality. Functionality starts with a backspace `<bs>` then `<h->` pretty much searches db.txt for a matching `<h->` in the beginning of a line and if found outputs that lines functionality/output and stops running when reaches `!` at the end of line.<br>Connection syntax `<i:>` or `<i->` 
+`<h->`<br><sub>`Ctrl` `H` | `Hello` | Basic example: Press ctrl `<`, release, then press `h` to run the proceeding functionality `Hello`. The `-` sign auto backspaces the amount of characters before it and marks the end of custom shortcut.<br><br>Can also look like this: `<h-Hello` `<h><bs>Hello` `<h:<bs>Hello` or `<h:><bs>Hello`
+`<i:>`<br><sub>`Ctrl` `I` | `<bs><h->!` | Connected example: Press ctrl `<`, release, then press `i` to run the functionality. Functionality starts with a backspace `<bs>` then `<h->` pretty much searches db.txt for a matching `<h->` in the beginning of a line and if found outputs that lines functionality/output and stops running when reaches `!` at the end of line.<br><br>Connection syntax `<i:>` or `<i->`
+## 🐱‍👤 Note
+Database db.txt does not auto create and must be created manually. 
+<br><br>To create db.txt, right click in c:/ drive, new folder -> named dna, and in the dna folder, right click, new, text document -> named db.txt.
+<br><br>Each line in db.txt is for its own custom shortcut -> functionality.
