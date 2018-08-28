@@ -1,6 +1,5 @@
 # dnaspider.exe
-## API
-Code | Description
+API | Description
 --- | ---
 `<ms:>` | Milliseconds sleep<br><sub>\<ms:1500> \<sleep:1500>
 `<,>` | 150 milliseconds sleep<br><sub>🐱‍👤 \<,*7><br>Press esc to stop
@@ -9,7 +8,7 @@ Code | Description
 `<lc><rc><lh><rh><lr><rr>` | left right click hold release
 `<ctrl><shift><alt><win>` | Hold key
 `<ctrl-><shift-><alt-><win->` | Release key<br><sub>\<ctrl>v\<ctrl->
-`<up><right><down><left><delete><esc>` <br>`<bs><home><end><space><tab>` | Press key
+`<up><right><down><left><delete><esc>` <br>`<bs><home><end><space><tab><enter>` | Press key
 `<bs*2>` | Press twice
 `<menu>` | Press Menu key
 `<ps>` | Press Print Screen
@@ -17,3 +16,4 @@ Code | Description
 `<app:>` | Show and set app to foreground<br><sub>\<app:Untitled - Notepad>
 `<App:>` | Continue if app in foreground
 `<'>` | Comments<br><sub>\<'comments like this>
+`A-Z` `0-9` `~` `[` `]` `\` <br>`;` `'` `,` `.` `/` `-` `=` | Press
