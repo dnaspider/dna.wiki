@@ -9,5 +9,5 @@ Custom Keyboard Shortcut (input) | Functionality (output) | Description
 `<i:>`<br><sub>Ctrl I | `<bs><h->!` | Connected example: Press ctrl `<`, release, then press `i` to run the functionality. Functionality starts with a backspace `<bs>` then `<h->` pretty much searches db.txt for a matching `<h->` in the beginning of a line and if found outputs that lines functionality/output and stops running when reaches `!` at the end of line.<br><br>Connection syntax `<i:>` or `<i->`
 ## 🐱‍👤 Note
 Database db.txt does not auto create and must be created manually. 
-<br><br>To create db.txt, right click in c:/ drive, new folder -> named dna, and in the dna folder, right click, new, text document -> named db.txt.
+<br><br>To create db.txt, right click in c:/ drive, new folder -> named dna, and in the dna folder, right click, new, text document -> named db.txt -> Encoding: ANSI. For UTF-8, save`<h->Hello`to second line in db.txt.
 <br><br>Each line in db.txt is for its own custom shortcut -> functionality.
