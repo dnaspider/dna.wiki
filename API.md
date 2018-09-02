@@ -1,11 +1,16 @@
 # dnaspider.exe
 API | Description
 --- | ---
-`<ms:>` | Milliseconds sleep<br><sub>\<ms:1500> \<sleep:1500></sub>
+`<ms:>` | Milliseconds sleep<br><sub>\<ms:1500> or \<sleep:1500></sub>
 `<,>` | 150 milliseconds sleep<br><sub>🐱‍👤 \<,*7><br>Press esc to stop</sub>
-`<xy:0-0>` | Move pointer
+`<xy:0-0>` | Move pointer<br><sub>\<xy:559-650><br>Press ctrl x y to get pointer coordinates</sub>
 `<rp>` | Return pointer
-`<lc><rc><lh><rh><lr><rr>` | left right click hold release
+`<lc>` | Left click
+`<rc>` | Right click
+`<lh>` | Left hold
+`<rh>` | Right hold
+`<lr>` | Left release
+`<rr>` | Right release
 `<ctrl><shift><alt><win>` | Hold key
 `<ctrl-><shift-><alt-><win->` | Release key<br><sub>\<ctrl>v\<ctrl-></sub>
 `<up><right><down><left><delete><esc>` <br>`<bs><home><end><space><tab><enter>` | Press key
