@@ -16,4 +16,5 @@ API | Description
 `<app:>` | Show and set app to foreground<br><sub>\<app:Untitled - Notepad></sub>
 `<App:>` | Continue if app in foreground
 `<'>` | Comments<br><sub>\<'comments like this></sub>
+`<yesno:>` | Verify message<br><sub>\<yesno:Continue?></sub>
 `A-Z` `0-9` `~` `[` `]` `\` <br>`;` `'` `,` `.` `/` `-` `=` | Press
