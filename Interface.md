@@ -2,9 +2,9 @@
 ## Interface
 Keyboard Shortcut | Command
 --- | ---
-`<se`<br><sub>Ctrl S E | Output settings
 `<db`<br><sub>Ctrl D B | Output database
 `<odb`<br><sub>Ctrl O D B | Open database: C:\dna\db.txt
+`<se`<br><sub>Ctrl S E | Update C:\dna\se.txt if changed and<br>Output settings
 `<ose`<br><sub>Ctrl O S E | Open settings: C:\dna\se.txt
 `<xy`<br><sub>Ctrl X Y | Print out cursor X, Y coordinates<br>`xy:0-0>`
 `Esc` | Stop
