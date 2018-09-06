@@ -24,4 +24,5 @@ API | Description
 `<App:>` | Continue if app in foreground
 `<'>` | Comments<br><sub>\<'comments like this></sub>
 `<yesno:>` | Verify message<br><sub>\<yesno:Continue?></sub>
+`<a:>` | Alt codes, emoji<br><sub>\<a:9201><br></sub>⏱
 `A-Z` `0-9` `~` `[` `]` `\` <br>`;` `'` `,` `.` `/` `-` `=` | Press
