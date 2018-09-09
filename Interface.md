@@ -11,4 +11,4 @@ Keyboard Shortcut | Command
 `Esc + H` | Toggle visibility
 `Ctrl` | Toggle `<`<br>CtrlKey: 17
 `Scroll Lock` | Repeat<br>RepeatKey: 145
-`Pause Break` | Clear strand
+`Pause Break` | Clear strand<br>Pause/Resume
