@@ -11,3 +11,4 @@ Custom Keyboard Shortcut (input) | Functionality (output) | Description
 If database db.txt does not auto create it must be created manually. 
 <br><br>To create db.txt, right click in c:/ drive, new folder -> named dna, and in the dna folder, right click, new, text document -> named db.txt
 <br><br>Each line in db.txt is for its own custom shortcut -> functionality.
+<br><br><strong>[More info](https://github.com/dnaspider/dna/wiki/db.txt)</strong>
