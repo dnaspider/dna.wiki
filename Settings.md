@@ -12,6 +12,19 @@
 <br>`Frequency:150`
 <br>`Ignore_A-Z:0`
 <br>`Ignore_0-9:0`
+<br>`Ignore_F1-F12:1`
+<br>`Ignore_Arrows:1`
+<br>`Ignore_Esc:1`
+<br>`Ignore_Space:0`
+<br>`Ignore_Tab:1`
+<br>`Ignore_Enter:1`
+<br>`Ignore_Caps:1`
+<br>`Ignore_LShift:1`
+<br>`Ignore_RShift:1`
+<br>`Ignore_LAlt:1`
+<br>`Ignore_RAlt:1`
+<br>`Ignore_LCtrl:1`
+<br>`Ignore_RCtrl:1`
 <br>`StartHidden:0`
 ## Explained
 Setting | Value | Description
@@ -28,8 +41,22 @@ Setting | Value | Description
 `Frequency:` | `150` | Input frequency. Default 150
 `Ignore_A-Z:` | `0` | Ignore a-z input
 `Ignore_0-9:` | `0` | Ignore 0-9 input
+`Ignore_F1-F12:` | `1` | Ignore F1-F12 input
+`Ignore_Arrows:` | `1` | Ignore Left Up Right Down input
+`Ignore_Esc:` | `1` | Ignore Escape input
+`Ignore_Space:` | `0` | Ignore Space input
+`Ignore_Tab:` | `1` | Ignore Tab input
+`Ignore_Enter:` | `1` | Ignore Enter input
+`Ignore_Caps:` | `1` | Ignore Caps Lock input
+`Ignore_LShift:` | `1` | Ignore Left Shift input
+`Ignore_RShift:` | `1` | Ignore Right Shift input
+`Ignore_LAlt:` | `1` | Ignore Left Alt input
+`Ignore_RAlt:` | `1` | Ignore Right Alt input
+`Ignore_LCtrl:` | `1` | Ignore Left Ctrl input
+`Ignore_RCtrl:` | `1` | Ignore Right Ctrl input
 `StartHidden:` | `0` | Auto hide program when started
 ## 🐱‍👤 Note
 If settings se.txt does not auto create it must be created manually. 
 <br><br>To create se.txt, right click in c:/ root, new folder -> named dna, and in the dna folder, right click, new, text document -> named se.txt.
 <br><br>Copy values to se.txt, save, then start dnaspider.exe
+<br><br>Press `<se` to update saved settings.
