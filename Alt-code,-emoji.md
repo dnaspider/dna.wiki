@@ -208,4 +208,5 @@ Alt code<br>`<a:>` | [🔎](http://graphemica.com/search?page=3&q=emoji "Search"
 `<a:2796>` | ➖
 `<a:2797>` | ➗
 `<a:2798>` | ➘
-`<a:2799>` | ➙
+`<a:2799>` | ➙a:-1F10>
+a:-1F11>
