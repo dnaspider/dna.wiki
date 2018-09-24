@@ -241,7 +241,6 @@ Alt code<br>`<a:>` | [🔎](http://graphemica.com/search?page=3&q=emoji "Search"
 `<a:-1F39>` | 
 `<a:-1F40>` | 
 `<a:-1F41>` | 
-`<a:-1F42>` | 
 `<a:-1F43>` | 
 `<a:-1F44>` | 
 `<a:-1F45>` | 
@@ -282,3 +281,19 @@ Alt code<br>`<a:>` | [🔎](http://graphemica.com/search?page=3&q=emoji "Search"
 `<a:-1F81>` | 
 `<a:-1F82>` | 
 `<a:-1F83>` | 
+`<a:-1FF0>` | 
+`<a:-1FF1>` | 
+`<a:-1FF2>` | 
+`<a:-1FF3>` | 
+`<a:-1FF4>` | 
+`<a:-1FF5>` | 
+`<a:-1FF6>` | 
+`<a:-1FF7>` | 
+`<a:-1FF8>` | 
+`<a:-1FFA>` | 
+`<a:-1FFB>` | 
+`<a:-1FFC>` | 
+`<a:-1FFD>` | 
+`<a:-1FFE>` | 
+`<a:-1FFF>` | 
+`<a:-1EEA>` | 
