@@ -209,6 +209,8 @@ Alt code<br>`<a:>` | [🔎](http://graphemica.com/search?page=3&q=emoji "Search"
 `<a:2797>` | ➗
 `<a:2798>` | ➘
 `<a:2799>` | ➙
+
+<!--
 `<a:-1F10>` | 
 `<a:-1F11>` | 
 `<a:-1F12>` | 
@@ -297,3 +299,5 @@ Alt code<br>`<a:>` | [🔎](http://graphemica.com/search?page=3&q=emoji "Search"
 `<a:-1FFE>` | 
 `<a:-1FFF>` | 
 `<a:-1EEA>` | 
+
+-->
