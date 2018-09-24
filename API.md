@@ -25,6 +25,6 @@ API | Description
 `<'>` | Comments<br><sub>\<'comments like this></sub>
 `<yesno:>` | Verify message<br><sub>\<yesno:Continue?></sub>
 `<beep>` | Alert sound
-`<a:>` | Alt codes, emoji<br><sub>\<a:9201></sub>[⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
+`<a:>` | Alt codes, emoji<br><sub>\<a:23F1></sub>[⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
 `<speed:>` | Output speed<br><sub>\<speed:150></sub>
 `A-Z` `0-9` `~` `[` `]` `\` <br>`;` `'` `,` `.` `/` `-` `=` | Press
