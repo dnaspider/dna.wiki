@@ -282,12 +282,3 @@ Alt code<br>`<a:>` | [🔎](http://graphemica.com/search?page=3&q=emoji "Search"
 `<a:-1F81>` | 
 `<a:-1F82>` | 
 `<a:-1F83>` | 
-
-
-
-`a:-1F10>` | 
-`a:-1F11>` | 
-`a:-1F12>` | 
-`a:-1F13>` | 
-`a:-1F14>` | 
-`a:-1F15>` | 
