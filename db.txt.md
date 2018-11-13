@@ -34,6 +34,7 @@ Each line in c:\dna\db.txt is for its own custom shortcut
 <br>
 <br>Mode one examples:
 <br>`h:ello`
+<br>`h>ello`
 <br>`h-ello`
 <br>
 <br>Mode two examples:
