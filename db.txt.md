@@ -56,5 +56,27 @@ Each line in c:\dna\db.txt is for its own custom shortcut
 <br>`hello` 
 <br>Press `h` `e` `l` for output `lo` 
 <br>
+<br>Example:
+<br>`hello` 
+<br>Press `h` `e` `l` for output `lo` 
+<br>
+<br>Mode four:
+<br>`CloseCtrlMode: 1` 
+<br>In this mode, scans won't run unless closed. Manually press `ctrl` to close
+<br>`strand: <test` <strong>`>`</strong>
+<br>
+<br>Cheat sheet:
+<br>Input `i` Output `o`
+<br>`i:o` One button shortcut | `strand: i`
+<br>`ii:o` Two button shortcut | `strand: ii`
+<br>`i-o` One button shortcut but auto backspace `i` 
+<br>`i>o` One button shortcut variant
+<br>`i:>o` The `>` is ignored. Same as `i:o`
+<br>`i->o` The `>` is ignored. Same as `i-o`
+<br>Connect:
+<br>`<i:>o` Can also be called with `ctrl` `release ctrl` `i` | `strand: <i`
+<br>`<i->o` Connect variant | `strand: <i`
+<br>`i:o<i:>` Output will be `oo` | `strand: i`
+<br>
 <br>When changing se.txt, press `ctrl` `s` `e` or `<se` for settings to take effect without restarting the program
 
