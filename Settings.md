@@ -7,6 +7,7 @@
 <br>`CtrlScanOnlyMode: 1`
 <br>`CtrlKey: 163`
 <br>`CloseCtrlMode: 1`
+<br>`CloseCtrlModeStrict: 1`
 <br>`StrandLengthMode: 0`
 <br>`StrandLength: 3`
 <br>`RepeatKey: 145`
@@ -38,8 +39,9 @@ Setting | Value | Description
 `ShowOuts:` | `0` | Show output messages
 `CtrlScanOnlyMode:` | `1` | If set to true `1`, Ignore input unless `CtrlKey` is pressed. <br>Input must start with `<`
 `CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> | Press `CtrlKey` to Toggle `<`<br>163: RCtrl key
-`CloseCtrlMode:` | `1` | Press `CtrlKey` to Toggle `<` <strong>`>`</strong><br>Manual
-`StrandLengthMode:` | `0` | If true, the input can only be StrandLenth's value. <br>Excluding shortcuts that start with `<`
+`CloseCtrlMode:` | `1` | Press `CtrlKey` to Toggle `<` <strong>`>`</strong><br>Standard and automatic db scan<br>`i>o` `i:o` `i-o`
+`CloseCtrlModeStrict` | `1` | Strict CloseCtrlMode<br>Will not scan db unless strand is closed<br>`i>o`
+`StrandLengthMode:` | `0` | If true, the input can only be StrandLenths' value. <br>Excluding input that start with `<`
 `StrandLength:` | `3` | Value for StrandLenghthMode. <br>Hard coded length of inputs to cycle through
 `RepeatKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong> | Press RepeatKey to repeat cached shortcut. <br>145: Scroll lock key
 `Frequency:` | `150` | Input frequency<br>Default: 150
