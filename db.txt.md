@@ -1,15 +1,15 @@
 # Database file: C:\dna\db.txt
-Encoding: ANSI
+Save db.txt with <strong>Encoding: ANSI</strong> otherwise will have to leave the first line blank
 <br>
 ## db.txt Examples:
 `h:ello`
 <br>Press `h` in a text area for output (Mode 1) 
 <br>
 <br>`<h->Hello`
-<br>Press `ctrl` `release ctrl` then press `h` (Mode 2)
+<br>Press `ctrl` release then press `h` (Mode 2)
 <br>
 <br>`<i:><bs><h->!`
-<br>Press `ctrl` `release ctrl` then press `i` (Connect)
+<br>Press `ctrl` release then press `i` (Connect)
 
 ## 🐱‍👤 Note
 Each line in c:\dna\db.txt is for its own custom shortcut
@@ -30,7 +30,8 @@ Each line in c:\dna\db.txt is for its own custom shortcut
 <br>To initialize mode two you must press `ctrl` first: `strand: <`
 <br>
 <br>Enable just mode two:
-<br>In se.txt, set `CtrlScanOnlyMode` to true `CtrlScanOnlyMode: 1`
+<br>In se.txt, set to true
+<br>`CtrlScanOnlyMode` `1`
 <br>
 <br>Mode one examples:
 <br>`h:ello`
@@ -42,41 +43,38 @@ Each line in c:\dna\db.txt is for its own custom shortcut
 <br>`<h-ello`
 <br>`<h>ello`
 <br>
-<br>Connectable mode two examples:
+<br>Mode two connect:
 <br>`<h:>ello`
 <br>`<h->ello`
+<br>`<test><h:><h->`
 <br>
-<br>Make the connection examples:
-<br>`test:<h:>`
-<br>`test-<h->`
-<br>
-<br>There is a mode three which is `StrandLengthMode: 1` `CtrlScanOnlyMode: 0` 
+<br>Mode three:
+<br>`StrandLengthMode: 1` `CtrlScanOnlyMode: 0` 
 <br>In this mode there is no mode one `:` or `-` so the shortcut is the first three keys `StrandLength: 3` 
-<br>Example:
-<br>`hello` 
-<br>Press `h` `e` `l` for output `lo` 
-<br>
-<br>Example:
 <br>`hello` 
 <br>Press `h` `e` `l` for output `lo` 
 <br>
 <br>Mode four:
-<br>`CloseCtrlMode: 1` 
-<br>In this mode, scans won't run unless closed. Manually press `ctrl` to close
+<br>`CloseCtrlMode: 1` or
+<br>`CloseCtrlMode: 1` `CloseCtrlModeStrict: 1` 
+<br>Press `ctrl` to manually scan db.txt for shortcut
 <br>`strand: <test` <strong>`>`</strong>
+<br>
+<br>🐱‍👤 Note:
+<br>After changing a setting in <strong>se.txt</strong>, press `ctrl` `s` `e` or `<se` for settings to take effect without restarting program
+<br>`strand: <se`
 <br>
 <br>Cheat sheet:
 <br>Input `i` Output `o`
 <br>`i:o` One button shortcut | `strand: i`
 <br>`ii:o` Two button shortcut | `strand: ii`
-<br>`i-o` One button shortcut but auto backspace `i` 
+<br>`i-o` One button shortcut with auto backspace `i` 
 <br>`i>o` One button shortcut variant
 <br>`i:>o` The `>` is ignored. Same as `i:o`
 <br>`i->o` The `>` is ignored. Same as `i-o`
 <br>Connect:
-<br>`<i:>o` Can also be called with `ctrl` `release ctrl` `i` | `strand: <i`
+<br>`<i:>o` Can also be called with `ctrl` release `ctrl` `i` | `strand: <i`
 <br>`<i->o` Connect variant | `strand: <i`
 <br>`i:o<i:>` Output will be `oo` | `strand: i`
 <br>
-<br>When changing se.txt, press `ctrl` `s` `e` or `<se` for settings to take effect without restarting the program
 
