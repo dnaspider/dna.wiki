@@ -3,10 +3,10 @@
 |&nbsp;[⌨️API](https://github.com/dnaspider/dna/wiki/API)&nbsp;|
 :--:
 
-|&nbsp;[🖥️Database](https://github.com/dnaspider/dna/wiki/Database)&nbsp;|
+|&nbsp;[💾db.txt](https://github.com/dnaspider/dna/wiki/db.txt "Database")&nbsp;|
 :--:
 
-|&nbsp;[💾db.txt](https://github.com/dnaspider/dna/wiki/db.txt "Database")&nbsp;|
+|&nbsp;[🖥️Database](https://github.com/dnaspider/dna/wiki/Database)&nbsp;|
 :--:
 
 |&nbsp;[⚙️Settings](https://github.com/dnaspider/dna/wiki/Settings)&nbsp;|
@@ -14,5 +14,3 @@
 
 |&nbsp;[🖧Interface](https://github.com/dnaspider/dna/wiki/Interface)&nbsp;|
 :--:
-
-<!--| <sup>@dnaspider</sup>&nbsp; <br><br><sub>strand: \<tes</sub><br><sup>strand: \<test</sup><br><br><br><br> |
