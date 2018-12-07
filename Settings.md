@@ -4,6 +4,8 @@
 <br>`ShowIntro: 0`
 <br>`ShowStrand: 1`
 <br>`ShowOuts: 0`
+<br>`OutsTemplate: strand: `
+<br>`Database: C:\dna\db.txt`
 <br>`CtrlScanOnlyMode: 1`
 <br>`CtrlKey: 163`
 <br>`CloseCtrlMode: 1`
@@ -37,6 +39,8 @@ Setting | Value | Description
 `ShowIntro:` | `0` | Show intro text when program starts
 `ShowStrand:` | `0` | Show input keys when pressed
 `ShowOuts:` | `0` | Show output messages
+`OutsTemplate:` | `strand: ` | Static
+`Database:` | `C:\dna\db.txt` | e.g., C:\Users\dnaspider\OneDrive\dna\db.txt
 `CtrlScanOnlyMode:` | `1` | If set to true `1`, Ignore input unless `CtrlKey` is pressed. <br>Input must start with `<`
 `CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> | Press `CtrlKey` to Toggle `<`<br>163: RCtrl key
 `CloseCtrlMode:` | `1` | Press `CtrlKey` to Toggle `<` <strong>`>`</strong><br>Standard and automatic db scan<br>`i>o` `i:o` `i-o`
