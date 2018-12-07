@@ -9,6 +9,7 @@ Keyboard Shortcut | Command
 `<xy`<br><sub>Ctrl X Y | Print out cursor X, Y coordinates<br>`xy:0-0>`
 `Esc` | Stop
 `Esc + H` | Toggle visibility
+`Esc + X` | Exit
 `Ctrl` | Toggle `<`<br>CtrlKey: 17
 `Scroll Lock` | Repeat<br>RepeatKey: 145
 `Pause Break` | Clear strand<br>Pause/Resume
