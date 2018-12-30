@@ -32,6 +32,7 @@
 <br>`StartHidden: 0`
 <br>`ClearStrandAfterStockCtrls: 1`
 <br>`SlightPauseInBetweenConnects: 1`
+<br>`EscCommaAutoBs: 1`
 ## Explained
 Setting | Value | Description
 --- | --- | ---
@@ -67,6 +68,7 @@ Setting | Value | Description
 `StartHidden:` | `0` | Auto hide program when started
 `ClearStrandAfterStockCtrls:` | `1` | Auto clears strand after `se` `db` `<se` `<db`
 `SlightPauseInBetweenConnects:` | `1` | Add 150ms pause in between connects
+`EscCommaAutoBs:` | `1` | Immediately backspace comma when Esc + Comma is pressed
 ## 🐱‍👤 Note
 If settings se.txt does not auto create it must be created manually. 
 <br><br>To create se.txt, right click in c:/ root, new folder -> named dna, and in the dna folder, right click, new, text document -> named <strong>se.txt</strong>
