@@ -10,6 +10,7 @@ Keyboard Shortcut | Command
 `Esc` | Stop
 `Esc + H` | Toggle visibility
 `Esc + X` | Exit
+`Esc + ,` | `<`
 `Ctrl` | Toggle `<`<br>CtrlKey: 17
 `Scroll Lock` | Repeat<br>RepeatKey: 145
 `Pause Break` | Clear strand<br>Pause/Resume
