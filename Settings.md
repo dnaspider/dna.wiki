@@ -28,6 +28,17 @@
 <br>`Ignore_RAlt: 1`
 <br>`Ignore_LCtrl: 1`
 <br>`Ignore_RCtrl: 1`
+<br>`Ignore_GraveAccent: 1`
+<br>`Ignore_Minus: 1`
+<br>`Ignore_Equal: 1`
+<br>`Ignore_LBracket: 1`
+<br>`Ignore_RBracket: 1`
+<br>`Ignore_Backslash: 1`
+<br>`Ignore_Semicolon: 1`
+<br>`Ignore_Quote: 1`
+<br>`Ignore_Comma: 1`
+<br>`Ignore_Period: 1`
+<br>`Ignore_Forwardslash: 1`
 <br>`StartHidden: 0`
 <br>`ClearStrandAfterStockCtrls: 1`
 <br>`SlightPauseInBetweenConnects: 1`
@@ -63,6 +74,17 @@ Setting | Value | Description
 `Ignore_RAlt:` | <a title="true">`1`</a> | Ignore Right Alt input
 `Ignore_LCtrl:` | <a title="true">`1`</a> | Ignore Left Ctrl input
 `Ignore_RCtrl:` | <a title="true">`1`</a> | Ignore Right Ctrl input
+`Ignore_GraveAccent:` | <a title="true">`1`</a> | Ignore ` input
+`Ignore_Minus:` | <a title="true">`1`</a> | Ignore - input
+`Ignore_Equal:` | <a title="true">`1`</a> | Ignore = input
+`Ignore_LBracket:` | <a title="true">`1`</a> | Ignore [ input
+`Ignore_RBracket:` | <a title="true">`1`</a> | Ignore ] input
+`Ignore_Backslash:` | <a title="true">`1`</a> | Ignore \ input
+`Ignore_Semicolon:` | <a title="true">`1`</a> | Ignore ; input
+`Ignore_Quote:` | <a title="true">`1`</a> | Ignore ' input
+`Ignore_Comma:` | <a title="true">`1`</a> | Ignore , input
+`Ignore_Period:` | <a title="true">`1`</a> | Ignore . input
+`Ignore_Forwardslash:` | <a title="true">`1`</a> | Ignore / input
 `StartHidden:` | <a title="false">`0`</a> | Auto hide program when started
 `ClearStrandAfterStockCtrls:` | <a title="true">`1`</a> | Auto clears strand after `se` `db` `<se` `<db`
 `SlightPauseInBetweenConnects:` | <a title="true">`1`</a> | Add 150ms pause in between connects
