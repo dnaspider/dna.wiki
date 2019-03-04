@@ -39,6 +39,8 @@
 <br>`Ignore_Comma: 1`
 <br>`Ignore_Period: 1`
 <br>`Ignore_Forwardslash: 1`
+<br>`Ignore_Menu: 1`
+<br>`Ignore_NumPad: 1`
 <br>`StartHidden: 0`
 <br>`ClearStrandAfterStockCtrls: 1`
 <br>`SlightPauseInBetweenConnects: 1`
@@ -85,6 +87,8 @@ Setting | Value | Description
 `Ignore_Comma:` | <a title="true">`1`</a> | Ignore , input
 `Ignore_Period:` | <a title="true">`1`</a> | Ignore . input
 `Ignore_Forwardslash:` | <a title="true">`1`</a> | Ignore / input
+`Ignore_Menu:` | <a title="true">`1`</a> | Ignore Menu key input
+`Ignore_NumPad:` | <a title="true">`1`</a> | Ignore Number Pad input
 `StartHidden:` | <a title="false">`0`</a> | Auto hide program when started
 `ClearStrandAfterStockCtrls:` | <a title="true">`1`</a> | Auto clears strand after `se` `db` `<se` `<db`
 `SlightPauseInBetweenConnects:` | <a title="true">`1`</a> | Add 150ms pause in between connects
