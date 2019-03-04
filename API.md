@@ -27,4 +27,6 @@ API | Description
 `<beep>` | Alert sound
 `<a:>` | Alt codes, emoji<br><sub>\<a:23F1></sub>[⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
 `<speed:>` | Output speed<br><sub>\<speed:150><br>Reverts to 0 when finished</sub>
+`<+:><-:><*:></:><%:>` | Calc <br><sub>\<+:150>, <+:+150>, <+:-150></sub>
+`<+>` | Clone<br><sub>\<*7>\<+></sub>
 `A-Z` `0-9` `~` `[` `]` `\` <br>`;` `'` `,` `.` `/` `-` `=` | Press
