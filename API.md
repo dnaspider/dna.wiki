@@ -16,9 +16,12 @@ API | Description
 `<ctrl><shift><alt><win>` | Hold key
 `<ctrl-><shift-><alt-><win->` | Release key<br><sub>\<ctrl>v\<ctrl-></sub>
 `<up><right><down><left><delete><esc>` <br>`<bs><home><end><space><tab><enter>` | Press key
-`<bs*2>` | Press twice
+`<up*2>` | Multi Press<br><sub>\<key*#></sub>
 `<menu>` | Press Menu key
-`<ps>` | Press Print Screen
+`<pu>` | Press PG UP/Page Up
+`<pd>` | Press PG DN/Page Down
+`<ins>` | Press Ins/Insert
+`<ps>` | Press PRT SC/Print Screen
 `<f1>` | Press F1 (F1-F12)
 `<app:>` | Show and set app to foreground via title<br><sub>\<app:Untitled - Notepad><br>\<app:New Tab - Google Chrome><br>\<app:translate - google search - google chrome></sub>
 `<App:>` | Continue if app in foreground
