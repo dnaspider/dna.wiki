@@ -12,9 +12,9 @@ Save db.txt with <strong>Encoding: ANSI</strong> otherwise will have to leave th
 <br>Press `ctrl` release then press `i` (Connect)
 
 ## 🐱‍👤 Note
-Each line in c:\dna\db.txt is for its own custom shortcut
+Each line in c:\dna\db.txt is for its own custom shortcut (input)
 <br>`h:` `<h->` `<i:>`
-<br>Followed by its functionality
+<br>Followed by its functionality (output)
 <br>`ello` `Hello` `<bs><h->!`
 <br>
 <br>Keep in mind the setting [`CtrlScanOnlyMode: 0`](https://github.com/dnaspider/dna/wiki/Settings "Settings") has two modes for running shortcuts 
@@ -31,12 +31,12 @@ Each line in c:\dna\db.txt is for its own custom shortcut
 <br>
 <br>Enable just mode two:
 <br>In se.txt, set to true
-<br>`CtrlScanOnlyMode` `1`
+<br>`CtrlScanOnlyMode: 1`
 <br>
 <br>Mode one examples:
 <br>`h:ello`
-<br>`h>ello`
 <br>`h-ello`
+<br>`h>ello`
 <br>
 <br>Mode two examples:
 <br>`<h:ello`
@@ -55,8 +55,7 @@ Each line in c:\dna\db.txt is for its own custom shortcut
 <br>Press `h` `e` `l` for output `lo` 
 <br>
 <br>Mode four:
-<br>`CloseCtrlMode: 1` or
-<br>`CloseCtrlMode: 1` `CloseCtrlModeStrict: 1` 
+<br>`CloseCtrlMode: 1`
 <br>Press `ctrl` to manually scan db.txt for shortcut
 <br>`strand: <test` <strong>`>`</strong>
 <br>
