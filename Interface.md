@@ -6,7 +6,7 @@ Keyboard Shortcut | Command
 `<odb`<br><sub>Ctrl O D B | Open database: C:\dna\db.txt
 `<se`<br><sub>Ctrl S E | Update C:\dna\se.txt if changed and<br>Output settings to console
 `<ose`<br><sub>Ctrl O S E | Open settings: C:\dna\se.txt
-`<xy`<br><sub>Ctrl X Y | Print out cursor X, Y coordinates<br>`xy:0-0>`
+`<xy`<br><sub>Ctrl X Y | Print out cursor X, Y coordinates<br>`xy:0,0>`
 `Esc` | Stop
 `Esc + H` | Toggle visibility
 `Esc + X` | Exit
