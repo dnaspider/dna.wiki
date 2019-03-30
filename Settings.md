@@ -49,7 +49,7 @@
 ## Explained
 Setting | Value | Description
 --- | --- | ---
-`ShowSettings:` | <a title="false">`0`</a> | Show current settings (se.txt) when program starts
+`ShowSettings:` | <a title="false">`0`</a> | Show current settings (se.txt) `<se`
 `ShowIntro:` | <a title="false">`0`</a> | Show intro text when program starts
 `ShowStrand:` | <a title="false">`0`</a> | Show input keys when pressed
 `ShowOuts:` | <a title="false">`0`</a> | Show output messages
