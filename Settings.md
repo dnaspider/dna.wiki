@@ -98,7 +98,7 @@ Setting | Value | Description
 ## 🐱‍👤 Note
 If settings se.txt does not auto create it must be created manually. 
 <br><br>To create se.txt, right click in c:/ root, new folder -> named dna, and in the dna folder, right click, new, text document -> named <strong>se.txt</strong>
-Might have to adjust a setting to show file name extensions before saving:
+<br>Might have to adjust a setting to show file name extensions before saving:
 <br><strong>win+e, ctrl+f1, view, check: file name extensions</strong>
 <br><br>Copy values to se.txt, save, then start dnaspider.exe
 <br><br>Press `<se` to update saved settings.
