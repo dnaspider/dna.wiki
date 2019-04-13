@@ -1,4 +1,2 @@
-# dnaspider.exe Install
-<strong>[Download](https://github.com/dnaspider/dna/releases "Release")</strong> dnaspider.exe and run. Or run as administrator.
-<br><br>Windows 7 computer: <strong>[VC_redist.x64.exe](https://aka.ms/vs/15/release/VC_redist.x64.exe "Microsoft Visual C++ Redistributable for Visual Studio 2017")</strong> | <strong>[VC_redist.x86.exe](https://aka.ms/vs/15/release/VC_redist.x86.exe "Microsoft Visual C++ Redistributable for Visual Studio 2017")</strong>
-
+<strong>[Download](https://github.com/dnaspider/dna/releases "Press win+break for system type")</strong> dnaspider_v1_x86.exe or dnaspider_v1_x64.exe and <strong>Run as administrator</strong>
+<br>Windows 7 computer: <strong>[VC_redist.x64.exe](https://aka.ms/vs/16/release/VC_redist.x64.exe "Microsoft Visual C++ Redistributable for Visual Studio 2019")</strong>, <strong>[VC_redist.x86.exe](https://aka.ms/vs/16/release/VC_redist.x86.exe "Microsoft Visual C++ Redistributable for Visual Studio 2019")</strong>
