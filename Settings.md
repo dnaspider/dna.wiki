@@ -53,7 +53,7 @@ Setting | Value | Description
 `ShowIntro:` | <a title="false">`0`</a> | Show intro text when program starts
 `ShowStrand:` | <a title="false">`0`</a> | Show input keys when pressed
 `ShowOuts:` | <a title="false">`0`</a> | Show output messages
-`OutsTemplate:` | <a title="Static">`strand: `</a> | Static
+`OutsTemplate:` | <a title="Erase to clear">`strand: `</a> | Template text before input keys
 `Database:` | `C:\dna\db.txt` | e.g., C:\Users\dnaspider\OneDrive\dna\db.txt
 `CtrlScanOnlyMode:` | <a title="true">`1`</a> | If set to <a title="true">`1`</a>, Ignore input unless <a title="163: Right Ctrl key">`CtrlKey`</a> is pressed
 `CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> | Press <a title="163: Right Ctrl key">`CtrlKey`</a> to Toggle <a title="CtrlKey input">`<`</a>
