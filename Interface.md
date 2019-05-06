@@ -14,5 +14,5 @@ Keyboard Shortcut | Command
 `Esc + Plus` | Repeat
 `Esc + Comma` | `<`
 `Ctrl` | Toggle `<`<br><sub><sub>se.txt</sub></sub><br><sub>CtrlKey: <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`17`</a></strong></sub>
-`Scroll Lock` | Repeat<br><sub><sub>se.txt</sub></sub><br><sub>RepeatKey: <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong></sub>
+`Scroll Lock` | Repeat<br><sub><sub>se.txt</sub></sub><br><sub>RepeatKey: <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong></sub><br>⚠️ <sub>Press `Scroll Lock` again to unlock if locked in a loop</sub>
 `Pause Break` | Clear strand<br>Pause/Resume
