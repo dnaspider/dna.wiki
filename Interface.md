@@ -11,7 +11,8 @@ Keyboard Shortcut | Command
 `Esc + P` | Print `<xy:>`
 `Esc + H` | Toggle visibility
 `Esc + X` | Exit
+`Esc + Plus` | Repeat
 `Esc + Comma` | `<`
-`Ctrl` | Toggle `<`<br>CtrlKey: 17
-`Scroll Lock` | Repeat<br>RepeatKey: 145
+`Ctrl` | Toggle `<`<br><sub><sub>se.txt</sub></sub><br><sub>CtrlKey: <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`17`</a></strong></sub>
+`Scroll Lock` | Repeat<br><sub><sub>se.txt</sub></sub><br><sub>RepeatKey: <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong></sub>
 `Pause Break` | Clear strand<br>Pause/Resume
