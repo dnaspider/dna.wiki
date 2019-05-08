@@ -95,7 +95,7 @@ Setting | Value | Description
 `ClearStrandAfterStockCtrls:` | <a title="true">`1`</a> | Auto clears strand after `se` `db` `<se` `<db`
 `SlightPauseInBetweenConnects:` | <a title="true">`1`</a> | Add 150ms pause in between connects
 `EscCommaAutoBs:` | <a title="true">`1`</a> | Immediately backspace comma when `Esc + Comma` is pressed
-`CommaSleep:` | `150 | `<,>` 150ms sleep
+`CommaSleep:` | 150 | `<,>` 150ms sleep
 `Exit_EscX:` | <a title="true">`1`</a> | Exit `Esc + X`
 ## 🐱‍👤 Note
 If settings se.txt does not auto create it must be created manually. 
