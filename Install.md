@@ -1,2 +1,5 @@
-<strong>[Download](https://github.com/dnaspider/dna/releases "Press win+break for system type")</strong> dnaspider_v1_x86.exe or dnaspider_v1_x64.exe and <strong>Run as administrator</strong>
-<br>Windows 7 computer: <strong>[VC_redist.x64.exe](https://aka.ms/vs/16/release/VC_redist.x64.exe "Microsoft Visual C++ Redistributable for Visual Studio 2019")</strong>, <strong>[VC_redist.x86.exe](https://aka.ms/vs/16/release/VC_redist.x86.exe "Microsoft Visual C++ Redistributable for Visual Studio 2019")</strong>
+If not sure which version of `dnaspider.exe` to install, Press `Win + Break` and look for `System type: ...x64` or `System type: ...x86`
+
+<a href="https://github.com/dnaspider/dna/releases" title="Releases">Download</a> `dnaspider_x86.exe` or `dnaspider_x64.exe` and <strong title="dnaspider Properties > Compatibility > Run this program as administrator">`Run as administrator`</strong> 
+
+If will be running on a version other than `Windows 10` you might have to install one of these packages first: <a href="https://aka.ms/vs/16/release/VC_redist.x64.exe" title="Microsoft Visual C++ Redistributable for Visual Studio 2019">`VC_redist.x64.exe`</a> <a href="https://aka.ms/vs/16/release/VC_redist.x86.exe" title="Microsoft Visual C++ Redistributable for Visual Studio 2019">`VC_redist.x86.exe`</a>
