@@ -29,6 +29,7 @@ API | Description
 `<app:>` | Show and set app to foreground via title<br><sub>`<app:Untitled - Notepad>`<br>`<app:New Tab - Google Chrome>`<br>`<app:translate - google search - google chrome>`</sub>
 `<App:>` | Continue if app in foreground
 `<'>` | Comments<br><sub>`<'comments>`</sub>
+`<''>` | Ignore right<br><sub>`<''comment out>ignored`</sub>
 `<yesno:>` | Verify message<br><sub>`<yesno:Continue?>`</sub>
 `<beep>` | Alert sound
 `<a:>` | Alt codes, emoji<br><sub>`<a:23F1>`</sub>[⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
