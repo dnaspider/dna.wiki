@@ -35,4 +35,6 @@ API | Description
 `<a:>` | Alt codes, emoji<br><sub>`<a:23F1>`</sub>[⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
 `<+:><-:><*:></:><%:>` | Calc. <br><sub>`<+:150>` `<+:+150>` `<+:-150>`<br>Print answer</sub>
 `<+>` | Calc. clone<br><sub>`<+:1><*:7><+>`<br>Print `<+>` + 1, `<+>` * 7, then `<+>`</sub>
-`<se>` | Load settings<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl S E to load settings">`<se:<se>`</span>
+`<se>` | Print, load settings<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl S E to load settings">`<se:<se>`</span>
+`<db>` | Print database
+`<v>` | Toggle visibility
