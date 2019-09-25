@@ -1,5 +1,5 @@
 # Database file: C:\dna\db.txt
-Save db.txt with <strong>Encoding: ANSI</strong> otherwise will have to leave the first line blank
+Save db.txt with <strong>Encoding: ANSI</strong> otherwise will have to start on second line <span style="cursor:pointer;" title="db.txt===========&#13;🐛Disregard first line&#13;h:ello&#13;<h->Hello&#13;<i:><bs><h->!&#13;===============">🐛</span>
 <br>
 ## db.txt Examples:
 `h:ello`
