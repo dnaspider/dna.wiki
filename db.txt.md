@@ -1,5 +1,7 @@
 # Database file: C:\dna\db.txt
-Save db.txt with <strong>Encoding: ANSI</strong> otherwise will have to start on second line <span style="cursor:pointer;" title="db.txt===========&#13;🐛Disregard first line&#13;h:ello&#13;<h->Hello&#13;<i:><bs><h->!&#13;===============">🐛</span>
+To reset db.txt and se.txt, delete dna folder in c:/ drive then open dnaspider.exe and press 1.
+
+If db.txt is saved with <strong>Encoding</strong> other than <strong>ANSI</strong> skip the first line in db.txt and start on the second <span style="cursor:pointer;" title="db.txt===========&#13;🐛Disregard first line&#13;h:ello&#13;<h->Hello&#13;<i:><bs><h->!&#13;===============">🐛</span>
 <br>
 ## db.txt Examples:
 `h:ello`
