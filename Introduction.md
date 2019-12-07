@@ -1,0 +1,4 @@
+Hello friend, and thank you for your interest in dnaspider.exe.
+<p>🥁 Introducing dnaspider.exe. Simple, mostly interfaceless, and a small scope learning curve kind of program. Your new programmable keyboard software that lets you write and execute simple keyboard and mouse functionality to suit your needs. Make custom programs that fly through the interface to save you time. At your fingertips you will have the ability to execute your own custom work flow when it comes to interfacing with the computer strategically. Get ready to think up, test, and build aftermarket functionality that you didn't think was possible. Use your new abilities to accelerate through time like a worm hole. <a href="https://github.com/dnaspider/dna/releases" title="Get the dnaspider.exe program here">dnaspider.exe</a>, A new and professional way of interfacing using your keyboard.</p>
+
+If you need something strategic you want the keyboard or mouse to do then this program is for you.
