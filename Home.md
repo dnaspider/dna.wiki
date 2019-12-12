@@ -14,3 +14,8 @@
 
 |&nbsp;[🖧Interface](https://github.com/dnaspider/dna/wiki/Interface)&nbsp;|
 :--:
+
+&nbsp;<h0><a href="https://github.com/dnaspider/dna/releases" title="Get the latest dnaspider.exe release">`🕷`</a>[dnaspider.exe](https://github.com/dnaspider/dna/releases "Programmable keyboard software")</h0>
+<!--
+MADE IN USA
+<br>-->
