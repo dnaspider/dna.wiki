@@ -13,7 +13,7 @@ Keyboard Shortcut | Command
 `Esc + X` | Exit
 `Esc + Equal` | Repeat
 `Esc + Comma` | `<`
-`Ctrl` | Toggle `<`<br><sub><sub>se.txt</sub></sub><br>`CtrlKey:`<strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`17`</a></strong>
-`Scroll Lock` | Repeat<br><sub><sub>se.txt</sub></sub><br>`RepeatKey:`<strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong><br>⚠️ Press `Scroll Lock` again to unlock if locked in a loop
+`Right_Ctrl` | Toggle `<`<br><sub><sub>se.txt</sub></sub><br>`CtrlKey:`<strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong>
+`Scroll Lock` | Repeat<br><sub><sub>se.txt</sub></sub><br>`RepeatKey:`<strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong>
 `Pause Break` | Reset strand<br>Pause/Resume
 `Shift + Pause Break` | Clear strand
