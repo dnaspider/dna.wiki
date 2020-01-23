@@ -47,6 +47,7 @@
 <br>`CommaSleep: 150`
 <br>`StockInterfaceControls: 1`
 <br>`AutoBs_EscComma: 1`
+<br>`AutoBs_EscEqual: 1`
 <br>`AutoBs_EscH: 1`
 <br>`SeHotReload_CtrlS: 1`
 <br>`SeDbClearStrand_CtrlS: 1`
@@ -98,10 +99,11 @@ Setting | Value | Description
 `StartHidden:` | <a title="false">`0`</a> | Auto hide program when started
 `ClearStrandAfterStockCtrls:` | <a title="true">`1`</a> | Auto clears strand after `se` `db` `<se` `<db`
 `SlightPauseInBetweenConnects:` | <a title="true">`1`</a> | Add 150ms pause in between connects
-`AutoBs_EscComma:` | <a title="true">`1`</a> | Immediately backspace comma when `Esc + Comma` is pressed
+`AutoBs_EscComma:` | <a title="true">`1`</a> | Immediately backspace comma when `Esc + Comma` is pressed (`strand: <` or `strand: >` for `CloseCtrlMode`)
+`AutoBs_EscEqual:` | <a title="true">`1`</a> | Auto press backspace after <span title="Escape + Equal">`Esc + Equal`</span> is pressed (Repeat)
+`AutoBs_EscH:` | <a title="true">`1`</a> | Auto press backspace after `Esc + H` is pressed (Toggle visibility)
 `CommaSleep:` | 150 | `<,>` 150ms sleep
 `StockInterfaceControls:` | <a title="true">`1`</a> | If <span title="True">`StockInterfaceControls: 1`</span>, enable stock controls:<br><span title="Ctrl O D B">`<odb`</span>  Open database<br><span title="Ctrl O S E">`<ose`</span>  Open settings<br><span title="Ctrl X Y">`<xy`</span>  Print `<xy:>`<br><span title="Ctrl S E">`<se`</span>  Load Settings<br><span title="Ctrl S Space S">`<s s`</span>  Toggle `ShowStrand:`<br><span title="Ctrl S Space O">`<s o`</span>  Toggle `ShowOuts:`<br><span title="Ctrl  Q Space S">`<q s`</span>  Toggle `<` scan only `CtrlScanOnlyMode:`<br><span title="Ctrl C Space Q">`<c q`</span>  Toggle `CloseCtrlMode:`<br><span title="Ctrl Q Space K">`<q k`</span>  Change `<` key `CtrlKey:`<br><span title="Ctrl S Space L M">`<s lm`</span>  Toggle `StrandLengthMode:`<br><span title="Ctrl S Space L E">`<s le`</span>  Change `StrandLength:`<br><span title="Ctrl R Space E">`<r e`</span>  Change `RepeatKey:`<br><span title="Ctrl D Space B">`<d b`</span>  Change `Database:`<br>Hold `RCtrl` `LCtrl` or `Esc` on startup:  Change `<` key<br>Hold `O` on startup:  `ShowStrand: 0` `ShowOuts: 0`<hr>If <span title="False">`StockInterfaceControls: 0`</span>, stock controls will disable.<br>Manually add options below to db.txt and only use se.txt interface to toggle values instead:<pre>`<odb:<'open database><winr:>C:\Users\dnaspider\OneDrive\dna\db.txt<enter>`<br>`<ose:<'open settings><winr:>C:\dna\se.txt<enter>`<br>`<se:<'update settings><se>`<br>`<winr:><win>r<win-><,>`</pre>Also use `Esc + P` instead of <span title="Ctrl X Y">`<xy`</span> to print `<xy:>`
-`AutoBs_EscH:` |  <a title="true">`1`</a> | Auto backspace after pressing `Esc + H`
 `SeHotReload_CtrlS:` |  <a title="true">`1`</a> | If in se.txt via Notepad or VSCode, and press `Left_Ctrl + S` on the keyboard, auto reload se.txt.
 `SeDbClearStrand_CtrlS:` |  <a title="true">`1`</a> | If in se.txt or db.txt via Notepad or VSCode, and press `Left_Ctrl + S` auto clear strand.
 `Exit_EscX:` | <a title="true">`1`</a> | Exit `Esc + X`
