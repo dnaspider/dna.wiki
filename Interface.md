@@ -11,7 +11,7 @@ Keyboard Shortcut | Command
 `Esc + H` | Toggle visibility
 `Esc + P` | Print `<xy:>`
 `Esc + R` | Print `<rgb:>`
-`Esc + X` | Exit`
+`Esc + X` | Exit
 `Esc + Equal` | Repeat
 `Esc + Comma` | `<`
 `Right_Ctrl` | Toggle `<`<br><sub><sub>se.txt</sub></sub><br>`CtrlKey:`<strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong>
