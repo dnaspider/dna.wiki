@@ -43,3 +43,4 @@ API | Description
 `<se>` | Print, load settings<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl S E to load settings">`<se:<se>`</span>
 `<db>` | Print database<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl D B to show settings">`<db:<db>`</span>
 `<v>` | Toggle visibility<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl V to show/hide program">`<v:<v>`</span>
+`<rgb:>` | Continue if rgb. `<rgb:red,green,blue,*,ms>` <br><sub><sub>db.txt</sub></sub><br>`test1-><xy:0,0><rgb:255,255,255><+:1>`<br>`test2-><xy:0,0><rgb:255,255,255,3,1000><+:1>`
