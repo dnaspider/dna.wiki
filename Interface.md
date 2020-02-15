@@ -10,7 +10,7 @@ Keyboard Shortcut | Command
 `Esc` | Stop
 `Esc + H` | Toggle visibility
 `Esc + P` | Print `<xy:>`
-`Esc + R` | Print `<rgb:>` From <br><br>From <span title="Project > Duplicate">primary display</span>
+`Esc + R` | Print `<rgb:>` <br><sub><sub>From <span title="Project > Duplicate">primary display</span></sub></sub>
 `Esc + X` | Exit
 `Esc + Equal` | Repeat
 `Esc + Comma` | `<`
