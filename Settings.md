@@ -12,6 +12,7 @@
 <br>`StrandLength: 3`
 <br>`CloseCtrlMode: 1`
 <br>`RepeatKey: 145`
+<br>`AutoBs_RepeatKey: 0`
 <br>`Frequency: 150`
 <br>`Ignore_A-Z: 0`
 <br>`Ignore_0-9: 0`
@@ -67,6 +68,7 @@ Setting | Value | Description
 `StrandLength:` | `3` | Value for `StrandLenghthMode`
 `CloseCtrlMode:` | <a title="true">`1`</a> | `CtrlKey` or `Esc + Comma` to manually scan `Database` <br> <a title="i>o&#013;Input CtrlKey Output&#013;db.txt e.g., test>123&#013;Input/strand: t e s t CtrlKey&#013;Output: 123">`i>o`</a> `i:o` `i-o` `i:>o` `i->o` <a title="e.g., <test:>123&#013;CtrlKey t e s t CtrlKey">`<i:>o`</a> <a title="e.g., <test->123&#013;CtrlKey t e s t CtrlKey">`<i->o`</a> &nbsp;
 `RepeatKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong> | Press RepeatKey to repeat cached shortcut <br>145: Scroll lock key
+`AutoBs_RepeatKey:` | <a title="false">`0`</a> | If <span title="true">`AutoBs_RepeatKey: 1`</span> auto press backspace once after <span title="RepeatKey: 145 &#13;Pause_Break">`RepeatKey`</span> is pressed
 `Frequency:` | <a title="ms">`150`</a> | Input frequency<br>Default: 150
 `Ignore_A-Z:` | <a title="false">`0`</a> | Ignore a-z input
 `Ignore_0-9:` | <a title="false">`0`</a> | Ignore 0-9 input
