@@ -10,7 +10,7 @@ Keyboard Shortcut | Command
 `Esc` | Stop
 `Esc + H` | Toggle visibility
 `Esc + P` | Print `<xy:>`
-`Esc + R` | Print `<rgb:>` <br><sub><sub>From <span title="Project > Duplicate">primary display</span></sub></sub>
+`Esc + R` | Print `<rgb:>` <br><sub><sub><span title="Right click desktop > Display settings > Scale and layout > Change the size of text apps, and other items > 100%">Display settings: <strong>Scale 100%</strong></span></sub></sub>
 `Esc + X` | Exit
 `Esc + Equal` | Repeat
 `Esc + Comma` | `<`
