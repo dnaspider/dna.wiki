@@ -12,10 +12,11 @@ API | Description
 `<ins>` | Press INS/Insert
 `<ps>` | Press PRT SC/Print Screen
 `<f1>` | Press F1 (F1-F12)
-`<xy:0,0>` | Move pointer<br><sub>`<xy:559,650>`<br>Press Ctrl X Y or Esc + P to get pointer coordinates</sub>
+<span title="🖱️ pointer">`<xy:0,0>`</span> | Move 🖱️ pointer<br><sub>`<xy:559,650>`<br>Press Ctrl X Y or Esc + P to get pointer coordinates</sub>
 `<x:>` | Move pointer x<br><sub>`<x:7>`<br>Current x coordinate + 7</sub>
 `<y:>` | Move pointer y<br><sub>`<y:-7>`<br>Current y coordinate - 7</sub>
-`<rp>` | Return pointer
+<span title="Return 🖱️ pointer">`<rp>`</span> | Return pointer
+<span title="Return 🖱️ pointer">`<rp:>`</span> | Set return pointer <br><sub>`<rp:0,0>`<br>Press Esc + P to get and then change `xy` to `rp`</sub>
 `<lc>` | Left click
 `<rc>` | Right click
 `<mc>` | Middle click
@@ -43,4 +44,5 @@ API | Description
 `<se>` | Print, load settings<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl S E to load settings">`<se:<se>`</span>
 `<db>` | Print database<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl D B to show settings">`<db:<db>`</span>
 `<v>` | Toggle visibility<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl V to show/hide program">`<v:<v>`</span>
-`<rgb:>` | Continue if rgb. `<rgb:red,green,blue,*,ms>` <br><sub><sub>db.txt</sub></sub><br>`test1-><xy:0,0><rgb:255,255,255><+:1>`<br>`test2-><xy:0,0><rgb:255,255,255,3,1000><+:1>`
+<span title="<Rgb: red, green, blue>">`<rgb:>`</span> | Continue if rgb. `<rgb:red,green,blue,*,ms>` <br><sub><sub>db.txt</sub></sub><br>`test1-><xy:0,0><rgb:255,255,255><+:1>`<br>`test2-><xy:0,0><rgb:255,255,255,3,1000><+:1>`
+<span title="<rgb: red, green, blue>">`<Rgb:>`</span> | Continue if <span title="<Rgb: red, green, blue>">`<Rgb:>`</span> is found in <span title="Return 🖱️ pointer">`<rp:>`</span> location. <br><sub><sub>db.txt</sub></sub><br>`test1-><rp:0,0><Rgb:255,255,255>1`
