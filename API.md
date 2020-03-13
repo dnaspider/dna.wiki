@@ -17,7 +17,7 @@ API | Description
 `<y:>` | Move 🖱️ pointer y<br><sub>`<y:-7>`<br>Current y coordinate - 7</sub>
 <span title="Return 🖱️ pointer">`<rp>`</span> | Return 🖱️ pointer <br><sub><sub>db.txt</sub></sub> <br>`test-><'rp is auto set in beginning><xy:0,0><,1000><rp>`
 <span title="Return 🖱️ pointer">`<Rp>`</span> | Move 🖱️ pointer to `<rp: x, y>` coordinates <br><sub><sub>db.txt</sub></sub> <br>`test-><rp: 0, 0><yesno: Press yes to move 🖱 pointer to rp coordinates.><Rp>`
-<span title="Return 🖱️ pointer">`<rp:>`</span> | 🖱️ <rp: x, y>` setter for `<Rp>` or `<Rgb>` <br>Press Esc + P to get, then change `xy` to `rp` (`<rp: 0, 0>`) <br><sub><sub>db.txt</sub></sub> <br>`test-><rp: 0, 0><Rgb: 255, 255, 255><'if Rgb data found in rp:x,y then will continue running-><yesno: Press yes to move 🖱 to rp coordinates.><Rp>`
+<span title="Return 🖱️ pointer">`<rp:>`</span> | 🖱️ `<rp: x, y>` setter for `<Rp>` or `<Rgb>` <br>Press Esc + P to get, then change `xy` to `rp` (`<rp: 0, 0>`) <br><sub><sub>db.txt</sub></sub> <br>`test-><rp: 0, 0><Rgb: 255, 255, 255><'if Rgb data found in rp:x,y then will continue running-><yesno: Press yes to move 🖱 to rp coordinates.><Rp>`
 `<lc>` | 🖱️ Left click
 `<rc>` | 🖱️ Right click
 `<mc>` | 🖱️ Middle click
