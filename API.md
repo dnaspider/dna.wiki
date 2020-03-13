@@ -1,35 +1,36 @@
 # dnaspider.exe
 API | Description
 --- | ---
-`A-Z` `0-9` `~` `[` `]` `\` <br>`;` `'` `,` `.` `/` `-` `=` | Press key
-`<ctrl><shift><alt><win>` | Hold key
-`<ctrl-><shift-><alt-><win->` | Release key<br><sub>`<ctrl>v<ctrl->`</sub>
-`<up><right><down><left><delete><esc>` <br>`<bs><home><end><space><tab><enter>` | Press key
-<span title="<up><up>">`<up*2>`</span> | Multi Press<br><sub>`<key*#>`</sub>
-`<menu>` | Press Menu key
-`<pu>` | Press PG UP/Page Up
-`<pd>` | Press PG DN/Page Down
-`<ins>` | Press INS/Insert
-`<ps>` | Press PRT SC/Print Screen
-`<f1>` | Press F1 (F1-F12)
+`A-Z` `0-9` `~` `[` `]` `\` <br>`;` `'` `,` `.` `/` `-` `=` | ⌨ Press key
+`<ctrl><shift><alt><win>` | ⌨ Hold key
+`<ctrl-><shift-><alt-><win->` | ⌨ Release key<br><sub>`<ctrl>v<ctrl->`</sub>
+`<up><right><down><left><delete><esc>` <br>`<bs><home><end><space><tab><enter>` | ⌨ Press key
+<span title="<up><up>">`<up*2>`</span> | ⌨ Multi Press<br><sub>`<key*#>`</sub>
+`<menu>` | ⌨ Press Menu key
+`<pu>` | ⌨ Press PG UP/Page Up
+`<pd>` | ⌨ Press PG DN/Page Down
+`<ins>` | ⌨ Press INS/Insert
+`<ps>` | ⌨ Press PRT SC/Print Screen
+`<f1>` | ⌨ Press F1 (F1-F12)
 <span title="🖱️ pointer">`<xy:0,0>`</span> | Move 🖱️ pointer<br><sub>`<xy:559,650>`<br>Press Ctrl X Y or Esc + P to get pointer coordinates</sub>
-`<x:>` | Move pointer x<br><sub>`<x:7>`<br>Current x coordinate + 7</sub>
-`<y:>` | Move pointer y<br><sub>`<y:-7>`<br>Current y coordinate - 7</sub>
-<span title="Return 🖱️ pointer">`<rp>`</span> | Return pointer
-<span title="Return 🖱️ pointer">`<rp:>`</span> | Set return pointer <br><sub>`<rp:0,0>`<br>Press Esc + P to get and then change `xy` to `rp`</sub>
-`<lc>` | Left click
-`<rc>` | Right click
-`<mc>` | Middle click
-`<lh>` | Left hold
-`<rh>` | Right hold
-`<mh>` | Middle hold
-`<lr>` | Left release
-`<rr>` | Right release
-`<mr>` | Middle release
-`<ls>` | Left scroll
-`<rs>` | Right scroll
-`<sleep:1500>`<br><span title="Milliseconds sleep">`<ms:1500>`</span><br><span title="Shortcut syntax">`<,1500>`</span> | Sleep<br><sub>`<sleep:1500>`<br>Sleep for 1500ms</sub>
-<span title="150ms sleep">`<,>`</span> | Dynamic sleep<br><sub><sub>se.txt</sub></sub><br><span title="150ms">`CommaSleep: 150`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl T E S T to run 1<,>2<,*7>3&#13;Extrapolates to: <test->1<,>2<,><,><,><,><,><,><,>3&#13;&#13;&#183; Escapable&#13;&#183; Press Escape or Pause/Break key to stop">`<test->1<,>2<,*7>3`</span>
+`<x:>` | Move 🖱️ pointer x<br><sub>`<x:7>`<br>Current x coordinate + 7</sub>
+`<y:>` | Move 🖱️ pointer y<br><sub>`<y:-7>`<br>Current y coordinate - 7</sub>
+<span title="Return 🖱️ pointer">`<rp>`</span> | Return 🖱️ pointer <br><sub><sub>db.txt</sub></sub> <br>`test-><'rp is auto set in beginning><xy:0,0><,1000><rp>`
+<span title="Return 🖱️ pointer">`<Rp>`</span> | Move 🖱️ pointer to `<rp: x, y>` coordinates <br><sub><sub>db.txt</sub></sub> <br>`test-><rp: 0, 0><yesno: Press yes to move 🖱 pointer to rp coordinates.><Rp>`
+<span title="Return 🖱️ pointer">`<rp:>`</span> | `<rp: x, y>` setter for `<Rp>` or `<Rgb>` <br>Press Esc + P to get, then change `xy` to `rp` (`<rp: 0, 0>`) <br><sub><sub>db.txt</sub></sub> <br>`test-><rp: 0, 0><Rgb: 255, 255, 255><'if Rgb data found in rp:x,y then will continue running-><yesno: Press yes to move 🖱 to rp coordinates.><Rp>`
+`<lc>` | 🖱️ Left click
+`<rc>` | 🖱️ Right click
+`<mc>` | 🖱️ Middle click
+`<lh>` | 🖱️ Left hold
+`<rh>` | 🖱️ Right hold
+`<mh>` | 🖱️ Middle hold
+`<lr>` | 🖱️ Left release
+`<rr>` | 🖱️ Right release
+`<mr>` | 🖱️ Middle release
+`<ls>` | 🖱️ Left scroll
+`<rs>` | 🖱️ Right scroll
+`<sleep:1500>`<br><span title="Milliseconds sleep">`<ms:1500>`</span><br><span title="Shortcut syntax">`<,1500>`</span> | ⌛ Sleep<br><sub>`<sleep:1500>`<br>Sleep for 1500ms</sub>
+<span title="150ms sleep">`<,>`</span> | ⌛ Dynamic sleep<br><sub><sub>se.txt</sub></sub><br><span title="150ms">`CommaSleep: 150`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl T E S T to run 1<,>2<,*7>3&#13;Extrapolates to: <test->1<,>2<,><,><,><,><,><,><,>3&#13;&#13;&#183; Escapable&#13;&#183; Press Escape or Pause/Break key to stop">`<test->1<,>2<,*7>3`</span>
 `<speed:>` | Output speed<br><sub>`<speed:150>`<br>Reverts to 0 when finished</sub>
 `<app:>` | Show and set app to foreground via title<br><span title="e.g.,&#013;<app:New Tab - Google Chrome>&#013;<app:translate - google search - google chrome>"><sub>`<app:Untitled - Notepad>`</sub><span>
 `<App:>` | Continue if app in foreground
