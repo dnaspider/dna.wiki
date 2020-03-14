@@ -12,12 +12,12 @@ API | Description
 `<ins>` | ⌨ Press INS/Insert
 `<ps>` | ⌨ Press PRT SC/Print Screen
 `<f1>` | ⌨ Press F1 (F1-F12)
-<span title="🖱️ pointer">`<xy:0,0>`</span> | Move 🖱️ pointer<br><sub>`<xy:559,650>`<br>Press Ctrl X Y or Esc + P to get pointer coordinates</sub>
-`<x:>` | Move 🖱️ pointer x<br><sub>`<x:7>`<br>Current x coordinate + 7</sub>
-`<y:>` | Move 🖱️ pointer y<br><sub>`<y:-7>`<br>Current y coordinate - 7</sub>
-<span title="Return 🖱️ pointer">`<rp>`</span> | Return 🖱️ pointer <br><sub><sub>db.txt</sub></sub> <br>`test-><'rp is auto set in beginning><xy:0,0><,1000><rp>`
-<span title="Return 🖱️ pointer">`<Rp>`</span> | Move 🖱️ pointer to `<rp: x, y>` coordinates <br><sub><sub>db.txt</sub></sub> <br>`test-><rp: 0, 0><yesno: Press yes to move 🖱 pointer to rp coordinates.><Rp>`
-<span title="Return 🖱️ pointer">`<rp:>`</span> | 🖱️ `<rp: x, y>` setter for `<Rp>` or `<Rgb>` <br>Press Esc + P to get, then change `xy` to `rp` (`<rp: 0, 0>`) <br><sub><sub>db.txt</sub></sub> <br>`test-><rp: 0, 0><Rgb: 255, 255, 255><'if Rgb data found in rp:x,y then will continue running-><yesno: Press yes to move 🖱 to rp coordinates.><Rp>`
+<span title="🖱️ pointer">`<xy:0,0>`</span> | 🖱️ Move pointer to x y position<br><sub>`<xy:559,650>`<br>Press Esc + P or Ctrl X Y to get and print `<xy:>`</sub>
+`<x:>` | 🖱️ Move pointer x<br><sub>`<x:7>`<br>Current x coordinate + 7</sub>
+`<y:>` | 🖱️ Move pointer y<br><sub>`<y:-7>`<br>Current y coordinate - 7</sub>
+<span title="🖱️ Return pointer">`<rp>`</span> | 🖱️ Return pointer <br><sub><sub>db.txt</sub></sub> <br>`test-><'rp is auto set in beginning><xy:0,0><,1000><rp>`
+<span title="🖱️ Return pointer">`<Rp>`</span> | 🖱️ Move pointer to `<rp: x, y>` coordinates <br><sub><sub>db.txt</sub></sub> <br>`test-><rp: 0, 0><yesno: Press yes to move 🖱 pointer to rp coordinates.><Rp>`
+<span title="🖱️ Return pointer">`<rp:>`</span> | 🖱️ Set `<rp: x, y>` in background for `<Rp>` or `<Rgb>` <br>Press Esc + P to get and print `<xy:>`, then change `<xy:0,0>` to `<rp:0,0>` <br><sub><sub>db.txt</sub></sub> <br>`test-><rp: 0, 0><Rgb: 255, 255, 255><'found><yesno: Press yes to move 🖱 to rp:0,0><Rp>`
 `<lc>` | 🖱️ Left click
 `<rc>` | 🖱️ Right click
 `<mc>` | 🖱️ Middle click
@@ -40,10 +40,10 @@ API | Description
 `<yesno:>` | Verify message<br><sub>`<yesno:Continue?>`</sub>
 `<beep>` | Alert sound
 `<a:>` | Alt codes, emoji<br><sub>`<a:23F1>`</sub>[⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
-`<+:><-:><*:></:><%:>` | Calc. <br><sub>`<+:150>` `<+:+150>` `<+:-150>`<br>Print answer</sub>
+`<+:><-:><*:></:><%:>` | Calc. <br>Counter `<+:1>` <br><sub>`<+:150>` `<+:+150>` `<+:-150>`<br>Print answer</sub>
 `<+>` | Calc. clone<br><sub>`<+:1><*:7><+>`<br>Print `<+>` + 1, `<+>` * 7, then `<+>`</sub>
-`<se>` | Print, load settings<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl S E to load settings">`<se:<se>`</span>
+`<se>` | Print, load settings<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><span title="True">`ShowSettings: 1`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl S E to load settings">`<se:<se>`</span>
 `<db>` | Print database<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl D B to show settings">`<db:<db>`</span>
 `<v>` | Toggle visibility<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl V to show/hide program">`<v:<v>`</span>
-<span title="<rgb: red, green, blue>">`<rgb:>`</span> | Continue if rgb. `<rgb:red,green,blue,*,ms>` <br><sub><sub>db.txt</sub></sub><br>`test1-><xy:0,0><rgb:255,255,255><+:1>`<br>`test2-><xy:0,0><rgb:255,255,255,3,1000><+:1>`
-<span title="<Rgb: red, green, blue>">`<Rgb:>`</span> | Continue if <span title="<Rgb: red, green, blue>">`<Rgb:>`</span> is found in <span title="Return 🖱️ pointer">`<rp:>`</span> location. <br><sub><sub>db.txt</sub></sub><br>`test1-><rp:0,0><Rgb:255,255,255>1`
+<span title="<rgb: red, green, blue>">`<rgb:>`</span> | Continue running code if rgb data found in `<xy:>` location <br><span title="Rgb signature&#13;&#13;Default:&#13;*=1&#13;ms=333">`<rgb:red,green,blue,*,ms>`</span> <br>Press Esc + P then Esc + R to get and print `<xy:><rgb:>`<br><sub><sub>db.txt</sub></sub><br>`test1-><xy:0,0><rgb:255,255,255><+:1>`<br><span title="3 tries, 1000ms in between: If <rgb:> data @ <xy:> location then output <+:1> counter">`test2-><xy:0,0><rgb:255,255,255,3,1000><+:1>`<br>Display settings > Scale and layout must be set to 100%
+<span title="<Rgb: red, green, blue>">`<Rgb:>`</span> | Continue running code if <span title="<Rgb: red, green, blue>">`<Rgb:>`</span> data is found in <span title="🖱️ Return pointer">`<rp:>`</span> x y location. <br>Place cursor in db.txt and Press Esc + P then Esc + R while over desired pixel to get and print `<xy:><rgb:>` then change it to `<rp:><Rgb:>`<br><sub><sub>db.txt</sub></sub><br>`test1-><rp:0,0><Rgb:255,255,255>1` <br>Display settings > Scale and layout must be set to 100%
