@@ -40,10 +40,16 @@ API | Description
 `<yesno:>` | Verify message<br><sub>`<yesno:Continue?>`</sub>
 `<beep>` | Alert sound
 `<a:>` | Alt codes, emoji<br><sub>`<a:23F1>`</sub>[⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
-`<+:><-:><*:></:><%:>` | Calc. <br>Counter `<+:1>` <br><sub>`<+:150>` `<+:+150>` `<+:-150>`<br>Print answer</sub>
-`<+>` | Calc. clone<br><sub>`<+:1><*:7><+>`<br>Print `<+>` + 1, `<+>` * 7, then `<+>`</sub>
+`<+:><-:><*:></:><%:>` |  ⌨ Calc. <br>Counter `<+:1>` <br><sub>`<+:150>` `<+:+150>` `<+:-150>`<br>Print answer</sub>
+`<+>` |  ⌨ Calc. clone<br><sub>`<+:1><*:7><+>`<br>Print `<+>` + 1, `<+>` * 7, then `<+>`</sub>
 `<se>` | Print, load settings<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><span title="True">`ShowSettings: 1`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl S E to load settings">`<se:<se>`</span>
 `<db>` | Print database<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl D B to show settings">`<db:<db>`</span>
 `<v>` | Toggle visibility<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl V to show/hide program">`<v:<v>`</span>
 <span title="<rgb: red, green, blue>">`<rgb:>`</span> | Continue running code if `<rgb:>` data found in `<xy:>` location <br><span title="Rgb signature&#13;&#13;Default:&#13;*=1&#13;ms=333">`<rgb:red,green,blue,*,ms>`</span> <br>Press Esc + P then Esc + R to get and print `<xy:><rgb:>`<br><sub><sub>db.txt</sub></sub><br>`test1-><xy:0,0><rgb:255,255,255><+:1>`<br><span title="3 tries, 1000ms in between: If <rgb:> data @ <xy:> location then output <+:1> counter">`test2-><xy:0,0><rgb:255,255,255,3,1000><+:1>`<br>Display settings > Scale and layout must be set to 100%
 <span title="<Rgb: red, green, blue>">`<Rgb:>`</span> | Continue running code if <span title="<Rgb: red, green, blue>">`<Rgb:>`</span> data is found in <span title="🖱️ Return pointer">`<rp:>`</span> x y location. <br>Place cursor in db.txt and Press Esc + P then Esc + R while over desired pixel to get and print `<xy:><rgb:>` then change it to `<rp:><Rgb:>`<br><sub><sub>db.txt</sub></sub><br>`test1-><rp:0,0><Rgb:255,255,255>1` <br>Display settings > Scale and layout must be set to 100%
+`<rand:>` | ⌨ Print random number<br><sub><sub>db.txt</sub></sub><br>`test-><rand:>`
+`<rand:>` | ⌨ Print random number in range<br><sub><sub>db.txt</sub></sub><br>`test-><rand:0,1>`
+`<rand>` | ⌨ Print random lowercase letter<br><sub><sub>db.txt</sub></sub><br>`test-><rand>`
+`<Rand>` | ⌨ Print random uppercase letter<br><sub><sub>db.txt</sub></sub><br>`test-><Rand>`
+`<Rand:>` | ⌨ Print random lowercase or uppercase letter<br><sub><sub>db.txt</sub></sub><br>`test-><Rand:>`
+
