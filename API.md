@@ -16,8 +16,8 @@ API | Description
 `<x:>` | 🖱️ Move pointer x<br><sub>`<x:7>`<br>Current x coordinate + 7</sub>
 `<y:>` | 🖱️ Move pointer y<br><sub>`<y:-7>`<br>Current y coordinate - 7</sub>
 <span title="🖱️ Return pointer">`<rp>`</span> | 🖱️ Return pointer <br><sub><sub>db.txt</sub></sub> <br>`test-><'rp is auto set in beginning><xy:0,0><,1000><rp>`
-<span title="🖱️ Return pointer">`<Rp>`</span> | 🖱️ Move pointer to `<rp: x, y>` coordinates <br><sub><sub>db.txt</sub></sub> <br>`test-><rp: 0, 0><yesno: Press yes to move 🖱 pointer to rp coordinates.><Rp>`
-<span title="🖱️ Return pointer">`<rp:>`</span> | 🖱️ Set `<rp: x, y>` in background for `<Rp>` or `<Rgb>` <br>Press Esc + P to get and print `<xy:>`, then change `<xy:0,0>` to `<rp:0,0>` <br><sub><sub>db.txt</sub></sub> <br>`test-><rp: 0, 0><Rgb: 255, 255, 255><'found><yesno: Press yes to move 🖱 to rp:0,0><Rp>`
+<span title="🖱️ Return pointer">`<XY>`</span> | 🖱️ Move pointer to `<XY: x, y>` coordinates <br><sub><sub>db.txt</sub></sub> <br>`test-><XY: 0, 0><yesno: Press yes to move 🖱 pointer to rp coordinates.><XY>`
+<span title="🖱️ Return pointer">`<XY:>`</span> | 🖱️ Set `<XY: x, y>` in background for `<XY>` or `<RGB:>` <br>Press Caps lock then Esc + P to get and print `<XY:>` <br><sub><sub>db.txt</sub></sub> <br>`test-><XY: 0, 0><RGB: 255, 255, 255><'found><yesno: Press yes to move 🖱 to rp:0,0><XY>`
 `<lc>` | 🖱️ Left click
 `<rc>` | 🖱️ Right click
 `<mc>` | 🖱️ Middle click
@@ -39,14 +39,14 @@ API | Description
 `<'''>` | Ignore rest of lines in db.txt<br><sub>Place `<'''block>` in the beginning of a line in db.txt to not scan proceeding lines.</sub>
 `<yesno:>` | Verify message<br><sub>`<yesno:Continue?>`</sub>
 `<beep>` | Alert sound
-`<a:>` | Alt codes, emoji<br><sub>`<a:23F1>`</sub>[⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
-`<+:><-:><*:></:><%:>` |  ⌨ Calc. <br>Counter `<+:1>` <br><sub>`<+:150>` `<+:+150>` `<+:-150>`<br>Print answer</sub>
-`<+>` |  ⌨ Calc. clone<br><sub>`<+:1><*:7><+>`<br>Print `<+>` + 1, `<+>` * 7, then `<+>`</sub>
+`<a:>` | ⌨ Alt codes, emoji<br><sub>`<a:23F1>`</sub>[⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
+`<+:><-:><*:></:><%:>` | ⌨ Calc. <br>Counter `<+:1>` <br><sub>`<+:150>` `<+:+150>` `<+:-150>`<br>Print answer</sub>
+`<+>` | ⌨ Calc. clone<br><sub>`<+:1><*:7><+>`<br>Print `<+>` + 1, `<+>` * 7, then `<+>`</sub>
 `<se>` | Print, load settings<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><span title="True">`ShowSettings: 1`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl S E to load settings">`<se:<se>`</span>
 `<db>` | Print database<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl D B to show settings">`<db:<db>`</span>
 `<v>` | Toggle visibility<br><sub><sub>se.txt</sub></sub><br><span title="False">`StockInterfaceControls: 0`</span><br><sub><sub>db.txt</sub></sub><br><span title="Press Ctrl V to show/hide program">`<v:<v>`</span>
-<span title="<rgb: red, green, blue>">`<rgb:>`</span> | Continue running code if `<rgb:>` data found in `<xy:>` location <br><span title="Rgb signature&#13;&#13;Default:&#13;*=1&#13;ms=333">`<rgb:red,green,blue,*,ms>`</span> <br>Press Esc + P then Esc + R to get and print `<xy:><rgb:>`<br><sub><sub>db.txt</sub></sub><br>`test1-><xy:0,0><rgb:255,255,255><+:1>`<br><span title="3 tries, 1000ms in between: If <rgb:> data @ <xy:> location then output <+:1> counter">`test2-><xy:0,0><rgb:255,255,255,3,1000><+:1>`<br>Display settings > Scale and layout must be set to 100%
-<span title="<Rgb: red, green, blue>">`<Rgb:>`</span> | Continue running code if <span title="<Rgb: red, green, blue>">`<Rgb:>`</span> data is found in <span title="🖱️ Return pointer">`<rp:>`</span> x y location. <br>Place cursor in db.txt and Press Esc + P then Esc + R while over desired pixel to get and print `<xy:><rgb:>` then change it to `<rp:><Rgb:>`<br><sub><sub>db.txt</sub></sub><br>`test1-><rp:0,0><Rgb:255,255,255>1` <br>Display settings > Scale and layout must be set to 100%
+<span title="<rgb: red, green, blue>">`<rgb:>`</span> | Continue running code if `<rgb:>` data found in `<xy:>` location <br><span title="Rgb signature&#13;&#13;Default:&#13;*=1&#13;ms=333">`<rgb:red,green,blue,*,ms>`</span> <br>Press Esc + P then Esc + R to get and print `<xy:><rgb:>`<br><sub><sub>db.txt</sub></sub><br>`test1-><xy:0,0><rgb:255,255,255><+:1>`<br><span title="3 tries, 1000ms in between: If <rgb:> data @ <xy:> location then output <+:1> counter">`test2-><xy:0,0><rgb:255,255,255,3,1000><+:1>`<br><span title="Right click desktop > Display settings > Scale and layout > Change the size of text apps, and other items > 100%">Display settings > Scale and layout must be set to 100%</span>
+<span title="<RGB: red, green, blue>">`<RGB:>`</span> | Continue running code if <span title="<RGB: red, green, blue>">`<RGB:>`</span> data is found in <span title="🖱️ Return pointer">`<XY:>`</span> location. <br>Place cursor in db.txt and press (Caps lock) Esc + P then Esc + R while over desired pixel to get and print `<XY:><RGB:>` <br><sub><sub>db.txt</sub></sub><br>`test1-><XY:0,0><RGB:255,255,255>1` <br><span title="Right click desktop > Display settings > Scale and layout > Change the size of text apps, and other items > 100%">Display settings > Scale and layout must be set to 100%</span>
 `<rand:>` | ⌨ Print random number<br><sub><sub>db.txt</sub></sub><br>`test-><rand:>`
 `<rand:>` | ⌨ Print random number in range<br><sub><sub>db.txt</sub></sub><br>`test-><rand:0,1>`
 `<rand>` | ⌨ Print random lowercase letter<br><sub><sub>db.txt</sub></sub><br>`test-><rand>`
