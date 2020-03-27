@@ -31,7 +31,7 @@
 `<rs>` | 🖱️ Right scroll
 `<sleep:1500>`<br><span title="Milliseconds sleep">`<ms:1500>`</span><br><span title="Shortcut syntax">`<,1500>`</span> | ⌛ Sleep<br><sub>`<sleep:1500>`<br>Sleep for 1500ms</sub> | `test:<sleep:1000>`
 <span title="150ms sleep">`<,>`</span> | ⌛ Dynamic sleep | <span title="Press Ctrl T E S T to run 1<,>2<,*7>3&#13;Extrapolates to: <test->1<,>2<,><,><,><,><,><,><,>3&#13;&#13;&#183; Escapable&#13;&#183; Press Escape or Pause/Break key to stop">`<test->1<,>2<,*7>3`</span> | <span title="150ms">`CommaSleep: 150`</span>
-`<speed:>` | Output speed<br><sub>`<speed:150>`<br>Reverts to 0 when finished</sub> | `test-<speed:1000>...`
+`<speed:>` | ⌛ Output speed<br><sub>`<speed:150>`<br>Reverts to 0 when finished</sub> | `test-<speed:1000>...`
 `<app:>` | Show and set app to foreground via title | `<np-><app:Untitled - Notepad>`
 `<App:>` | Continue if app in foreground
 `<'>` | Comments | `test:<'comments>`
