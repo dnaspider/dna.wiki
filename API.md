@@ -32,7 +32,7 @@
 `<sleep:1500>`<br><span title="Milliseconds sleep">`<ms:1500>`</span><br><span title="Shortcut syntax">`<,1500>`</span> | ⌛ Sleep | `test-<sleep:1000>1<ms:1000>2<,1000>3`
 <span title="150ms sleep">`<,>`</span> | ⌛ Dynamic sleep | <span title="Press Ctrl T E S T to run 1<,>2<,*7>3&#13;Extrapolates to: <test->1<,>2<,><,><,><,><,><,><,>3&#13;&#13;&#183; Escapable&#13;&#183; Press Escape or Pause/Break key to stop">`<test->1<,>2<,*7>3`</span> | <span title="150ms">`CommaSleep: 150`</span>
 `<speed:>` | ⌛ Output speed <br><br>Reverts to 0 when finished | `test-<speed:1000>...`
-`<app:>` | Show and set app to foreground via title | `test-><app:Untitled - Notepad>1`
+<span title="<app: TITLE, *1, 333ms>">`<app:>`</span> | Show and set app to foreground via title | `test1-><app:Untitled - Notepad>1`<br>`test2-><app: untitled - notepad, 10, 555>1`
 `<App:>` | Continue if app in foreground
 `<'>` | Comments | `test:<'comments>`
 `<''>` | Ignore right | `test:<''comment out>ignored`
