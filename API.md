@@ -14,7 +14,7 @@
 `<f1>` | ⌨ Press F1 (F1-F12)
 <span title="🖱️ pointer">`<xy:0,0>`</span> | <span title="🖱️ Functionality">🖱️</span> Move pointer to x y position<br><br>Press Esc + P or Ctrl X Y to get and print `<xy:>` | <span title="Toggle desktop icons">`test:<xy:0,0><rc>v<right><down>d<rp>`</span>
 `<x:>` | 🖱️ Move pointer x | `test:<x:7><'Current x coordinate + 7>`
-`<y:>` | 🖱️ Move pointer y | `test:<y:-7><Current y coordinate - 7>`
+`<y:>` | 🖱️ Move pointer y | `test:<y:-7><'Current y coordinate - 7>`
 <span title="🖱️ Return pointer">`<rp>`</span> | 🖱️ Return pointer  | `test-><'rp is auto set in beginning><xy:0,0><,1000><rp>`
 <span title="🖱️ Return pointer">`<XY>`</span> | 🖱️ Move pointer to `<XY: x, y>` coordinates | `test-><XY: 0, 0><yesno: Press yes to move 🖱 pointer to rp coordinates.><XY>`
 <span title="🖱️ Return pointer">`<XY:>`</span> | 🖱️ Set `<XY: x, y>` in background for `<XY>` or `<RGB:>` <br><br>Press Caps lock then Esc + P to get and print `<XY:>` | `test-><XY: 0, 0><RGB: 255, 255, 255><'found><yesno: Press yes to move 🖱 to rp:0,0><XY>`
@@ -32,17 +32,17 @@
 `<sleep:1500>`<br><span title="Milliseconds sleep">`<ms:1500>`</span><br><span title="Shortcut syntax">`<,1500>`</span> | ⌛ Sleep | `test-<sleep:1000>1<ms:1000>2<,1000>3`
 <span title="150ms sleep">`<,>`</span> | ⌛ Dynamic sleep | <span title="Press Ctrl T E S T to run 1<,>2<,*7>3&#13;Extrapolates to: <test->1<,>2<,><,><,><,><,><,><,>3&#13;&#13;&#183; Escapable&#13;&#183; Press Escape or Pause/Break key to stop">`<test->1<,>2<,*7>3`</span> | <span title="150ms">`CommaSleep: 150`</span>
 `<speed:>` | ⌛ Output speed <br><br>Reverts to 0 when finished | `test-<speed:1000>...`
-<span title="<app: TITLE, *1, 333ms>">`<app:>`</span> | Show and set app to foreground via title | `test1-><app:Untitled - Notepad>1`<br>`test2-><app: untitled - notepad, 10, 555>1`
+<span title="Signature &#13;<app: TITLE, *1, 333ms>">`<app:>`</span> | Show and set app to foreground via title | `test1-><app:Untitled - Notepad>1`<br><span title='Clear strand then press "test2" will auto backspace the input "test2" &#13;then will look for an app with the title "untitled - notepad" up to 10 &#13;times every 555 ms and if found will continue running to print "1" &#13;otherwise will stop.'>`test2-><app: untitled - notepad, 10, 555>1`</span>
 `<App:>` | Continue if app in foreground
 `<'>` | Comments | `test:<'comments>`
 `<''>` | Ignore right | `test:<''comment out>ignored`
 `<'''>` | Ignore rest of lines in db.txt<br><br>Place `<'''block>` in the beginning of a line in db.txt to not scan proceeding lines
 `<yesno:>` | Verify message | `test:<yesno:Continue?>`
 `<beep>` | Alert sound
-`<a:>` | ⌨ Alt codes, emoji | `test-<a:23F1>`<br> [⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
-`<+:><-:><*:></:><%:>` | ⌨ Calc. | `test-<+:1>`
+`<a:>` | ⌨ Alt codes, emoji | <span title='Press "test" to print the ⏱ emoji'>`test-<a:23F1>`</span><br> [⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
+`<+:><-:><*:></:><%:>` | ⌨ Calc. | <span title='Press "test" to auto increment a number + 1 and print the result. &#13;The number comes from <+> and can be reset with <*:0>'>`test-<+:1>`</span>
 `<+>` | ⌨ Calc. clone | `test:<+:1><*:7><+>`
-`<se>` | Print, load settings | <span title="Press RIGHT_CTRL S E to load settings">`<se:<se>`</span> | <span title="False">`StockInterfaceControls: 0`</span><br><span title="True">`ShowSettings: 1`</span>
+`<se>` | Print, load settings | <span title="Press RIGHT_CTRL S E to load settings">`<se:<se>`</span> | <span title="Setting StockInterfaceControls to 0 will let you customize your &#13;own inputs instead of using the hard coded stock ones.">`StockInterfaceControls: 0`</span><br><span title="Set ShowSettings to 1 to output all the settings to the console.">`ShowSettings: 1`</span>
 `<db>` | Print database | <span title="Press RIGHT_CTRL D B to show settings">`<db:<db>`</span> | <span title="False">`StockInterfaceControls: 0`</span>
 `<v>` | Toggle visibility | <span title="Press RIGHT_CTRL V to show/hide program">`<v:<v>`</span> | <span title="False">`StockInterfaceControls: 0`</span>
 <span title="<rgb: red, green, blue>">`<rgb:>`</span> | Continue running code if `<rgb:>` data found in `<xy:>` location <br><span title="Rgb signature&#13;&#13;Default:&#13;*=1&#13;ms=333">`<rgb:red,green,blue,*,ms>`</span> <br><br>Press Esc + P then Esc + R to get and print `<xy:><rgb:>` <br><br><span title="Right click desktop > Display settings > Scale and layout > Change the size of text apps, and other items > 100%">Display settings > Scale and layout must be set to 100%</span> | `test1-><xy:0,0><rgb:255,255,255><+:1>`<br><span title="3 tries, 1000ms in between: If <rgb:> data @ <xy:> location then output <+:1> counter"><br>`test2-><xy:0,0><rgb:255,255,255,3,1000><+:1>`
