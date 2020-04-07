@@ -33,7 +33,7 @@
 <span title="150ms sleep">`<,>`</span> | ⌛ Dynamic sleep | <span title="Press Ctrl T E S T to run 1<,>2<,*7>3&#13;Extrapolates to: <test->1<,>2<,><,><,><,><,><,><,>3&#13;&#13;&#183; Escapable&#13;&#183; Press Escape or Pause/Break key to stop">`<test->1<,>2<,*7>3`</span> | <span title="150ms">`CommaSleep: 150`</span>
 `<speed:>` | ⌛ Output speed <br><br>Reverts to 0 when finished | `test-<speed:1000>...`
 <span title="Signature &#13;<app: TITLE, *1, 333ms>">`<app:>`</span> | Show and set app to foreground via title | `test1-><app:Untitled - Notepad>1`<br><span title='Clear strand then press "test2" will auto backspace the input "test2" &#13;then will look for an app with the title "untitled - notepad" up to 10 &#13;times every 555 ms and if found will continue running to print "1" &#13;otherwise will stop.'>`test2-><app: untitled - notepad, 10, 555>1`</span>
-`<App:>` | Continue if app in foreground
+<span title="Signature &#13;<App: TITLE, *1, 333ms>">`<App:>`</span> | Continue if app in foreground
 `<'>` | Comments | `test:<'comments>`
 `<''>` | Ignore right | `test:<''comment out>ignored`
 `<'''>` | Ignore rest of lines in db.txt<br><br>Place `<'''block>` in the beginning of a line in db.txt to not scan proceeding lines
