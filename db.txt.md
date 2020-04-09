@@ -1,81 +1,111 @@
 # Database file: C:\dna\db.txt
+
+### Troubleshooting
 To reset db.txt and se.txt, delete dna folder in c:/ drive then open dnaspider.exe and press 1.
 
-If db.txt is saved with <strong>Encoding</strong> other than <strong>ANSI</strong> skip the first line in db.txt and start on the second <span style="cursor:pointer;" title="db.txt===========&#13;🐛Disregard first line&#13;h:ello&#13;<h->Hello&#13;<i:><bs><h->!&#13;===============">🐛</span>
-<br>
+If db.txt is saved with <strong>Encoding</strong> other than <strong>ANSI</strong> and the code from the first line failed to run skip the first line in db.txt and start the code on the second.
+<br><sub><sub>===db.txt=======</sub></sub>
+<br>`Disregard first line`
+<br>`h:ello`
+<br>`<e->Enjoy`
+<br>`<x:><bs><e->`
+<br><sup><sup>==============</sup></sup>
+<br>Press `CTRL + S` to save db.txt before running.
+
 ## db.txt Examples:
 `h:ello`
-<br>Press `h` in a text area for output (Mode 1) 
+<br>Press `H` in a text area for output (Mode 1) 
 <br>
-<br>`<h->Hello`
-<br>Press `ctrl` release then press `h` (Mode 2)
+<br>`<e->Enjoy`
+<br>Press `RIGHT_CTRL`, release, then press `E` (Mode 2)
 <br>
-<br>`<i:><bs><h->!`
-<br>Press `ctrl` release then press `i` (Connect)
+<br>`<x:><bs><e->!`
+<br>Press `RIGHT_CTRL`, release, then press `X` (Connect)
 
 ## 🐱‍👤 Note
 Each line in c:\dna\db.txt is for its own custom shortcut (input)
-<br>`h:` `<h->` `<i:>`
+<br>`h:` `<e->` `<x:>`
+<br>
 <br>Followed by its functionality (output)
-<br>`ello` `Hello` `<bs><h->!`
+<br>`ello` `Enjoy` `<bs><e->!`
 <br>
-<br>Keep in mind the setting [`CtrlScanOnlyMode: 0`](https://github.com/dnaspider/dna/wiki/Settings "Settings") has two modes for running shortcuts 
+<br>Keep in mind the setting [`CtrlScanOnlyMode: 0`](https://github.com/dnaspider/dna/wiki/Settings "Settings") has two modes for running shortcuts.
 <br>
-<br>Mode one:
+<br><strong>Mode one:</strong>
 <br>`h:ello` 
-<br>In this mode, all you have to do is press `h` in a text area for output
-<br>Strand must be cleared first for this to work. To clear strand press `pause break` or double press `ctrl`
+<br>In this mode, all you have to do is press `H` in a text area for output.
+<br>Strand must be cleared first for this to work.
+<br>To clear strand press `SHIFT + PAUSE_BREAK`, `BACKSPACE` or double press `RIGHT_CTRL`.
 <br>
-<br>Mode two:
-<br>`<h->Hello` 
-<br>In this mode shortcuts must start with a `<`
-<br>To initialize mode two you must press `ctrl` first: `strand: <`
+<br><strong>Mode two:</strong>
+<br>`<e->Enjoy` 
+<br>In this mode shortcuts must start with a `<`.
+<br>To initialize mode two you must press `RIGHT_CTRL` first.
+<br><sub><sub>dnaspider.exe</sub></sub>
+<br>`strand: <`
 <br>
-<br>Enable just mode two:
-<br>In se.txt, set to true
+<br><strong>Enable mode two:</strong>
+<br>In se.txt, set this mode to true.
+<br><sub><sub>se.txt</sub></sub>
 <br>`CtrlScanOnlyMode: 1`
 <br>
-<br>Mode one examples:
+<br><strong>db.txt Mode one options:</strong>
 <br>`h:ello`
 <br>`h-ello`
 <br>`h>ello`
 <br>
-<br>Mode two examples:
+<br><strong>db.txt Mode two options:</strong>
 <br>`<h:ello`
 <br>`<h-ello`
 <br>`<h>ello`
 <br>
-<br>Mode two connect:
+<br><strong>db.txt Mode two connect:</strong>
 <br>`<h:>ello`
 <br>`<h->ello`
-<br>`<test><h:><h->`
+<br>`<x-><h:><h->`
 <br>
-<br>Mode three:
-<br>`StrandLengthMode: 1` `CtrlScanOnlyMode: 0` 
-<br>In this mode there is no mode one `:` or `-` so the shortcut is the first three keys `StrandLength: 3` 
-<br>`hello` 
-<br>Press `h` `e` `l` for output `lo` 
+<br><strong>Mode three:</strong>
+<br><sub><sub>se.txt</sub></sub>
+<br>`StrandLengthMode: 1`
+<br>`CtrlScanOnlyMode: 0`
+<br>`StrandLength: 3`
 <br>
-<br>Mode four:
+<br>In this mode the shortcut is the first three keys.
+<br><sub><sub>db.txt</sub></sub>
+<br>`hello`
+<br>
+<br>Press `h` `e` `l` for output `lo`.
+<br>
+<br><strong>Mode four:</strong>
+<br><sub><sub>se.txt</sub></sub>
 <br>`CloseCtrlMode: 1`
-<br>Press `ctrl` to manually scan db.txt for shortcut
-<br>`strand: <test` <strong>`>`</strong>
+<br><sub><sub>db.txt</sub></sub>
+<br>`h>ello` 
+<br>Press `H` `RIGHT_CTRL`
+<br><sub><sub>dnaspider.exe</sub></sub>
+<br>`strand:` `h` <strong>`>`</strong>
 <br>
-<br>🐱‍👤 Note:
-<br>After changing a setting in <strong>se.txt</strong>, press `ctrl` `s` `e` or `<se` for settings to take effect without restarting program
+<br><strong>🐱‍👤 Note:</strong>
+<br>After changing a setting in <strong>se.txt</strong>, press `RIGHT_CTRL` `S` `E ` or `<se` for settings to take effect without restarting program or press `CTRL + S` if editing se.txt in Notepad or Code. Title must read `se.txt - Notepad` or `Se.txt - Visual Studio Code` for `CTRL + S`.
+<br><sub><sub>se.txt</sub></sub>
 <br>`strand: <se`
 <br>
-<br>Cheat sheet:
+<br><strong>Repeat</strong>
+<br>Press `SCROLL LOCK` to repeat the last ran code.
+<br>Repeat will remember the strand if you use `>`.
+<br>Example:
+<br>`h>ello`
+<br>
+<br><strong>Cheat sheet:</strong>
 <br>Input `i` Output `o`
 <br>`i:o` One button shortcut | `strand: i`
 <br>`ii:o` Two button shortcut | `strand: ii`
 <br>`i-o` One button shortcut with auto backspace `i` 
-<br>`i>o` One button shortcut variant
+<br>`i>o` One button shortcut variant | `SCROLL LOCK` Remember `i`
 <br>`i:>o` The `>` is ignored. Same as `i:o`
 <br>`i->o` The `>` is ignored. Same as `i-o`
 <br>Connect:
-<br>`<i:>o` Can also be called with `ctrl` release `ctrl` `i` | `strand: <i`
+<br>`<i:>o` Can also be called with `RIGHT_CTRL` release `RIGHT_CTRL` `I` or `ESC + COMMA` `I` | `strand: <i`
 <br>`<i->o` Connect variant | `strand: <i`
 <br>`i:o<i:>` Output will be `oo` | `strand: i`
 <br>
-
