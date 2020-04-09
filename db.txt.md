@@ -80,8 +80,9 @@ Each line in c:\dna\db.txt is for its own custom shortcut (input)
 <br><sub><sub>se.txt</sub></sub>
 <br>`CloseCtrlMode: 1`
 <br><sub><sub>db.txt</sub></sub>
-<br>`h>ello` 
-<br>Press `H` `RIGHT_CTRL`
+<br>`h>ello`
+<br><br>Press `H` `RIGHT_CTRL` or `COMMA + ESC` `H` to run.
+<br>Press `SCROLL LOCK` to repeat.
 <br><sub><sub>dnaspider.exe</sub></sub>
 <br>`strand:` `h` <strong>`>`</strong>
 <br>
@@ -104,8 +105,8 @@ Each line in c:\dna\db.txt is for its own custom shortcut (input)
 <br>`i>o` One button shortcut variant | `SCROLL LOCK` Remember `i`
 <br>`i:>o` The `>` is ignored. Same as `i:o`
 <br>`i->o` The `>` is ignored. Same as `i-o`
-<br>Connect:
-<br>`<i:>o` Can also be called with `RIGHT_CTRL` release `RIGHT_CTRL` `I` or `ESC + COMMA` `I` | `strand: <i`
+<br><strong>Connect:</strong>
+<br>`<i:>o` Can also be called with `RIGHT_CTRL` release `RIGHT_CTRL` `I` or `COMMA + ESC` `I` | `strand: <i`
 <br>`<i->o` Connect variant | `strand: <i`
 <br>`i:o<i:>` Output will be `oo` | `strand: i`
 <br>
