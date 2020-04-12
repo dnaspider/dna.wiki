@@ -15,6 +15,7 @@ Keyboard Shortcut | Command
 `X + Esc` | Exit
 `Equal + Esc` | Repeat
 `Comma + Esc` | `<`
+`Left_Shift + Right_Ctrl` | `<`
 `Right_Ctrl` | Toggle `<`<br><sub><sub>se.txt</sub></sub><br>`CtrlKey:`<strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong>
 `Scroll Lock` | Repeat<br><sub><sub>se.txt</sub></sub><br>`RepeatKey:`<strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong>
 `Pause Break` | Reset strand<br>Pause/Resume
