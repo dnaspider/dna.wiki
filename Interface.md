@@ -2,21 +2,21 @@
 ## Interface
 Keyboard Shortcut | Command
 --- | ---
-<span title="====dnaspider.exe====&#13;strand: <&#13;strand: <d&#13;strand: <db">`<db`</span><br><span title="Press RIGHT_CTRL D B">Ctrl D B</span> | Output database<br> (C:\dna\db.txt) <br>to console
-<span title="====dnaspider.exe====&#13;strand: <&#13;strand: <o&#13;strand: <od&#13;strand: <odb">`<odb`</span><br><span title="Press RIGHT_CTRL O D B">Ctrl O D B</span> | Open database
-<span title='Press Ctrl + S inside of Notepad.exe or Code.exe after editing C:/dna/se.txt to push settings to dnaspider.exe.&#13;&#13;The window has to have the following title: "se.txt - Notepad" or "se.txt - Visual Studio Code".'>`Ctrl + S` | Update settings<br>(C:\dna\se.txt)<br><sub><sub><span title="se.txt - Notepad">se.txt - Notepad</span><br><span title="se.txt - Visual Studio Code">se.txt - Visual Studio Code</span></sub></sub>
-<span title="====dnaspider.exe====&#13;strand: <&#13;strand: <s&#13;strand: <se">`<se`</span><br><span title="Press RIGHT_CTRL S E">Ctrl S E</span> | Update settings and <br> output to console<br><sub><sub>se.txt</sub></sub><br><span title="Output all settings to console.">`ShowSettings: 1`</span>
-<span title="====dnaspider.exe====&#13;strand: <&#13;strand: <o&#13;strand: <os&#13;strand: <ose">`<ose`</span><br><span title="Press RIGHT_CTRL O S E">Ctrl O S E</span> | Open settings
-<span title="====dnaspider.exe====&#13;strand: <&#13;strand: <x&#13;strand: <xy">`<xy`<br><span title="Press RIGHT_CTRL X Y">Ctrl X Y</span> | Print X, Y coordinates<br>`<xy:0,0>`
-`Esc` | Stop
-`H + Esc` | Toggle visibility
-`P + Esc` | Print `<xy:>`
-`R + Esc` | Print `<rgb:>` <br><sub><sub><span title="Right click desktop > Display settings > Scale and layout > Change the size of text apps, and other items > 100%">Display settings: <strong>Scale 100%</strong></span></sub></sub>
-`X + Esc` | Exit
-`Equal + Esc` | Repeat
-`Comma + Esc` | `<`
-`Left_Shift + Right_Ctrl` | `<`
-`Right_Ctrl` | Toggle `<`<br><sub><sub>se.txt</sub></sub><br>`CtrlKey:`<strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong>
-`Scroll Lock` | Repeat<br><sub><sub>se.txt</sub></sub><br>`RepeatKey:`<strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong>
-`Pause Break` | Reset strand<br>Pause/Resume
-`Shift + Pause Break` | Clear strand
+<span title="Press RIGHT_CTRL D B&#13;&#13;==========se.txt====&#13;CtrlKey: 163">`RIGHT_CTRL` `D` `B`</span> | Output database to console <br><sub><sub><a href="https://github.com/dnaspider/dna/releases" title="dnaspider.exe">dnaspider.exe</a></sub></sub><br><span title="====dnaspider.exe====&#13;strand: <&#13;strand: <d&#13;strand: <db">`strand: <db`</span><br><sub><sub><a href="https://github.com/dnaspider/dna/wiki/Settings" title="Settings C:/dna/se.txt">se.txt</a></sub></sub><br><span title="Settings C:/dna/se.txt">`StockInterfaceControls: 1`<br>`Database: C:/dna/db.txt`</span>
+<span title="Press RIGHT_CTRL O D B&#13;&#13;==========se.txt====&#13;CtrlKey: 163">`RIGHT_CTRL` `O` `D` `B`</span> | Open database<br><sub><sub><span title="dnaspider.exe">dnaspider.exe</span></sub></sub><br><span title="====dnaspider.exe====&#13;strand: <&#13;strand: <o&#13;strand: <od&#13;strand: <odb">`strand: <odb`</span><br><sub><sub><span title="Settings C:/dna/se.txt">se.txt</span></sub></sub><br><span title="Settings C:/dna/se.txt">`StockInterfaceControls: 1`</span>
+<span title='Press LEFT_CTRL + S inside of Notepad.exe or Code.exe after editing C:/dna/se.txt to push settings to dnaspider.exe.&#13;&#13;The window has to have the following title: "se.txt - Notepad" or "se.txt - Visual Studio Code".'>`LEFT_CTRL + S` | Update settings <br><br>Valid window title:<br>`se.txt - Notepad` or <br>`se.txt - Visual Studio Code`<br><sub><sub><span title="Settings C:/dna/se.txt">se.txt</span></sub></sub><br><span title="Settings C:/dna/se.txt">`SeHotReload_CtrlS: 1`</span>
+<span title="Press RIGHT_CTRL S E&#13;&#13;==========se.txt====&#13;CtrlKey: 163">`RIGHT_CTRL` `S` `E`</span> | Update settings and output to console<br><sub><sub>dnaspider.exe</sub></sub><br><span title="====dnaspider.exe====&#13;strand: <&#13;strand: <s&#13;strand: <se">`strand: <se`</span><br><sub><sub>se.txt</sub></sub><br>`StockInterfaceControls: 1`<br>`ShowSettings: 1`
+<span title="Press RIGHT_CTRL O S E&#13;&#13;==========se.txt====&#13;CtrlKey: 163">`RIGHT_CTRL` `O` `S` `E`</span> | Open settings <br><sub><sub>dnaspider.exe</sub></sub><br><span title="====dnaspider.exe====&#13;strand: <&#13;strand: <o&#13;strand: <os&#13;strand: <ose">`strand: <ose`</span><br><sub><sub>se.txt</sub></sub><br>`StockInterfaceControls: 1`
+<span title="Press RIGHT_CTRL X Y&#13;&#13;==========se.txt====&#13;CtrlKey: 163">`RIGHT_CTRL` `X` `Y`</span> | Print 🖱️ X, Y coordinates<br>`<xy:0,0>`<br><sub><sub>dnaspider.exe</sub></sub><br><span title="====dnaspider.exe====&#13;strand: <&#13;strand: <x&#13;strand: <xy">`strand: <xy`</span><br><sub><sub>se.txt</sub></sub><br>`StockInterfaceControls: 1`
+`ESC` | Stop
+`H + ESC` | Toggle visibility
+`P + ESC` | Print 🖱️ `<xy:>`
+`R + ESC` | Print `<rgb:>` <br><br><span title="Right click desktop > Display settings > Scale and layout > Change the size of text apps, and other items > 100%">Display settings: <strong>Scale 100%</strong></span>
+`X + ESC` | Exit
+`EQUAL + ESC` | Repeat
+`COMMA + ESC` | <span title="====dnaspider.exe====&#13;strand: <">`<`</span> <span title="==========se.txt====&#13;CloseCtrlMode: 1">`>`
+<span title="LEFT_SHIFT + CtrlKey: 163">`LEFT_SHIFT + RIGHT_CTRL` | <span title="====dnaspider.exe====&#13;strand: <">`<`</span> <br><sub><sub>se.txt</sub></sub><br><span title="Settings C:/dna/se.txt">`CtrlKey:`</span><strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;&#13;163: RIGHT_CTRL">`163`</a></strong>
+<span title="CtrlKey: 163">`RIGHT_CTRL`</span> | Toggle <span title="====dnaspider.exe====&#13;strand: <">`<`</span><br><sub><sub>se.txt</sub></sub><br><span title="Settings C:/dna/se.txt">`CtrlKey:`</span><strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;&#13;163: RIGHT_CTRL">`163`</a></strong>
+<span title="RepeatKey: 145">`SCROLL_LOCK`</span> | Repeat<br><sub><sub>se.txt</sub></sub><br><span title="Settings C:/dna/se.txt">`RepeatKey:`</span><strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;&#13;145: SCROLL_LOCK">`145`</a></strong>
+`PAUSE_BREAK` | Reset strand<br>Pause/Resume
+`SHIFT + PAUSE_BREAK` | Clear strand
