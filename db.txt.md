@@ -43,8 +43,8 @@ Each line in c:\dna\db.txt is for its own custom shortcut (input)
 <br>
 <br><strong>Mode two:</strong>
 <br>`<e->Enjoy` 
-<br>In this mode shortcuts must start with a `<`.
-<br>To initialize mode two you must press `RIGHT_CTRL` first.
+<br>In this mode shortcuts must start with a <span title="====dnaspider.exe====&#13;strand: <">`<`</span>.
+<br>To initialize mode two you must press `LEFT_SHIFT + RIGHT_CTRL`, `COMMA + ESCAPE`, or `RIGHT_CTRL` first.
 <br><sub><sub>dnaspider.exe</sub></sub>
 <br>`strand: <`
 <br>
@@ -94,9 +94,9 @@ Each line in c:\dna\db.txt is for its own custom shortcut (input)
 <br>`strand: <se`
 <br>
 <br><strong>Repeat</strong>
-<br>Press `SCROLL LOCK` or `EQUAL + ESC` to repeat the last code that ran.
+<br>Press `SCROLL_LOCK` or `EQUAL + ESC` to repeat the last code that ran.
 <br>Repeat key will remember the strand if you use `>` between input and output or are in `StrandLengthMode: 1`.
-<br>Example:
+<br><sub><sub>db.txt</sub></sub>
 <br>`h>ello`
 <br><span title='"StrandLengthMode: 1" option'>`hello`</span>
 <br>
@@ -104,7 +104,7 @@ Each line in c:\dna\db.txt is for its own custom shortcut (input)
 <br>`i:o` One button shortcut | `strand: i`
 <br>`ii:o` Two button shortcut | `strand: ii`
 <br>`i-o` One button shortcut with auto backspace `i` 
-<br>`i>o` One button shortcut variant | `SCROLL LOCK` Remember `i`
+<br>`i>o` One button shortcut variant | `SCROLL_LOCK` Remember `i`
 <br>`i:>o` The `>` is ignored. Same as `i:o`
 <br>`i->o` The `>` is ignored. Same as `i-o`
 <br><strong>Connect:</strong>
