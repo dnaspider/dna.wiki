@@ -16,7 +16,7 @@ Keyboard Shortcut | Command
 `EQUAL + ESC` | Repeat
 `COMMA + ESC` | <span title="====dnaspider.exe====&#13;strand: <">`<`</span> <span title="==========se.txt====&#13;CloseCtrlMode: 1">`>`
 <span title="LEFT_SHIFT + CtrlKey: 163">`LEFT_SHIFT + RIGHT_CTRL` | <span title="====dnaspider.exe====&#13;strand: <">`<`</span> <br><sub><sub>se.txt</sub></sub><br><span title="Settings C:/dna/se.txt">`CtrlKey:`</span><strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;&#13;163: RIGHT_CTRL">`163`</a></strong>
-<span title="CtrlKey: 163">`RIGHT_CTRL`</span> | Toggle <span title="====dnaspider.exe====&#13;strand: <">`<`</span><br><sub><sub>se.txt</sub></sub><br><span title="Settings C:/dna/se.txt">`CtrlKey:`</span><strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;&#13;163: RIGHT_CTRL">`163`</a></strong>
+<span title="CtrlKey: 163">`RIGHT_CTRL`</span> | Toggle <span title="====dnaspider.exe====&#13;strand: <&#13;strand: &#13;strand: <&#13;strand: ">`<`</span><br><sub><sub>se.txt</sub></sub><br><span title="Settings C:/dna/se.txt">`CtrlKey:`</span><strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;&#13;163: RIGHT_CTRL">`163`</a></strong>
 <span title="RepeatKey: 145">`SCROLL_LOCK`</span> | Repeat<br><sub><sub>se.txt</sub></sub><br><span title="Settings C:/dna/se.txt">`RepeatKey:`</span><strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;&#13;145: SCROLL_LOCK">`145`</a></strong>
-`PAUSE_BREAK` | Reset strand<br>Pause/Resume
-`SHIFT + PAUSE_BREAK` | Clear strand
+`PAUSE_BREAK` | Reset strand <br>Pause/Resume
+`SHIFT + PAUSE_BREAK` | Clear strand <br><sub><sub>dnaspider.exe</sub></sub><br>`strand: `
