@@ -53,6 +53,8 @@
 <br>`SeHotReload_CtrlS: 1`
 <br>`SeDbClearStrand_CtrlS: 1`
 <br>`Assume: 0`
+<br>`Editor: Notepad`
+<br>`Editor1: Visual Studio Code`
 <br>`Exit_EscX: 1`
 ## Explained
 Setting | Value | Description
@@ -107,9 +109,11 @@ Setting | Value | Description
 `AutoBs_EscH:` | <a title="true">`1`</a> | Auto press backspace once right after `H + ESC` is pressed (Toggle visibility).
 `CommaSleep:` | 150 | `<,>` 150ms sleep.
 `StockInterfaceControls:` | <a title="true">`1`</a> | If <span title="True">`StockInterfaceControls: 1`</span>, enable stock controls:<br><span title="RIGHT_CTRL O D B">`<odb`</span>  Open database<br><span title="RIGHT_CTRL O S E">`<ose`</span>  Open settings<br><span title="RIGHT_CTRL X Y">`<xy`</span>  Print `<xy:>`<br><span title="RIGHT_CTRL S E">`<se`</span>  Load Settings<br><span title="RIGHT_CTRL S SPACE S">`<s s`</span>  Toggle `ShowStrand:`<br><span title="RIGHT_CTRL S SPACE O">`<s o`</span>  Toggle `ShowOuts:`<br><span title="RIGHT_CTRL Q SPACE S">`<q s`</span>  Toggle `<` scan only `CtrlScanOnlyMode:`<br><span title="RIGHT_CTRL C SPACE Q">`<c q`</span>  Toggle `CloseCtrlMode:`<br><span title="RIGHT_CTRL Q SPACE K">`<q k`</span>  Change `<` key `CtrlKey:`<br><span title="RIGHT_CTRL S SPACE L M">`<s lm`</span>  Toggle `StrandLengthMode:`<br><span title="RIGHT_CTRL S SPACE L E">`<s le`</span> Change `StrandLength:`<br><span title="RIGHT_CTRL R SPACE E">`<r e`</span>  Change `RepeatKey:`<br><span title="RIGHT_CTRL D SPACE B">`<d b`</span>  Change `Database:`<br>Hold `RIGHT_CTRL` `LEFT_CTRL` or `ESC` on startup:  Change `<` key<br>Hold `O` on startup:  `ShowStrand: 1` `ShowOuts: 1`<hr>If <span title="false">`StockInterfaceControls: 0`</span>, stock controls will disable.<br>Manually add the options below to db.txt to override the stock controls:<pre>`<odb:<'open database><winr:>C:\Users\dnaspider\OneDrive\dna\db.txt<enter>`<br>`<ose:<'open settings><winr:>C:\dna\se.txt<enter>`<br>`<se:<'update settings><se>`<br>`<winr:><win>r<win-><,>`</pre>Also use `P + ESC` instead of <span title="RIGHT_CTRL X Y">`<xy`</span> to print `<xy:>`.
-`SeHotReload_CtrlS:` |  <a title="true">`1`</a> | If in se.txt via Notepad or VSCode, and press `Left_Ctrl + S` on the keyboard, auto reload se.txt. Note: The window title must read `se.txt - Notepad` or `se.txt - Visual Studio Code` for `LEFT_CTRL + S`.
+`SeHotReload_CtrlS:` |  <a title="true">`1`</a> | If in se.txt via Notepad or VSCode, and press `LEFT_CTRL + S` on the keyboard, auto reload se.txt. Note: The window title must read `se.txt - Notepad` or `se.txt - Visual Studio Code` for `LEFT_CTRL + S`.
 `SeDbClearStrand_CtrlS:` |  <a title="true">`1`</a> | If in se.txt or db.txt via Notepad or VSCode and pressed `LEFT_CTRL + S`, auto clear input strand.
 `Assume:` | <a title="false">`0`</a> | Non strict mode.
+`Editor:` | `Notepad` | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
+`Editor1:` | `Visual Studio Code` | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
 `Exit_EscX:` | <a title="true">`1`</a> | Press `X + ESC` to exit.
 ## 🐱‍👤 Note
 To reset se.txt and db.txt, delete c:/dna folder then restart dnaspider.exe and press 1.
