@@ -1,4 +1,4 @@
-Here is a sample for a shortcut that will run dfrgui.exe and optimize c:\ drive.
+Here is a sample of a shortcut that will run dfrgui.exe and optimize c:\ drive.
 <br>Save sample to `C:\dna\db.txt`.
 <br>To run sample, open dnaspider.exe as administrator then press `RIGHT_CTRL` `O` `P` `T`, `ESC + COMMA` `O` `P` `T`, or `LEFT_SHIFT + RIGHT_CTRL` `O` `P` `T`.
 <br>Repeat: `SCROLL_LOCK` or `ESC + EQUAL`.
