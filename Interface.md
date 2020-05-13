@@ -12,6 +12,7 @@ Keyboard Shortcut | Command
 `H + ESC` | Toggle visibility
 `P + ESC` | Print 🖱️ `<xy:>`
 `R + ESC` | Print `<rgb:>` <br><br><span title="Right click desktop > Display settings > Scale and layout > Change the size of text apps, and other items > 100%">Display settings: <strong>Scale 100%</strong></span>
+`A + ESC` | Print `<app:TITLE>` <br><br>Select an app then select <br>db.txt and press `A + ESC` 
 `X + ESC` | Exit
 `EQUAL + ESC` | Repeat
 `COMMA + ESC` | <span title="====dnaspider.exe====&#13;strand: <">`<`</span> <span title="==========se.txt====&#13;CloseCtrlMode: 1">`>`
