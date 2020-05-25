@@ -52,6 +52,8 @@
 `<rand>` | ⌨ Print random lowercase letter | `test-><rand>`
 `<Rand>` | ⌨ Print random uppercase letter | `test-><Rand>`
 `<Rand:>` | ⌨ Print random lowercase or uppercase letter | `test-><Rand:>`
+`<cb:>` | Clipboard | `test-><cb:Test>`
+`<replace:>` | Regex replace cb | `test-><replace:T,t>`
 
 `<a:>`
 `<alt>`
