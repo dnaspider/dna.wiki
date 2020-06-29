@@ -52,8 +52,9 @@
 `<rand>` | ⌨ Print random lowercase letter | `test-><rand>`
 `<Rand>` | ⌨ Print random uppercase letter | `test-><Rand>`
 `<Rand:>` | ⌨ Print random lowercase or uppercase letter | `test-><Rand:>`
-`<cb:>` | Clipboard | `test-><cb:Test>`
+`<cb:>` | Set clipboard | `test-><cb:Test>`
 `<replace:>` | Regex replace cb | `test-><replace:T,t>`
+<span title="Signature &#13;<ifcb: clipboard data> or <ifcb: cb, 1, 333>  (default) &#13;<ifcb: cb, *, ms, else->  (If fail, run <else->) &#13;<ifcb: cb, *, ms, <else->  (If fail, run <else->, then reconnect) ">`<ifcb:>`</span> | If clipboard | `test-><ifcb:Test>1`
 
 `<a:>`
 `<alt>`
@@ -83,6 +84,7 @@
 `<f11>`
 `<f12>`
 `<home>`
+`<ifcb:>`
 `<ins>`
 `<lc>`
 `<lh>`
