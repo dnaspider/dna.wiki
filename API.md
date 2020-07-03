@@ -54,7 +54,13 @@
 `<Rand:>` | ⌨ Print random lowercase or uppercase letter | `test-><Rand:>`
 `<cb:>` | Set clipboard | `test-><cb:Test>`
 `<replace:>` | Regex replace cb | `test-><replace:T,t>`
-<span title="Signature &#13;<ifcb: clipboard data> or <ifcb: cb, 1, 333>  (default) &#13;<ifcb: cb, *, ms, else->  (If fail, run <else->) &#13;<ifcb: cb, *, ms, <else->  (If fail, run <else->, then reconnect) ">`<ifcb:>`</span> | If clipboard | `test-><ifcb:Test>1`
+<span title="Signature &#13;<ifcb: clipboard data> or <ifcb: cb, 1, 333>  (default) &#13;<ifcb: cb, *, ms, else->  (If fail, run <else->) &#13;<ifcb: cb, *, ms, <else->  (If fail, run <else->, then reconnect) ">`<ifcb: x>`</span> | If cb equal: | `test-><ifcb: test>1`
+`<ifcb!:>` | If cb not equal:
+`<ifcbf:>` | If cb find:
+`<ifcbg:>` | If cb greater than:
+`<ifcbge:>` | If cb greater than or equal to:
+`<ifcbl:>` | If cb less than:
+`<ifcble:>` | If cb less than or equal to:
 
 `<a:>`
 `<alt>`
@@ -85,6 +91,12 @@
 `<f12>`
 `<home>`
 `<ifcb:>`
+`<ifcb!:>`
+`<ifcbf:>`
+`<ifcbg:>`
+`<ifcbge:>`
+`<ifcbl:>`
+`<ifcble:>`
 `<ins>`
 `<lc>`
 `<lh>`
