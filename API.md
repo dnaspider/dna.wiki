@@ -34,9 +34,9 @@
 `<speed:>` | ⌛ Output speed <br><br>Reverts to 0 when finished | `test-<speed:1000>...`
 <span title='Signature &#13;<app: TITLE, *1, 333ms, else:> &#13;&#13;Use "<" to reconnect &#13;<app: TITLE, *1, 333ms, <else:>'>`<app:>`</span> | Show and set app to foreground via TITLE <br><br>Select an app then select db.txt and press <br>`A + ESC` for `<app:TITLE>` | <span title='Clear strand then press "test1" will auto backspace the input "test1" &#13;then will look for an app with the title "untitled - notepad" and if found &#13;will continue running to print "1" otherwise will stop.'>`test1-><app:Untitled - Notepad>1`</span><br><br><span title='Clear strand then press "test2" will auto backspace the input "test2" &#13;then will look for an app with the title "untitled - notepad" up to 10 &#13;times every 555 ms and if found will continue running to print "1" &#13;otherwise will link to "else:" and print "0".'>`test2-><app: untitled - notepad, 10, 555, else:>1`</span><br><br><span title='Use "<" to reconnect &#13;&#13;If "*untitled - notepad" not found, will link to "<else:>" &#13;to print "0" then will reconnect to print "1".'>`test3-><app: *untitled - notepad, 10, 555, <else:>1`</span><br><br>`<else:>0`
 <span title='Signature &#13;<App: TITLE, *1, 333ms, else:> &#13;&#13;Use "<" to reconnect &#13;<App: TITLE, *1, 333ms, <else:>'>`<App:>`</span> | Continue if app in foreground
-`<'>` | Comments | `test:<'comments>`
-`<''>` | Ignore right | `test:<''comment out>ignored`
-`<'''>` | Ignore rest of lines in db.txt<br><br>Place `<'''block>` in the beginning of a line in db.txt to not scan following lines
+`<'>` | db.txt comments | `test:<'comments>`
+`<''>` | db.txt ignore right | `test:<''comment out>ignored`
+`<'''>` | db.txt ignore below<br><br>Place `<'''block>` in the beginning of a line
 `<yesno:>` | Verify message | `test:<yesno:Continue?>`
 `<beep>` | Alert sound
 `<a:>` | ⌨ Alt codes, emoji | <span title='Press "test" to print the ⏱ emoji'>`test-<a:23F1>`</span><br> [⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
@@ -54,13 +54,13 @@
 `<Rand:>` | ⌨ Print random lowercase or uppercase letter | `test-><Rand:>`
 `<cb:>` | Set clipboard | `test-><cb:Test>`
 `<replace:>` | Regex replace cb | `test-><replace:T,t>`
-<span title="Signature &#13;<ifcb: clipboard data> or <ifcb: cb, 1, 333>  (default) &#13;<ifcb: cb, *, ms, else->  (If fail, run <else->) &#13;<ifcb: cb, *, ms, <else->  (If fail, run <else->, then reconnect) ">`<ifcb: x>`</span> | If cb equal: | `test-><ifcb: test>1`
-`<ifcb!:>` | If cb not equal:
-`<ifcbf:>` | If cb find:
-`<ifcbg:>` | If cb greater than:
-`<ifcbge:>` | If cb greater than or equal to:
-`<ifcbl:>` | If cb less than:
-`<ifcble:>` | If cb less than or equal to:
+<span title="Signature &#13;<ifcb: clipboard data> or <ifcb: cb, 1, 333>  (default) &#13;<ifcb: cb, *, ms, else->  (If fail, run <else->) &#13;<ifcb: cb, *, ms, <else->  (If fail, run <else->, then reconnect) ">`<ifcb: x>`</span> | ⌨ If cb equal to: | `test-><ifcb: test>1`
+`<ifcb!:>` | ⌨ If cb not equal to:
+`<ifcbg:>` | ⌨ If cb greater than:
+`<ifcbge:>` | ⌨ If cb greater than or equal to:
+`<ifcbl:>` | ⌨ If cb less than:
+`<ifcble:>` | ⌨ If cb less than or equal to:
+`<ifcbf:>` | ⌨ If cb find: (regex_search) | `test-><'search once><ifcbf: ^https>1`<br>`<test-><'search loop><ifcbf: ^https, 1, 1000, test->1`
 
 `<a:>`
 `<alt>`
