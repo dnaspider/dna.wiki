@@ -54,13 +54,13 @@
 `<Rand:>` | ⌨ Print random lowercase or uppercase letter | `test-><Rand:>`
 `<cb:>` | Set clipboard | `test-><cb:Test>`
 `<replace:>` | Regex replace cb | `test-><replace:T,t>`
-<span title="Signature &#13;<ifcb: clipboard data> or <ifcb: cb, 1, 333>  (default) &#13;<ifcb: cb, *, ms, else->  (If fail, run <else->) &#13;<ifcb: cb, *, ms, <else->  (If fail, run <else->, then reconnect) ">`<ifcb: x>`</span> | ⌨ If cb equal to: | `test-><ifcb: test>1`
-`<ifcb!:>` | ⌨ If cb not equal to:
-`<ifcbg:>` | ⌨ If cb greater than:
-`<ifcbge:>` | ⌨ If cb greater than or equal to:
-`<ifcbl:>` | ⌨ If cb less than:
-`<ifcble:>` | ⌨ If cb less than or equal to:
-`<ifcbf:>` | ⌨ If cb find: (regex_search) | `test-><'search once><ifcbf: ^https>1`<br>`<test-><'search loop><ifcbf: ^https, 1, 1000, test->1`
+<span title="Signature &#13;<ifcb: clipboard data> or <ifcb: cb, 1, 333>  (default) &#13;<ifcb: cb, *, ms, else->  (If fail, run <else->) &#13;<ifcb: cb, *, ms, <else->  (If fail, run <else->, then reconnect) ">`<ifcb: x>`</span> | If cb equal to: | `test-><ifcb: test>1`
+`<ifcb!:>` | If cb not equal to:
+`<ifcbg:>` | If cb greater than:
+`<ifcbge:>` | If cb greater than or equal to:
+`<ifcbl:>` | If cb less than:
+`<ifcble:>` | If cb less than or equal to:
+`<ifcbf:>` | If cb find: (regex_search) | `test-><'search once><ifcbf: ^https>1`<br>`<test-><'search loop><ifcbf: ^https, 1, 1000, test->1`
 
 `<a:>`
 `<alt>`
