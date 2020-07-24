@@ -13,6 +13,7 @@
 <br>`CloseCtrlMode: 1`
 <br>`RepeatKey: 145`
 <br>`AutoBs_RepeatKey: 0`
+<br>`RgbScaleLayout: 1.00`
 <br>`Frequency: 150`
 <br>`Ignore_A-Z: 0`
 <br>`Ignore_0-9: 0`
@@ -72,6 +73,7 @@ Setting | Value | Description
 `CloseCtrlMode:` | <span title="true">`1`</span> | `CtrlKey` or `COMMA + ESC` to manually scan c:/dna/db.txt.
 `RepeatKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong> | Press `RepeatKey` or `EQUAL + ESC` to repeat. <br>145: `SCROLL_LOCK` key.
 `AutoBs_RepeatKey:` | <span title="false">`0`</span> | If <span title="true">`AutoBs_RepeatKey: 1`</span>, auto press BACKSPACE once right after <span title="RepeatKey: 145 &#13;Pause_Break">`RepeatKey`</span> is pressed.
+`RgbScaleLayout:` | <a title='100%&#13;&#13;Desktop -> Display settings -> Scale and layout -> 100%'>`1.00`</a> | Setting for <span title="R + ESC">`<rgb:>`</span>
 `Frequency:` | <a title="ms">`150`</a> | Input frequency
 `Ignore_A-Z:` | <span title="false">`0`</span> | Ignore A-Z input
 `Ignore_0-9:` | <span title="false">`0`</span> | Ignore 0-9 input
