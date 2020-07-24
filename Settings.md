@@ -11,6 +11,7 @@
 <br>`StrandLengthMode: 0`
 <br>`StrandLength: 3`
 <br>`CloseCtrlMode: 1`
+<br>`CloseCtrlSpacer: 115`
 <br>`RepeatKey: 145`
 <br>`AutoBs_RepeatKey: 0`
 <br>`RgbScaleLayout: 1.00`
@@ -71,6 +72,7 @@ Setting | Value | Description
 `StrandLengthMode:` | <span title="true">`1`</span> | Auto scan <a title="C:\dna\db.txt">`Database`</a> if the input strand length equals <a title="3">`StrandLenth`</a> and does not start with <a title="CtrlKey input">`<`</a>. Use `CloseCtrlMode: 1` to manually scan.
 `StrandLength:` | `3` | `StrandLenghthMode` option.
 `CloseCtrlMode:` | <span title="true">`1`</span> | `CtrlKey` or `COMMA + ESC` to manually scan c:/dna/db.txt.
+`CloseCtrlSpacer:` | <span title="ms">`115`</span> | `CloseCtrlMode: 1` `CtrlKey` `CloseCtrlSpacer` (115 milliseconds).
 `RepeatKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong> | Press `RepeatKey` or `EQUAL + ESC` to repeat. <br>145: `SCROLL_LOCK` key.
 `AutoBs_RepeatKey:` | <span title="false">`0`</span> | If <span title="true">`AutoBs_RepeatKey: 1`</span>, auto press BACKSPACE once right after <span title="RepeatKey: 145 &#13;Pause_Break">`RepeatKey`</span> is pressed.
 `RgbScaleLayout:` | <a title='100%&#13;&#13;Desktop -> Display settings -> Scale and layout -> 100%'>`1.00`</a> | Setting for <span title="R + ESC">`<rgb:>`</span>
