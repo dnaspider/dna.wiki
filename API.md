@@ -27,8 +27,10 @@
 `<lr>` | 🖱️ Left release
 `<rr>` | 🖱️ Right release
 `<mr>` | 🖱️ Middle release
-`<ls>` | 🖱️ Left scroll
-`<rs>` | 🖱️ Right scroll
+`<sl>` | 🖱️ Scroll left
+`<su>` | 🖱️ Scroll up
+`<sr>` | 🖱️ Scroll right
+`<sd>` | 🖱️ Scroll down
 `<sleep:1500>`<br><span title="Milliseconds sleep">`<ms:1500>`</span><br><span title="Shortcut syntax">`<,1500>`</span> | ⌛ Sleep | `test-<sleep:1000>1<ms:1000>2<,1000>3`
 <span title="150 millisecond delay">`<,>`</span> | ⌛ Dynamic sleep<br><br>PAUSE/ESCAPE loop option: <span title="⌛ <,*#>&#13;&#13;PAUSE/ESCAPE loop option&#13;&#13;<,*2> = 150 * 2 millisecond delay&#13;Extrapolates to: <,><,>&#13;&#13;Hold ESCAPE or press PAUSE_BREAK then ESCAPE to stop. &#13;&#13;Toggle PAUSE_BREAK to pause/resume ">`<,*2>`</span> | `<test->1<,>2<,*7>3` | <span title='<,> = 150 millisecond delay'>`CommaSleep: 150`</span>
 `<speed:>` | ⌛ Output speed <br><br>Reverts to 0 when finished | `test-<speed:1000>...`
@@ -103,7 +105,6 @@
 `<lc>`
 `<lh>`
 `<lr>`
-`<ls>`
 `<left>`
 `<menu>`
 `<mc>`
@@ -121,7 +122,6 @@
 `<rc>`
 `<rh>`
 `<rr>`
-`<rs>`
 `<rp>`
 `<right>`
 `<rgb:>`
@@ -130,6 +130,10 @@
 `<shift>`
 `<shift->`
 `<sleep:>`
+`<sl>`
+`<su>`
+`<sr>`
+`<sd>`
 `<space>`
 `<speed:>`
 `<tab>`
