@@ -67,6 +67,8 @@
 `<ifcble:>` | Continue if cb less than or equal to:
 `<ifcbf:>` | Continue if cb find: (regex_search) | `test-><'search once><ifcbf: ^https>1`<br><br>`<test-><'search loop><br><ifcbf: ^https, 1, 1000, test->1`
 `<ifcbF:>` | Continue if cb find:
+`<time>` | Output the time
+`<time:>` | Output timestamp
 
 `<a:>`
 `<alt>`
@@ -141,6 +143,8 @@
 `<space>`
 `<speed:>`
 `<tab>`
+`<time>`
+`<time:>`
 `<up>`
 `<v>`
 `<win>`
