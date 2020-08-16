@@ -4,6 +4,7 @@
 <br>`ShowIntro: 0`
 <br>`ShowStrand: 1`
 <br>`MultiStrand: 1`
+<br>`ShowMultiStrand: 1`
 <br>`ShowOuts: 0`
 <br>`OutsTemplate: strand: `
 <br>`Database: C:\dna\db.txt`
@@ -65,7 +66,8 @@ Setting | Value | Description
 `ShowSettings:` | <span title="false">`0`</span> | Show current settings (c:/dna/se.txt) after running <span title="RIGHT_CTRL S E">`<se`</span>.
 `ShowIntro:` | <span title="false">`0`</span> | Show beginner intro text when program starts.
 `ShowStrand:` | <span title="false">`0`</span> | Show <a href="https://github.com/dnaspider/dna/wiki/Input-map" title="===dnaspider.exe====&#13;strand: i&#13;strand: in&#13;strand: inp&#13;strand: inpu&#13;strand: input">⌨ input strand</a>.
-`MultiStrand:` | <span title="true">`1`</span> | Run multiple input strands
+`MultiStrand:` | <span title="true">`1`</span> | Run multiple input strands 
+`ShowMultiStrand:` | <span title="true">`1`</span> | Show multi strand input output messages
 `ShowOuts:` | <span title="false">`0`</span> | Show ⌨ output messages. Debug.
 `OutsTemplate:` | `strand: ` | Template text before ⌨ input strand.
 `Database:` | <span title="Cloud option&#13;&#13;C:\Users\USER_NAME\OneDrive\dna\db.txt">`C:\dna\db.txt`</span> | Db.txt location, extension.
