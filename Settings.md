@@ -3,6 +3,7 @@
 `ShowSettings: 0`
 <br>`ShowIntro: 0`
 <br>`ShowStrand: 1`
+<br>`ClearStrandKey: 19`
 <br>`MultiStrand: 1`
 <br>`ShowMultiStrand: 1`
 <br>`ShowOuts: 0`
@@ -18,34 +19,34 @@
 <br>`AutoBs_RepeatKey: 0`
 <br>`RgbScaleLayout: 1.00`
 <br>`Frequency: 150`
+<br>`Ignore_0-9: 1`
 <br>`Ignore_A-Z: 0`
-<br>`Ignore_0-9: 0`
-<br>`Ignore_F1-F12: 1`
 <br>`Ignore_Arrows: 1`
+<br>`Ignore_Backslash: 1`
+<br>`Ignore_Caps: 1`
+<br>`Ignore_Comma: 1`
+<br>`Ignore_Enter: 1`
+<br>`Ignore_Equal: 1`
 <br>`Ignore_Esc: 1`
+<br>`Ignore_F1-F12: 0`
+<br>`Ignore_Forwardslash: 1`
+<br>`Ignore_GraveAccent: 1`
+<br>`Ignore_LAlt: 1`
+<br>`Ignore_LBracket: 1`
+<br>`Ignore_LCtrl: 1`
+<br>`Ignore_LShift: 1`
+<br>`Ignore_Menu: 1`
+<br>`Ignore_Minus: 1`
+<br>`Ignore_NumPad: 1`
+<br>`Ignore_Period: 1`
+<br>`Ignore_Quote: 1`
+<br>`Ignore_RAlt: 1`
+<br>`Ignore_RBracket: 1`
+<br>`Ignore_RCtrl: 1`
+<br>`Ignore_RShift: 1`
+<br>`Ignore_Semicolon: 1`
 <br>`Ignore_Space: 0`
 <br>`Ignore_Tab: 1`
-<br>`Ignore_Enter: 1`
-<br>`Ignore_Caps: 1`
-<br>`Ignore_LShift: 1`
-<br>`Ignore_RShift: 1`
-<br>`Ignore_LAlt: 1`
-<br>`Ignore_RAlt: 1`
-<br>`Ignore_LCtrl: 1`
-<br>`Ignore_RCtrl: 1`
-<br>`Ignore_GraveAccent: 1`
-<br>`Ignore_Minus: 1`
-<br>`Ignore_Equal: 1`
-<br>`Ignore_LBracket: 1`
-<br>`Ignore_RBracket: 1`
-<br>`Ignore_Backslash: 1`
-<br>`Ignore_Semicolon: 1`
-<br>`Ignore_Quote: 1`
-<br>`Ignore_Comma: 1`
-<br>`Ignore_Period: 1`
-<br>`Ignore_Forwardslash: 1`
-<br>`Ignore_Menu: 1`
-<br>`Ignore_NumPad: 1`
 <br>`StartHidden: 0`
 <br>`ClearStrandAfterStockCtrls: 1`
 <br>`SlightPauseInBetweenConnects: 1`
@@ -66,6 +67,7 @@ Setting | Value | Description
 `ShowSettings:` | <span title="false">`0`</span> | Show current settings (c:/dna/se.txt) after running <span title="RIGHT_CTRL S E">`<se`</span>.
 `ShowIntro:` | <span title="false">`0`</span> | Show beginner intro text when program starts.
 `ShowStrand:` | <span title="false">`0`</span> | Show <a href="https://github.com/dnaspider/dna/wiki/Input-map" title="===dnaspider.exe====&#13;strand: i&#13;strand: in&#13;strand: inp&#13;strand: inpu&#13;strand: input">⌨ input strand</a>.
+`ClearStrandKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;19: SCRLK">`19`</a></strong>  | SCROLL_LOCK: Clear strand <br>LEFT_SHIFT + SCROLL_LOCK: Reset strand
 `MultiStrand:` | <span title="true">`1`</span> | Run multiple input strands 
 `ShowMultiStrand:` | <span title="true">`1`</span> | Show multi strand input output messages
 `ShowOuts:` | <span title="false">`0`</span> | Show ⌨ output messages. Debug.
@@ -81,34 +83,34 @@ Setting | Value | Description
 `AutoBs_RepeatKey:` | <span title="false">`0`</span> | If <span title="true">`AutoBs_RepeatKey: 1`</span>, auto press BACKSPACE once right after <span title="RepeatKey: 145 &#13;Pause_Break">`RepeatKey`</span> is pressed.
 `RgbScaleLayout:` | <a title='100%&#13;&#13;Desktop -> Display settings -> Scale and layout -> 100%'>`1.00`</a> | Setting for <span title="R + ESC">`<rgb:>`</span>
 `Frequency:` | <a title="ms">`150`</a> | Input frequency
-`Ignore_A-Z:` | <span title="false">`0`</span> | Ignore A-Z input
-`Ignore_0-9:` | <span title="false">`0`</span> | Ignore 0-9 input
-`Ignore_F1-F12:` | <span title="true">`1`</span> | Ignore F1-F12 input
+`Ignore_0-9:` | <span title="true">`1`</span> | Ignore 0-9 input
+`Ignore_A-Z:` | <span title="true">`1`</span> | Ignore A-Z input
 `Ignore_Arrows:` | <span title="true">`1`</span> | Ignore LEFT UP RIGHT DOWN input
-`Ignore_Esc:` | <span title="true">`1`</span> | Ignore ESCAPE input
-`Ignore_Space:` | <span title="false">`0`</span> | Ignore SPACE input
-`Ignore_Tab:` | <span title="true">`1`</span> | Ignore TAB input
-`Ignore_Enter:` | <span title="true">`1`</span> | Ignore ENTER input
-`Ignore_Caps:` | <span title="true">`1`</span> | Ignore CAPS_LOCK input
-`Ignore_LShift:` | <span title="true">`1`</span> | Ignore LEFT_SHIFT input
-`Ignore_RShift:` | <span title="true">`1`</span> | Ignore RIGHT_SHIFT input
-`Ignore_LAlt:` | <span title="true">`1`</span> | Ignore LEFT_ALT input
-`Ignore_RAlt:` | <span title="true">`1`</span> | Ignore RIGHT_ALT input
-`Ignore_LCtrl:` | <span title="true">`1`</span> | Ignore LEFT_CTRL input
-`Ignore_RCtrl:` | <span title="true">`1`</span> | Ignore RIGHT_CTRL input
-`Ignore_GraveAccent:` | <span title="true">`1`</span> | Ignore ` input
-`Ignore_Minus:` | <span title="true">`1`</span> | Ignore - input
-`Ignore_Equal:` | <span title="true">`1`</span> | Ignore = input
-`Ignore_LBracket:` | <span title="true">`1`</span> | Ignore [ input
-`Ignore_RBracket:` | <span title="true">`1`</span> | Ignore ] input
 `Ignore_Backslash:` | <span title="true">`1`</span> | Ignore \ input
-`Ignore_Semicolon:` | <span title="true">`1`</span> | Ignore ; input
-`Ignore_Quote:` | <span title="true">`1`</span> | Ignore ' input
+`Ignore_Caps:` | <span title="true">`1`</span> | Ignore CAPS_LOCK input
 `Ignore_Comma:` | <span title="true">`1`</span> | Ignore , input
-`Ignore_Period:` | <span title="true">`1`</span> | Ignore . input
+`Ignore_Enter:` | <span title="true">`1`</span> | Ignore ENTER input
+`Ignore_Equal:` | <span title="true">`1`</span> | Ignore = input
+`Ignore_Esc:` | <span title="true">`1`</span> | Ignore ESC input
+`Ignore_F1-F12:` | <span title="true">`1`</span> | Ignore F1 - F12 input
 `Ignore_Forwardslash:` | <span title="true">`1`</span> | Ignore / input
+`Ignore_GraveAccent:` | <span title="true">`1`</span> | Ignore ` input
+`Ignore_LAlt:` | <span title="true">`1`</span> | Ignore LEFT_ALT input
+`Ignore_LBracket:` | <span title="true">`1`</span> | Ignore [ input
+`Ignore_LCtrl:` | <span title="true">`1`</span> | Ignore LEFT_CTRL input
+`Ignore_LShift:` | <span title="true">`1`</span> | Ignore LEFT_SHIFT input
 `Ignore_Menu:` | <span title="true">`1`</span> | Ignore MENU key input
-`Ignore_NumPad:` | <span title="true">`1`</span> | Ignore NUMBER_PAD input
+`Ignore_Minus:` | <span title="true">`1`</span> | Ignore - input
+`Ignore_NumPad:` | <span title="true">`1`</span> | Ignore NUM_PAD input
+`Ignore_Period:` | <span title="true">`1`</span> | Ignore . input
+`Ignore_Quote:` | <span title="true">`1`</span> | Ignore " input
+`Ignore_RAlt:` | <span title="true">`1`</span> | Ignore RIGHT_ALT input
+`Ignore_RBracket:` | <span title="true">`1`</span> | Ignore ] input
+`Ignore_RCtrl:` | <span title="true">`1`</span> | Ignore RIGHT_CTRL input
+`Ignore_RShift:` | <span title="true">`1`</span> | Ignore RIGHT_SHIFT input
+`Ignore_Semicolon:` | <span title="true">`1`</span> | Ignore ; input
+`Ignore_Space:` | <span title="true">`1`</span> | Ignore SPACE_BAR input
+`Ignore_Tab:` | <span title="true">`1`</span> | Ignore TAB key input
 `StartHidden:` | <span title="false">`0`</span> | Hide dnaspider.exe on start.
 `ClearStrandAfterStockCtrls:` | <span title="true">`1`</span> | Auto clear input strand after <span title="S E">`se`</span> <span title="D B">`db`</span> <span title="RIGHT_CTRL S E">`<se`</span> <span title="RIGHT_CTRL D B">`<db`</span>.
 `SlightPauseInBetweenConnects:` | <span title="true">`1`</span> | 150ms pause.
