@@ -74,7 +74,7 @@ Setting | Value | Description
 `OutsTemplate:` | `strand: ` | Template text before ⌨ input strand.
 `Database:` | <span title="Cloud option&#13;&#13;C:\Users\USER_NAME\OneDrive\dna\db.txt">`C:\dna\db.txt`</span> | Db.txt location, extension.
 `CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key">`CtrlKey`</a> is pressed first.
-`CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> | Press <a title="163: ⌨ RIGHT_CTRL key">`CtrlKey`</a> to Toggle <a title="CtrlKey input">`<`</a>.
+`CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> | Press <a title="163: ⌨ RIGHT_CTRL key">`CtrlKey`</a> to Toggle <a title="CtrlKey input">`<`</a>.<br>LEFT_SHIFT + CtrlKey: `strand: <`
 `StrandLengthMode:` | <span title="true">`1`</span> | Auto scan <a title="C:\dna\db.txt">`Database`</a> if the input strand length equals <a title="3">`StrandLenth`</a> and does not start with <a title="CtrlKey input">`<`</a>. Use `CloseCtrlMode: 1` to manually scan.
 `StrandLength:` | `3` | `StrandLenghthMode` option.
 `CloseCtrlMode:` | <span title="true">`1`</span> | `CtrlKey` or `COMMA + ESC` to manually scan c:/dna/db.txt.
