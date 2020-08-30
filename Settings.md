@@ -68,7 +68,7 @@ Setting | Value | Description
 `ShowIntro:` | <span title="false">`0`</span> | Show beginner intro text when program starts.
 `ShowStrand:` | <span title="false">`0`</span> | Show <a href="https://github.com/dnaspider/dna/wiki/Input-map" title="===dnaspider.exe====&#13;strand: i&#13;strand: in&#13;strand: inp&#13;strand: inpu&#13;strand: input">⌨ input strand</a>.
 `ClearStrandKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;19: SCRLK">`19`</a></strong>  | SCROLL_LOCK: Clear strand <br>LEFT_SHIFT + SCROLL_LOCK: Reset strand
-`MultiStrand:` | <span title="true">`1`</span> | Run multiple input strands 
+`MultiStrand:` | <span title="true">`1`</span> | Run multiple input strands <br><strong>`CloseCtrlMode: 1`</strong>
 `ShowMultiStrand:` | <span title="true">`1`</span> | Show multi strand input output messages
 `ShowOuts:` | <span title="false">`0`</span> | Show ⌨ output messages. Debug.
 `OutsTemplate:` | `strand: ` | Template text before ⌨ input strand.
