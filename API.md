@@ -13,6 +13,7 @@
 `<ins>` | ⌨ Press INS/Insert
 `<ps>` | ⌨ Press PRT SC/Print Screen
 `<f1>` | ⌨ Press F1 (F1-F12)
+`<caps>` | ⌨ Press CAPS_LOCK
 <span title="🖱️ pointer">`<xy:0,0>`</span> | <span title="🖱️ Functionality">🖱️</span> Move pointer to x y position<br><br>Press P + ESC or RIGHT_CTRL X Y to get and print `<xy:>` | <span title="Toggle desktop icons">`test:<xy:0,0><rc>v<right><down>d<rp>`</span>
 `<x:>` | 🖱️ Move pointer X | `test:<x:7><'Current X coordinate + 7>`
 `<y:>` | 🖱️ Move pointer Y | `test:<y:-7><'Current Y coordinate - 7>`
@@ -37,7 +38,7 @@
 `<sleep:1500>`<br><span title="Milliseconds sleep">`<ms:1500>`</span><br><span title="Shortcut syntax">`<,1500>`</span> | ⌛ Sleep | `test-<sleep:1000>1<ms:1000>2<,1000>3`
 <span title="150 millisecond delay">`<,>`</span> | ⌛ Dynamic sleep<br><br>PAUSE/ESCAPE loop option: <span title="⌛ <,*#>&#13;&#13;PAUSE/ESCAPE loop option&#13;&#13;<,*2> = 150ms * 2&#13;&#13;Extrapolates to: <,><,>&#13;&#13;Hold ESCAPE or press PAUSE_BREAK then ESCAPE to stop. &#13;&#13;Toggle PAUSE_BREAK to pause/resume ">`<,*2>`</span> | `<test->1<,>2<,*7>3` | <span title='<,> = 150 millisecond delay'>`CommaSleep: 150`</span>
 `<speed:>` | ⌛ Output speed <br><br>Reverts to 0 when finished | `test-<speed:1000>...`
-<span title='Signature &#13;<app: TITLE, *1, 333ms, else:> &#13;&#13;Use "<" to reconnect &#13;<app: db.txt - Notepad, 30, 333, <else:> &#13;&#13;Use "-" or ":" to loop until true &#13;<app: db.txt - Notepad, 1, 1000, :>&#13;&#13;Link variant&#13;Use comma for default 1 *, 1 ms, continue regardless&#13;<app: dnaspider,>&#13;<app: dnaspider,1,1,>&#13;<app: dnaspider, 1, 1, <>1'>`<app:>`</span> | Show and set app to foreground via TITLE <br><br>Select an app then select db.txt and press <br>`A + ESC` for `<app:TITLE>` | <span title='Clear strand then press "test1" will auto backspace the input "test1" &#13;then will look for an app with the title "untitled - notepad" and if found &#13;will continue running to print "1" otherwise will stop.'>`test1-><app:Untitled - Notepad>1`</span><br><br><span title='Clear strand then press "test2" will auto backspace the input "test2" &#13;then will look for an app with the title "untitled - notepad" up to 10 &#13;times every 555 ms and if found will continue running to print "1" &#13;otherwise will link to "else:" and print "0".'>`test2-><app: untitled - notepad, 10, 555, else:>1`</span><br><br><span title='Use "<" to reconnect &#13;&#13;If "*untitled - notepad" not found, will link to "<else:>" &#13;to print "0" then will reconnect to print "1".'>`test3-><app: *untitled - notepad, 10, 555, <else:>1`</span><br><br>`<else:>0`<br><br><span title='Self loop&#13;&#13;Use "-" or ":" to loop until true'>`test4-><app: *untitled - notepad, 1, 555, :>1`</span>
+<span title='Signature &#13;<app: TITLE, *1, 333ms, else:> &#13;&#13;Use "<" to reconnect &#13;<app: db.txt - Notepad, 30, 333, <else:> &#13;&#13;Use "-" ":" or "," to loop until true ("," default: 1x 333ms loop) &#13;<app: db.txt - Notepad, 1, 1000, ->&#13;<app: db.txt - Notepad, 1, 1000, :>a&#13;<app: dnaspider,>&#13;&#13;Link variant&#13;Use comma for default 1 *, 1 ms, continue regardless &#13;&#13;<app: dnaspider,1,1,>&#13;<app: dnaspider, 1, 1, <>1'>`<app:>`</span> | Show and set app to foreground via TITLE <br><br>Select an app then select db.txt and press <br>`A + ESC` for `<app:TITLE>` | <span title='Clear strand then press "test1" will auto backspace the input "test1" &#13;then will look for an app with the title "untitled - notepad" and if found &#13;will continue running to print "1" otherwise will stop.'>`test1-><app:Untitled - Notepad>1`</span><br><br><span title='Clear strand then press "test2" will auto backspace the input "test2" &#13;then will look for an app with the title "untitled - notepad" up to 10 &#13;times every 555 ms and if found will continue running to print "1" &#13;otherwise will link to "else:" and print "0".'>`test2-><app: untitled - notepad, 10, 555, else:>1`</span><br><br><span title='Use "<" to reconnect &#13;&#13;If "*untitled - notepad" not found, will link to "<else:>" &#13;to print "0" then will reconnect to print "1".'>`test3-><app: *untitled - notepad, 10, 555, <else:>1`</span><br><br>`<else:>0`<br><br><span title='Self loop&#13;&#13;Use "-" ":" or "empty ," to loop until true'>`test4-><app: *untitled - notepad, 1, 555, :>1`</span><br><br><span title='Self loop&#13;&#13;Use "-" ":" or "empty ," to loop until true'>`test5-><app: *untitled - notepad, >1`</span>
 <span title='Signature &#13;<App: TITLE, *1, 333ms, else:> &#13;&#13;Use "<" to reconnect &#13;<App: TITLE, *1, 333ms, <else:>'>`<App:>`</span> | Continue if app in foreground
 `<'>` | db.txt comments | `test:<'comments>`
 `<''>` | db.txt ignore right | `test:<''comment out>ignored`
@@ -77,6 +78,7 @@
 `<App:>`
 `<bs>`
 `<cb:>`
+`<caps>`
 `<ctrl>`
 `<ctrl->`
 `<db>`
