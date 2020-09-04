@@ -67,7 +67,7 @@ Setting | Value | Description
 `ShowSettings:` | <span title="false">`0`</span> | Show current settings (c:/dna/se.txt) after running <span title="RIGHT_CTRL S E">`<se`</span>.
 `ShowIntro:` | <span title="false">`0`</span> | Show beginner intro text when program starts.
 `ShowStrand:` | <span title="false">`0`</span> | Show <a href="https://github.com/dnaspider/dna/wiki/Input-map" title="===dnaspider.exe====&#13;strand: i&#13;strand: in&#13;strand: inp&#13;strand: inpu&#13;strand: input">⌨ input strand</a>.
-`ClearStrandKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;19: SCRLK">`19`</a></strong>  | SCROLL_LOCK: Clear strand <br>LEFT_SHIFT + SCROLL_LOCK: Reset strand
+`ClearStrandKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;19: PAUSE_BREAK key">`19`</a></strong>  | PAUSE_BREAK: Reset strand <br>LEFT_SHIFT + PAUSE_BREAK: Clear strand
 `MultiStrand:` | <span title="true">`1`</span> | Run multiple input strands <br><strong>`CloseCtrlMode: 1`</strong>
 `ShowMultiStrand:` | <span title="true">`1`</span> | Show multi strand input output messages
 `ShowOuts:` | <span title="false">`0`</span> | Show ⌨ output messages. Debug.
@@ -75,7 +75,7 @@ Setting | Value | Description
 `Database:` | <span title="Cloud option&#13;&#13;C:\Users\USER_NAME\OneDrive\dna\db.txt">`C:\dna\db.txt`</span> | Db.txt location, extension.
 `CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key">`CtrlKey`</a> is pressed first.
 `CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> | Press <a title="163: ⌨ RIGHT_CTRL key">`CtrlKey`</a> to Toggle <a title="CtrlKey input">`<`</a>.<br>LEFT_SHIFT + CtrlKey: `strand: <`
-`StrandLengthMode:` | <span title="true">`1`</span> | Auto scan <a title="C:\dna\db.txt">`Database`</a> if the input strand length equals <a title="3">`StrandLenth`</a> and does not start with <a title="CtrlKey input">`<`</a>. Use `CloseCtrlMode: 1` to manually scan.
+`StrandLengthMode:` | <span title="true">`1`</span> | Auto scan <a title="C:\dna\db.txt">`Database`</a> if the input strand length equals <a title="3">`StrandLength`</a> and does not start with <a title="CtrlKey input">`<`</a>. Use `CloseCtrlMode: 1` to manually scan.
 `StrandLength:` | `3` | `StrandLenghthMode` option.
 `CloseCtrlMode:` | <span title="true">`1`</span> | `CtrlKey` or `COMMA + ESC` to manually scan c:/dna/db.txt.
 `CloseCtrlSpacer:` | <span title="ms">`115`</span> | `CloseCtrlMode: 1` `CtrlKey` `CloseCtrlSpacer` (115 milliseconds).
@@ -103,7 +103,7 @@ Setting | Value | Description
 `Ignore_Minus:` | <span title="true">`1`</span> | Ignore - input
 `Ignore_NumPad:` | <span title="true">`1`</span> | Ignore NUM_PAD input
 `Ignore_Period:` | <span title="true">`1`</span> | Ignore . input
-`Ignore_Quote:` | <span title="true">`1`</span> | Ignore " input
+`Ignore_Quote:` | <span title="true">`1`</span> | Ignore ' input
 `Ignore_RAlt:` | <span title="true">`1`</span> | Ignore RIGHT_ALT input
 `Ignore_RBracket:` | <span title="true">`1`</span> | Ignore ] input
 `Ignore_RCtrl:` | <span title="true">`1`</span> | Ignore RIGHT_CTRL input
