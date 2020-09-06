@@ -132,4 +132,5 @@ To reset se.txt and db.txt, delete c:/dna folder then restart dnaspider.exe and 
 <br><br>Might have to adjust a setting to show file name extensions before saving:
 <br><strong>WIN + E, CTRL + F1, view, check: file name extensions</strong>.
 <br><br>Copy <a href="#" title="Go to top">settings</a> from above to se.txt, save, then start dnaspider.exe.
+<br><br>To ignore a setting, put a space before it.
 <br><br>Press <span title="RIGHT_CTRL S E">`<se`</span> to update dnaspider.exe with c:/dna/se.txt settings.
