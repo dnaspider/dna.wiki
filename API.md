@@ -77,8 +77,8 @@
 `<app:>`
 `<App:>`
 `<bs>`
-`<cb:>`
 `<caps>`
+`<cb:>`
 `<ctrl>`
 `<ctrl->`
 `<db>`
