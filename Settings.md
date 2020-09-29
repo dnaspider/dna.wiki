@@ -8,6 +8,7 @@
 <br>`ShowMultiStrand: 1`
 <br>`ShowOuts: 0`
 <br>`OutsTemplate: strand: `
+<br>`OutTabs: 1`
 <br>`Database: C:\dna\db.txt`
 <br>`CtrlScanOnlyMode: 1`
 <br>`CtrlKey: 163`
@@ -72,6 +73,7 @@ Setting | Value | Description
 `ShowMultiStrand:` | <span title="true">`1`</span> | Show multi strand input output messages
 `ShowOuts:` | <span title="false">`0`</span> | Show ⌨ output messages. Debug.
 `OutsTemplate:` | `strand: ` | Template text before ⌨ input strand.
+`OutTabs:` | <span title="true">`1`</span> | Show TAB in output messages.
 `Database:` | <span title="Cloud option&#13;&#13;C:\Users\USER_NAME\OneDrive\dna\db.txt">`C:\dna\db.txt`</span> | Db.txt location, extension.
 `CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key">`CtrlKey`</a> is pressed first.
 `CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> | Press <a title="163: ⌨ RIGHT_CTRL key">`CtrlKey`</a> to Toggle <a title="CtrlKey input">`<`</a>.<br>LEFT_SHIFT + CtrlKey: `strand: <`
