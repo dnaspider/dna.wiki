@@ -13,7 +13,7 @@ Keyboard Shortcut | Command
 `P + ESC` | Print 🖱️ `<xy:>`
 `R + ESC` | Print `<rgb:>` <br><br><span title="Right click desktop > Display settings > Scale and layout > Change the size of text apps, and other items > 100% or if other than 100%, edit se.txt [RgbScaleLayout: 1.] (100%) to match display. 125% is 1.25...">Display settings: <strong>Scale 100%</strong><br><sub><sub>se.txt</sub></sub><br><span title="100%">`RgbScaleLayout: 1.`</span></span>
 `A + ESC` | Print `<app:TITLE>` <br><br>Select an app then select <br>db.txt and press `A + ESC` 
-`X + ESC` <br>`CTRL + C` | Exit
+`X + ESC` <br>`CTRL + C`<br>`CTRL + PAUSE` | Exit
 `EQUAL + ESC` | Repeat
 `COMMA + ESC` | <span title="====dnaspider.exe====&#13;strand: <">`<`</span> <span title="==========se.txt====&#13;CloseCtrlMode: 1">`>`
 <span title="LEFT_SHIFT + CtrlKey: 163">`LEFT_SHIFT + RIGHT_CTRL` | <span title="====dnaspider.exe====&#13;strand: <">`<`</span> <br><sub><sub>se.txt</sub></sub><br><span title="Settings C:/dna/se.txt">`CtrlKey:`</span><strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;&#13;163: RIGHT_CTRL">`163`</a></strong>
