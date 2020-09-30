@@ -70,6 +70,7 @@
 `<ifcbF:>` | Continue if cb find:
 `<time>` | ⌨ Output the time
 `<time:>` | ⌨ Output timestamp
+`<dna>` | Run @ startup
 
 `<a:>`
 `<alt>`
@@ -83,6 +84,7 @@
 `<ctrl->`
 `<db>`
 `<delete>`
+`<dna>`
 `<down>`
 `<enter>`
 `<end>`
