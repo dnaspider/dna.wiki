@@ -70,10 +70,10 @@
 `<ifcbF:>` | Continue if cb find:
 `<time>` | ⌨ Output the time
 `<time:>` | ⌨ Output timestamp
-`<iftime:>` | Continue if time | `<test-><ift:22:29:55,>1` <br>`<test1-><ift:22:29:55,1,1000,:><'or><ift:22:29:55,>1`
+`<iftime:>` | Continue if time | `<test-><ift:22:29:55,>1` <br><br>`<test1-><ift:22:29:55,1,1000,:><'or><ift:22:29:55,>1`
 `<ifhour:>` | Continue if hour <br><br>Operators: <br>`==` <span title="not">`!=`</span> `<` `<=` <span title="<">`g`</span> <span title=">=">`g=`</span> | `<test-><ifh:22>1`
 `<ifminute:>` | Continue if min | `<test-><'in one minute (ESC: Stop)...><ifm+:1>1`
-`<ifsecond:>` | Continue if sec (+5 option) | `<test-><'+ sec wait option (ESC: Stop)><ifs:+5,>1` <br>`<test1-><'hard five sec wait><ifs+:5>1`
+`<ifsecond:>` | Continue if sec (+5 option) | `<test-><'+ sec wait option (ESC: Stop)><ifs:+5,>1` <br><br>`<test1-><'hard five sec wait><ifs+:5>1`
 `<<:>` | Static output message <br><br>Options: <br>`\n` Newline<br>`\t` TAB <br>`\g` ">" | `<test-><<:\n<test\g\n1>`
 `<dna>` | Run @ startup | `<dna><<:\nWelcome to dnaSpider\nH+ESC\t\tToggle Visibility\nX+ESC\t\tExit>`
 
