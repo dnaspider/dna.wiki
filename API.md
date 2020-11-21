@@ -75,6 +75,12 @@
 `<ifminute:>` | Continue if min | `<test-><'in one minute (ESC: Stop)...><ifm+:1>1`
 `<ifsecond:>` | Continue if sec (+5 option) | `<test-><'+ sec wait option (ESC: Stop)><ifs:+5,>1` <br><br>`<test1-><'hard five sec wait><ifs+:5>1`
 `<<:>` | Static output message <br><br>Options: <br>`\n` Newline<br>`\t` TAB <br>`\g` ">" | `<test-><<:\n<test\g\n1>`
+<span title="<ifcblen=:> or <ifcblene:>">`<ifcblen:>`</span> | Continue if clipboard length:  | `<test-><ifcblen:45>1`
+<span title="Or <ifcblenn:>">`<ifcblen!:>`</span> | Continue if cb length not equal to:
+`<ifcbleng:>` | Continue if cb length greater than:
+<span title="<ifcbleng=:>">`<ifcblenge:>`</span> | Continue if cb length greater than or equal to:
+<span title="Or <ifcblen<:>">`<ifcblenl:>`</span> | Continue if cb length less than:
+<span title="<ifcblenl=:> or <ifcblen<=:>">`<ifcblenle:>`</span> | Continue if cb length less than or equal to:
 `<dna>` | Run @ startup | `<dna><<:\nWelcome to dnaSpider\nH+ESC\t\tToggle Visibility\nX+ESC\t\tExit>`
 
 `<a:>`
@@ -108,6 +114,7 @@
 `<f12>`
 `<home>`
 `<ifcb:>`
+`<ifcblen:>`
 `<ifhour:>`
 `<ifminute:>`
 `<ifsecond:>`
