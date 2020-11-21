@@ -59,6 +59,7 @@
 <br>`SeHotReload_CtrlS: 1`
 <br>`SeDbClearStrand_CtrlS: 1`
 <br>`Assume: 0`
+<br>`UTF8: 1`
 <br>`Editor: Notepad`
 <br>`Editor1: Visual Studio Code`
 <br>`Exit_EscX: 1`
@@ -124,6 +125,7 @@ Setting | Value | Description
 `SeHotReload_CtrlS:` |  <span title="true">`1`</span> | If in se.txt via Notepad or VSCode and pressed `LEFT_CTRL + S` on the keyboard, auto reload se.txt. <br><br>Note: The window title must read `se.txt - Notepad` or `se.txt - Visual Studio Code` for `LEFT_CTRL + S`.
 `SeDbClearStrand_CtrlS:` |  <span title="true">`1`</span> | If in se.txt or db.txt via Notepad or VSCode and pressed `LEFT_CTRL + S`, auto clear input strand.
 `Assume:` | <span title="true">`1`</span> | Assume will be writing error free code in db.txt.
+`UTF8:` | <span title="true">`1`</span> | If false, output ASCII text only
 `Editor:` | `Notepad` | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
 `Editor1:` | `Visual Studio Code` | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
 `Exit_EscX:` | <span title="true">`1`</span> | Press `X + ESC` to exit.
