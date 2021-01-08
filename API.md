@@ -74,7 +74,7 @@
 `<ifhour:>` | Continue if hour <br><br>Operators: <br>`==` <span title="not">`!=`</span> `<` `<=` <span title="<">`g`</span> <span title=">=">`g=`</span> | `<test-><ifh:22>1`
 `<ifminute:>` | Continue if min | `<test-><'in one minute (ESC: Stop)...><ifm+:1>1`
 `<ifsecond:>` | Continue if sec (+5 option) | `<test-><'+ sec wait option (ESC: Stop)><ifs:+5,>1` <br><br>`<test1-><'hard five sec wait><ifs+:5>1`
-`<<:>` | Static output message <br><br>Options: <br>`\n` Newline<br>`\t` TAB <br>`\g` ">" | `<test-><<:\n<test\g\n1>`
+`<<:>` | Static output message <br><br>Options: <br>`\n` Newline<br>`\t` TAB <br>`\T` Time<br>`\g` ">" | `<test-><<:\T\n<test\g\n1>`
 <span title="<ifcblen=:> or <ifcblene:>">`<ifcblen:>`</span> | Continue if clipboard length:  | `<test-><ifcblen:45>1`
 <span title="Or <ifcblenn:>">`<ifcblen!:>`</span> | Continue if cb length not equal to:
 `<ifcbleng:>` | Continue if cb length greater than:
