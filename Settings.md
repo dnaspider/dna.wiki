@@ -11,10 +11,12 @@
 <br>`OutTabs: 1`
 <br>`Database: C:\dna\db.txt`
 <br>`CtrlScanOnlyMode: 1`
+<br>`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode: 0`
 <br>`CtrlKey: 163`
 <br>`StrandLengthMode: 0`
 <br>`StrandLength: 3`
 <br>`CloseCtrlMode: 1`
+<br>`RSHIFT+CtrlKey_ToggleCloseCtrlMode: 0`
 <br>`CloseCtrlSpacer: 115`
 <br>`RepeatKey: 145`
 <br>`AutoBs_RepeatKey: 0`
@@ -76,11 +78,13 @@ Setting | Value | Description
 `OutsTemplate:` | `strand: ` | Template text before ⌨ input strand.
 `OutTabs:` | <span title="true">`1`</span> | Show TAB in output messages.
 `Database:` | <span title="Cloud option&#13;&#13;C:\Users\USER_NAME\OneDrive\dna\db.txt">`C:\dna\db.txt`</span> | Db.txt location, extension.
-`CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key">`CtrlKey`</a> is pressed first.
 `CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> | Press <a title="163: ⌨ RIGHT_CTRL key">`CtrlKey`</a> to Toggle <a title="CtrlKey input">`<`</a>.<br>LEFT_SHIFT + CtrlKey: `strand: <`
+`CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key">`CtrlKey`</a> is pressed first.
+<span title="RIGHT_SHIFT + CtrlKey: 163">`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode:`</span> | <span title="false">`0`</span> | Toggles `CtrlScanOnlyMode`
 `StrandLengthMode:` | <span title="true">`1`</span> | Auto scan <a title="C:\dna\db.txt">`Database`</a> if the input strand length equals <a title="3">`StrandLength`</a> and does not start with <a title="CtrlKey input">`<`</a>. Use `CloseCtrlMode: 1` to manually scan.
 `StrandLength:` | `3` | `StrandLenghthMode` option.
 `CloseCtrlMode:` | <span title="true">`1`</span> | `CtrlKey` or `COMMA + ESC` to manually scan c:/dna/db.txt.
+<span title="RIGHT_SHIFT + CtrlKey: 163">`RSHIFT+CtrlKey_ToggleCloseCtrlMode:`</span> | <span title="false">`0`</span> | Toggles `CloseCtrlMode`
 `CloseCtrlSpacer:` | <span title="ms">`115`</span> | `CloseCtrlMode: 1` `CtrlKey` `CloseCtrlSpacer` (115 milliseconds).
 `RepeatKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong> | Press `RepeatKey` or `EQUAL + ESC` to repeat. <br>145: `SCROLL_LOCK` key.
 `AutoBs_RepeatKey:` | <span title="false">`0`</span> | If <span title="true">`AutoBs_RepeatKey: 1`</span>, auto press BACKSPACE once right after <span title="RepeatKey: 145 &#13;Pause_Break">`RepeatKey`</span> is pressed.
