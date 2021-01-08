@@ -81,6 +81,8 @@
 <span title="<ifcbleng=:>">`<ifcblenge:>`</span> | Continue if cb length greater than or equal to:
 <span title="Or <ifcblen<:>">`<ifcblenl:>`</span> | Continue if cb length less than:
 <span title="<ifcblenl=:> or <ifcblen<=:>">`<ifcblenle:>`</span> | Continue if cb length less than or equal to:
+`<~m>` | se.txt `MultiStrand: 0`
+`<~~m>` | se.txt `Multistrand: 1`
 `<dna>` | Run @ startup | `<dna><<:\nWelcome to dnaSpider\nH+ESC\t\tToggle Visibility\nX+ESC\t\tExit>`
 
 `<a:>`
@@ -169,6 +171,8 @@
 `<yesno:>`
 `<~>`
 `<~~>`
+`<~m>`
+`<~~m>`
 `<+>`
 `<+:>`
 `<-:>`
