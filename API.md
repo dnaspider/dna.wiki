@@ -14,12 +14,13 @@
 `<ps>` | ⌨ Press PRT SC/Print Screen
 `<f1>` | ⌨ Press F1 (F1-F12)
 `<caps>` | ⌨ Press CAPS_LOCK
-<span title="🖱️ pointer">`<xy:0,0>`</span> | <span title="🖱️ Functionality">🖱️</span> Move pointer to x y position<br><br>Press P + ESC or RIGHT_CTRL X Y to get and print `<xy:>` | <span title="Toggle desktop icons">`test:<xy:0,0><rc>v<right><down>d<rp>`</span>
+<span title="🖱️ pointer">`<xy:0 0>`</span> | <span title="🖱️ Functionality">🖱️</span> Move pointer to x y position<br><br>Press P + ESC or RIGHT_CTRL X Y to get and print `<xy:>` | <span title="Toggle desktop icons">`test:<xy:0 0><rc>v<right><down>d<rp>`</span>
 `<x:>` | 🖱️ Move pointer X | `test:<x:7><'Current X coordinate + 7>`
 `<y:>` | 🖱️ Move pointer Y | `test:<y:-7><'Current Y coordinate - 7>`
-<span title="🖱️ Return pointer">`<rp>`</span> | 🖱️ Return pointer  | `test-><'rp is auto set in beginning><xy:0,0><,1000><rp>`
-<span title="🖱️ Return pointer">`<XY>`</span> | 🖱️ Move pointer to `<XY: X, Y>` coordinates | `test-><XY: 0, 0><yesno: Press yes to move 🖱 pointer to XY coordinates.><XY>` 
-<span title="🖱️ Return pointer">`<XY:>`</span> | 🖱️ Set `<XY: X, Y>` in background for `<XY>` or `<RGB:>` <br><br>Press CAPS_LOCK then P + ESC to get and print `<XY:>` | `test-><XY: 0, 0><RGB: 255, 255, 255><'found><yesno: Press yes to move 🖱 to rp:0,0><XY>`
+<span title="🖱️ Return pointer">`<rp>`</span> | 🖱️ Return pointer  | `test-><'rp is auto set in beginning><xy:0 0><,1000><rp>`
+<span title="🖱️ Return pointer">`<XY>`</span> | 🖱️ Move pointer to `<XY: X Y>` coordinates | `test-><XY: 0 0><yesno: Press yes to move 🖱 pointer to XY coordinates.><XY>` 
+<span title="🖱️ Return pointer">`<XY:>`</span> | 🖱️ Set `<XY: X Y>` in background for `<XY>` or `<RGB:>` <br><br>Press CAPS_LOCK then P + ESC to get and print `<XY:>` | `test-><XY: 0 0><RGB: 255 255  255><'found><yesno: Press yes to move 🖱 to rp:0 0><XY>`
+`<xy>` | ⌨ Print 🖱️ X Y | `<test-><xy>`
 `<~>` | 🖱️ Get cursor X Y position
 `<~~>` | 🖱️ Set cursor X Y position
 `<lc>` | 🖱️ Left click
@@ -39,7 +40,8 @@
 <span title="150 millisecond delay">`<,>`</span> | ⌛ Dynamic sleep<br><br>PAUSE/ESCAPE loop option: <span title="⌛ <,*#>&#13;&#13;PAUSE/ESCAPE loop option&#13;&#13;<,*2> = 150ms * 2&#13;&#13;Extrapolates to: <,><,>&#13;&#13;Hold ESCAPE or press PAUSE_BREAK then ESCAPE to stop. &#13;&#13;Toggle PAUSE_BREAK to pause/resume ">`<,*2>`</span> | `<test->1<,>2<,*7>3` | <span title='<,> = 150 millisecond delay'>`CommaSleep: 150`</span>
 `<speed:>` | ⌛ Output speed <br><br>Reverts to 0 when finished | `test-<speed:1000>...`
 <span title='Signature &#13;<app: TITLE, *1, 333ms, else:> &#13;&#13;Use "<" to reconnect &#13;<app: db.txt - Notepad, 30, 333, <else:> &#13;&#13;Use "-" ":" or "," to loop until true ("," default: 1x 333ms loop) &#13;<app: db.txt - Notepad, 1, 1000, ->&#13;<app: db.txt - Notepad, 1, 1000, :>a&#13;<app: dnaspider,>&#13;&#13;Link variant&#13;Use comma for default 1 *, 1 ms, continue regardless &#13;&#13;<app: dnaspider,1,1,>&#13;<app: dnaspider, 1, 1, <>1'>`<app:>`</span> | Show and set app to foreground via TITLE <br><br>Select an app then select db.txt and press <br>`A + ESC` for `<app:TITLE>` | <span title='Clear strand then press "test1" will auto backspace the input "test1" &#13;then will look for an app with the title "untitled - notepad" and if found &#13;will continue running to print "1" otherwise will stop.'>`test1-><app:Untitled - Notepad>1`</span><br><br><span title='Clear strand then press "test2" will auto backspace the input "test2" &#13;then will look for an app with the title "untitled - notepad" up to 10 &#13;times every 555 ms and if found will continue running to print "1" &#13;otherwise will link to "else:" and print "0".'>`test2-><app: untitled - notepad, 10, 555, else:>1`</span><br><br><span title='Use "<" to reconnect &#13;&#13;If "*untitled - notepad" not found, will link to "<else:>" &#13;to print "0" then will reconnect to print "1".'>`test3-><app: *untitled - notepad, 10, 555, <else:>1`</span><br><br>`<else:>0`<br><br><span title='Self loop&#13;&#13;Use "-" ":" or "empty ," to loop until true'>`test4-><app: *untitled - notepad, 1, 555, :>1`</span><br><br><span title='Self loop&#13;&#13;Use "-" ":" or "empty ," to loop until true'>`test5-><app: *untitled - notepad, >1`</span>
-<span title='Signature &#13;<App: TITLE, *1, 333ms, else:> &#13;&#13;Use "<" to reconnect &#13;<App: TITLE, *1, 333ms, <else:>'>`<App:>`</span> | Continue if app in foreground
+<span title='Signature &#13;<App: TITLE, *1, 333ms, else:> &#13;&#13;Use "<" to reconnect &#13;<App: TITLE, *1, 333ms, <else:> &#13;&#13;Use " " for <true:> or <false:> connect option &#13;Use "&" or "&#124;" for And or OR &#13;<App: TITLE &#124; TITLE, *1, 333ms, true: false:>'>`<App:>`</span> | Continue if app in foreground | `<test-><App:Untitled - Notepad \| *Untitled - Notepad, 1, 1000, true: false:>` <br> `<true:>1` <br>`<false:>0` <br> `<test-><App:Untitled - Notepad \| *Untitled - Notepad, 1, 1000, <true: <false:>2` <br>Use `<` to reconnect.
+`<app>` | ⌨ Print app title<br><br>Select window, then jump back into db.txt and run or press `A + ESC`. | `<test-><app>`
 `<'>` | db.txt comments | `test:<'comments>`
 `<''>` | db.txt ignore right | `test:<''comment out>ignored`
 `<'''>` | db.txt ignore below<br><br>Place `<'''block>` in the beginning of a line
@@ -51,8 +53,9 @@
 `<se>` | Print, load settings | <span title="Press RIGHT_CTRL S E to load settings">`<se:<se>`</span> | <span title="Setting StockInterfaceControls to 0 will let you customize your &#13;own inputs instead of using the hard coded stock ones.">`StockInterfaceControls: 0`</span><br><span title="Set ShowSettings to 1 to output all the settings to the console.">`ShowSettings: 1`</span>
 `<db>` | Print database | <span title="Press RIGHT_CTRL D B to show settings">`<db:<db>`</span> | <span title="False">`StockInterfaceControls: 0`</span>
 `<v>` | Toggle visibility | <span title="Press RIGHT_CTRL V to show/hide program">`<v:<v>`</span> | <span title="False">`StockInterfaceControls: 0`</span>
-<span title='Signature &#13;&#13;<rgb: red, green, blue, *, ms, else->&#13;&#13;Use "<" to reconnect &#13;<rgb: 255, 255, 255, 5, 1000, <else->&#13;&#13;Use "-" or ":" to loop until true &#13;<rgb: 255, 255, 255, 1, 1000, ->'>`<rgb:>`</span> | Continue running code if `<rgb:>` data found in `<xy:>` location <br><span title="Signature &#13;&#13;Default:&#13;<rgb: red, green, blue, 1, 333>">`<rgb:red,green,blue,*,ms,else->`</span> <br><br>Press `P + ESC` then `R + ESC` to get and print `<xy:><rgb:>` <br><br><span title="Desktop -> Display settings -> Scale and layout -> Change the size of text apps, and other items -> 100% (RgbScaleLayout: 1.00)&#13;&#13;E.g.&#13;[225%]&#13;RgbScaleLayout: 2.25">Display settings -> Scale and layout -> 100%</span> | `test1-><xy:0,0><rgb:255,255,255><+:1>`<br><span title="3 tries, 1000ms in between: If <rgb:> data @ <xy:> location then output <+:1> counter otherwise link to <else->."><br>`test2-><xy:0,0><rgb:255,255,255,3,1000,else-><+:1>`</span><br><br><span title='Use "<" to reconnect'>`test3-><xy:0,0><rgb:255,255,255,3,1000,<else->1`</span> <br><br>`<else->0`<br><br><span title='Self loop&#13;&#13;Use "-" or ":" to loop until true'>`test4-><rgb: 255, 255, 255, 1, 1000, ->1` | <span title="100%">`RgbScaleLayout: 1.00`</span>
-<span title="<RGB: red, green, blue, *, milliseconds, else:>">`<RGB:>`</span> | Continue running code if <span title="<RGB: red, green, blue>">`<RGB:>`</span> data is found in <span title="🖱️ Return pointer">`<XY:>`</span> location. <br><br>Place cursor in db.txt and press (`CAPS_LOCK`) `P + ESC` then `R + ESC` while over desired pixel to get and print `<XY:><RGB:>` <br><br><span title='Desktop -> Display settings -> Scale and layout -> Change the size of text apps, and other items -> 100% (RgbScaleLayout: 1.00)'>Display settings -> Scale and layout -> 100%</span> | `test1-><XY:0,0><RGB:255,255,255>1` | <span title="100%">`RgbScaleLayout: 1.00`</span>
+<span title='Signature &#13;&#13;<rgb: red green blue X Y, *, ms, else->&#13;or <rgb: red green blue X Y, *, ms, true- false->&#13;&#13;Use "<" to reconnect &#13;<rgb: 255 255 255, 5, 1000, <else->&#13;&#13;Use "-" or ":" to loop until true &#13;<rgb: 255 255 255, 1, 1000, ->&#13;&#13;<rgb: 255 255 255 0 0, 1, 1000, true- false->&#13;Use " " for <true:> <false:> connect &#13;'>`<rgb:>`</span> | Continue running code if `<rgb:>` data found in `<xy:>` location <br><span title="Signature &#13;&#13;Default:&#13;<rgb: red green blue X Y, 1, 333>">`<rgb:red green blue X Y,*,ms,true- else->`</span>  (X Y optional) <br><br>Press `P + ESC` then `R + ESC` to get and print `<xy:><rgb:>` <br><br><span title="Desktop -> Display settings -> Scale and layout -> Change the size of text apps, and other items -> 100% (RgbScaleLayout: 1.00)&#13;&#13;E.g.&#13;[225%]&#13;RgbScaleLayout: 2.25">DPI: Display settings -> Scale and layout -> 100%</span> | `test1-><xy:0 0><rgb:255 255 255><+:1>`<br><span title="3 tries, 1000ms in between: If <rgb:> data @ <xy:> location then output <+:1> counter otherwise link to <else->."><br>`test2-><xy:0 0><rgb:255 255 255,3,1000,else-><+:1>`</span><br><br><span title='Use "<" to reconnect'>`test3-><xy:0 0><rgb:255 255 255,3,1000,<else->1`</span> <br><br>`<else->0`<br><br><span title='Self loop&#13;&#13;Use "-" or ":" to loop until true'>`test4-><rgb: 255 255 255, 1, 1000, ->1` | <span title="100%">`RgbScaleLayout: 1.00`</span>
+<span title="<RGB: red green blue X Y, *, milliseconds, else:>">`<RGB:>`</span> | Continue running code if <span title="<RGB: red green blue X Y>">`<RGB:>`</span> data is found in <span title="🖱️ Return pointer">`<XY:>`</span> location. <br><br>Place cursor in db.txt and press (`CAPS_LOCK`) `P + ESC` then `R + ESC` while over desired pixel to get and print `<XY:><RGB:>` <br><br><span title='Desktop -> Display settings -> Scale and layout -> Change the size of text apps, and other items -> 100% (RgbScaleLayout: 1.00)'>Display settings -> Scale and layout -> 100%</span> | `test1-><XY:0 0><RGB:255 255 255>1` <br><br>`test2-><RGB:255 255 255 0 0>1` | <span title="DPI 100%">`RgbScaleLayout: 1.00`</span>
+`<rgb>` | ⌨ Print rgb | `<test-><lt:>rgb:<rgb> <xy>>` <br>`<lt:><shift>,<shift->`
 `<rand:>` | ⌨ Print random number | `test-><rand:>`
 `<rand:>` | ⌨ Print random number in range | `test-><rand:0,1>`
 `<rand>` | ⌨ Print random lowercase letter | `test-><rand>`
@@ -74,7 +77,7 @@
 `<ifhour:>` | Continue if hour <br><br>Operators: <br>`==` <span title="not">`!=`</span> `<` `<=` <span title="<">`g`</span> <span title=">=">`g=`</span> | `<test-><ifh:22>1`
 `<ifminute:>` | Continue if min | `<test-><'in one minute (ESC: Stop)...><ifm+:1>1`
 `<ifsecond:>` | Continue if sec (+5 option) | `<test-><'+ sec wait option (ESC: Stop)><ifs:+5,>1` <br><br>`<test1-><'hard five sec wait><ifs+:5>1`
-`<<:>` | Static output message <br><br>Options: <br>`\n` Newline<br>`\t` TAB <br>`\T` Time<br>`\g` ">" | `<test-><<:\T\n<test\g\n1>`
+`<<:>` | Static output message <br><br>Options: <br>`\n` Newline<br>`\t` TAB <br>`\T` Time<br>`\g` ">" <br>`\a` Beep<br>`\c` Clipboard <br>`\1` 1-9 Color <br>`\'` Blank<br><br> | `<test-><<:\T\n\4<\1test\4\g\8\n?\a\n\'test>`
 <span title="<ifcblen=:> or <ifcblene:>">`<ifcblen:>`</span> | Continue if clipboard length:  | `<test-><ifcblen:45>1`
 <span title="Or <ifcblenn:>">`<ifcblen!:>`</span> | Continue if cb length not equal to:
 `<ifcbleng:>` | Continue if cb length greater than:
@@ -88,6 +91,7 @@
 `<a:>`
 `<alt>`
 `<alt->`
+`<app>`
 `<app:>`
 `<App:>`
 `<bs>`
@@ -146,6 +150,7 @@
 `<rp>`
 `<right>`
 `<rgb:>`
+`<rgb>`
 `<RGB:>`
 `<se>`
 `<shift>`
@@ -164,6 +169,7 @@
 `<v>`
 `<win>`
 `<win->`
+`<xy>`
 `<xy:>`
 `<XY:>`
 `<x:>`
