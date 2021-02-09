@@ -62,7 +62,7 @@
 `<Rand>` | ⌨ Print random uppercase letter | `test-><Rand>`
 `<Rand:>` | ⌨ Print random lowercase or uppercase letter | `test-><Rand:>`
 `<cb:>` | Set clipboard | `test-><cb:Test>`
-`<replace:>` | Regex replace cb | `test-><replace:T,t>`
+`<replace:>` | Regex replace cb | `test-><replace:T,t>` <br><br><span title="Replace line feed">`<test-><replace:\r\n,>`</span>
 <span title="Signature &#13;&#13;<ifcb: clipboard data> or <ifcb: cb, 1, 333>  (default) &#13;<ifcb: cb, *, ms, else->  (If fail, run <else->) &#13;<ifcb: cb, *, ms, <else->  (If fail, run <else->, then reconnect)  &#13;<ifcb: cb, 1, 1000, ->  (Loop until true) ">`<ifcb:>`</span> | Continue running if clipboard is equal to: | `test-><ifcb: test>1`
 `<ifcb!:>` | Continue if cb not equal to:
 `<ifcbg:>` | Continue if cb greater than:
@@ -71,6 +71,10 @@
 `<ifcble:>` | Continue if cb less than or equal to:
 `<ifcbf:>` | Continue if cb find: (regex_search) | `test-><'search once><ifcbf: ^https>1`<br><br>`<test-><'search loop><br><ifcbf: ^https, 1, 1000, test->1`
 `<ifcbF:>` | Continue if cb find:
+`<ifcbS:>` | Continue if cb starts with:
+`<ifcbE:>` | Continue if cb ends with:
+`<ifcba:>` | Continue if cb substr: | `<test-><ifcba:0 1 x>1`
+`<ifcbA:>` | Continue if cb find + offset: | `<test-><ifcbA:1 x>1`
 `<time>` | ⌨ Output the time
 `<time:>` | ⌨ Output timestamp
 `<iftime:>` | Continue if time | `<test-><ift:22:29:55,>1` <br><br>`<test1-><ift:22:29:55,1,1000,:><'or><ift:22:29:55,>1`
@@ -86,6 +90,8 @@
 <span title="<ifcblenl=:> or <ifcblen<=:>">`<ifcblenle:>`</span> | Continue if cb length less than or equal to:
 `<~m>` | se.txt `MultiStrand: 0`
 `<~~m>` | se.txt `Multistrand: 1`
+`<db:>` | Switch database | `<test-><db: C:\dna\database.txt>`
+`<se:>` | Switch settings | `<test-><se: C:\dna\settings.txt>`
 `<dna>` | Run @ startup | `<dna><<:\nWelcome to dnaSpider\nH+ESC\t\tToggle Visibility\nX+ESC\t\tExit>`
 
 `<a:>`
@@ -100,6 +106,7 @@
 `<ctrl>`
 `<ctrl->`
 `<db>`
+`<db:>`
 `<delete>`
 `<dna>`
 `<down>`
@@ -153,6 +160,7 @@
 `<rgb>`
 `<RGB:>`
 `<se>`
+`<se:>`
 `<shift>`
 `<shift->`
 `<sleep:>`
