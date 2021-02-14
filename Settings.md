@@ -51,10 +51,8 @@
 <br>`Ignore_Space: 0`
 <br>`Ignore_Tab: 1`
 <br>`StartHidden: 0`
-<br>`ClearStrandAfterStockCtrls: 1`
 <br>`SlightPauseInBetweenConnects: 1`
 <br>`CommaSleep: 150`
-<br>`StockInterfaceControls: 1`
 <br>`AutoBs_EscComma: 1`
 <br>`AutoBs_EscEqual: 1`
 <br>`BackslashLogicals: 0`
@@ -120,14 +118,12 @@ Setting | Value | Description
 `Ignore_Space:` | <span title="true">`1`</span> | Ignore SPACE_BAR input
 `Ignore_Tab:` | <span title="true">`1`</span> | Ignore TAB key input
 `StartHidden:` | <span title="false">`0`</span> | Hide dnaspider.exe on start.
-`ClearStrandAfterStockCtrls:` | <span title="true">`1`</span> | Auto clear input strand after <span title="S E">`se`</span> <span title="D B">`db`</span> <span title="RIGHT_CTRL S E">`<se`</span> <span title="RIGHT_CTRL D B">`<db`</span>.
 `SlightPauseInBetweenConnects:` | <span title="true">`1`</span> | 150ms pause.
 `AutoBs_EscComma:` | <span title="true">`1`</span> | Auto press backspace once right after `COMMA + ESC` is pressed (`<` or <span title="CloseCtrlMode: 1">`>`</span>).
 `AutoBs_EscEqual:` | <span title="true">`1`</span> | Auto press backspace once right after `EQUAL + ESC` is pressed (Repeat).
 `BackslashLogicals:` | <span title="false">`0`</span> | <span title="BackslashLogicals: 0">`<ifcb:a\|b\|c>`</span> vs. <span title="BackslashLogicals: 1">`<ifcb:a\\|b\\|c>`</span> (If <span title="true">`1`</span> use <span title="AND">`\&`</span> or <span title="OR">`\\|`</span>)
 `AutoBs_EscH:` | <span title="true">`1`</span> | Auto press backspace once right after `H + ESC` is pressed (Toggle visibility).
 `CommaSleep:` | `150` | `<,>` 150ms sleep.
-`StockInterfaceControls:` | <span title="true">`1`</span> | If <span title="True">`StockInterfaceControls: 1`</span>, enable stock controls:<br><span title="RIGHT_CTRL O D B">`<odb`</span>  Open database<br><span title="RIGHT_CTRL O S E">`<ose`</span>  Open settings<br><span title="RIGHT_CTRL X Y">`<xy`</span>  Print `<xy:>`<br><span title="RIGHT_CTRL S E">`<se`</span>  Load Settings<br><span title="RIGHT_CTRL S SPACE S">`<s s`</span>  Toggle `ShowStrand:`<br><span title="RIGHT_CTRL S SPACE O">`<s o`</span>  Toggle `ShowOuts:`<br><span title="RIGHT_CTRL Q SPACE S">`<q s`</span>  Toggle `<` scan only `CtrlScanOnlyMode:`<br><span title="RIGHT_CTRL C SPACE Q">`<c q`</span>  Toggle `CloseCtrlMode:`<br><span title="RIGHT_CTRL Q SPACE K">`<q k`</span>  Change `<` key `CtrlKey:`<br><span title="RIGHT_CTRL S SPACE L M">`<s lm`</span>  Toggle `StrandLengthMode:`<br><span title="RIGHT_CTRL S SPACE L E">`<s le`</span> Change `StrandLength:`<br><span title="RIGHT_CTRL R SPACE E">`<r e`</span>  Change `RepeatKey:`<br><span title="RIGHT_CTRL D SPACE B">`<d b`</span>  Change `Database:`<br>Hold `RIGHT_CTRL` `LEFT_CTRL` or `ESC` on startup:  Change `<` key<br>Hold `O` on startup:  `ShowStrand: 1` `ShowOuts: 1`<hr>If <span title="false">`StockInterfaceControls: 0`</span>, stock controls will disable.<br>Manually add the options below to db.txt to override the stock controls:<pre>`<odb:<'open database><winr:>C:\Users\dnaspider\OneDrive\dna\db.txt<enter>`<br>`<ose:<'open settings><winr:>C:\dna\se.txt<enter>`<br>`<se:<'update settings><se>`<br>`<winr:><win>r<win-><,>`</pre>Also use `P + ESC` instead of <span title="RIGHT_CTRL X Y">`<xy`</span> to print `<xy:>`.
 `SeHotReload_CtrlS:` |  <span title="true">`1`</span> | If in se.txt via Notepad or VSCode and pressed `LEFT_CTRL + S` on the keyboard, auto reload se.txt. <br><br>Note: The window title must read `se.txt - Notepad` or `se.txt - Visual Studio Code` for `LEFT_CTRL + S`.
 `SeDbClearStrand_CtrlS:` |  <span title="true">`1`</span> | If in se.txt or db.txt via Notepad or VSCode and pressed `LEFT_CTRL + S`, auto clear input strand.
 `Assume:` | <span title="true">`1`</span> | Assume will be writing error free code in db.txt.
