@@ -21,3 +21,4 @@ Keyboard Shortcut | Command
 <span title="RepeatKey: 145">`SCROLL_LOCK`</span> | Repeat<br><sub><sub>se.txt</sub></sub><br><span title="Settings C:/dna/se.txt">`RepeatKey:`</span><strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;&#13;145: SCROLL_LOCK">`145`</a></strong>
 `PAUSE_BREAK` | Reset strand <br>Pause/Resume
 `SHIFT + PAUSE_BREAK` | Clear strand <br><sub><sub>dnaspider.exe</sub></sub><br><span title="Input strand is clear">`strand: `</span>
+`? + ESC` | Interface controls
