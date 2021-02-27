@@ -5,6 +5,8 @@
 <span title="dnaspider will hold CTRL on the keyboard">`<ctrl>`</span><br><span title="Hold SHIFT">`<shift>`</span><br><span title="Hold ALT">`<alt>`</span><br><span title="Hold WIN">`<win>`</span> | ⌨ Hold key | `test-><alt><f4><alt->`
 <span title="dnaspider will release CTRL key">`<ctrl->`</span><br><span title="Release SHIFT">`<shift->`</span><br><span title="Release ALT">`<alt->`</span><br><span title="Release WIN">`<win->`</span> | ⌨ Release key | <span title="Press RIGHT_CTRL T E S T to have dnaspider press CTRL V. &#13;Press SCROLL_LOCK for repeat.">`<test-<ctrl>v<ctrl->`</span>
 <span title="dnaspider will press UP">`<up>`</span><br>`<right>`<br>`<down>`<br>`<left>`<br>`<delete>`<br>`<esc>`<br>`<bs>`<br>`<home>`<br>`<end>`<br>`<space>`<br>`<tab>`<br>`<enter>`<br>`<ctrl 1>`<br>`<shift 1>`<br>`<alt 1>`<br>`<win 1>` | ⌨ Press key | `test:<bs4>Test`
+`<key+>` | ⌨ Variable press | `<test-><+:1><down+>` | `Assume: 1`
+`<key++>` | ⌨ Auto increment 1 | `<test-><down++>`
 <span title="Options:&#13;&#13;<up><up>&#13;<up 2>&#13;<up* 2>">`<up*2>`</span> | ⌨ Multi Press | `test><bs4><up*2><down 2>`
 `<menu>` | ⌨ Press Menu key
 `<pause>` | ⌨ Press PAUSE_BREAK
@@ -50,12 +52,14 @@
 `<a:>` | ⌨ Alt codes, emoji | <span title='Press "test" to print the ⏱ emoji'>`test-<a:23F1>`</span><br> [⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
 `<+:><-:><*:></:><%:>` | ⌨ Calc. | <span title='Press "test" to auto increment a number + 1 and print the result. &#13;The number comes from <+> and can be reset with <*:0>'>`test-<+:1>`</span>
 `<+>` | ⌨ Calc. clone | `test:<+:1><*:7><+>`
+`<if+:>` | Stop if calc. | `<test-><*:0><if+:0>0`
 `<se>` | Print, load settings | <span title="Press RIGHT_CTRL S E to load settings">`<se:<se>`</span> | <span title="Setting StockInterfaceControls to 0 will let you customize your &#13;own inputs instead of using the hard coded stock ones.">`StockInterfaceControls: 0`</span><br><span title="Set ShowSettings to 1 to output all the settings to the console.">`ShowSettings: 1`</span>
 `<db>` | Print database | <span title="Press RIGHT_CTRL D B to show settings">`<db:<db>`</span> | <span title="False">`StockInterfaceControls: 0`</span>
 `<v>` | Toggle visibility | <span title="Press RIGHT_CTRL V to show/hide program">`<v:<v>`</span> | <span title="False">`StockInterfaceControls: 0`</span>
 <span title='Signature &#13;&#13;<rgb: red green blue X Y, *, ms, else->&#13;or <rgb: red green blue X Y, *, ms, true- false->&#13;&#13;Use "<" to reconnect &#13;<rgb: 255 255 255, 5, 1000, <else->&#13;&#13;Use "-" or ":" to loop until true &#13;<rgb: 255 255 255, 1, 1000, ->&#13;&#13;<rgb: 255 255 255 0 0, 1, 1000, true- false->&#13;Use " " for <true:> <false:> connect &#13;'>`<rgb:>`</span> | Continue running code if `<rgb:>` data found in `<xy:>` location <br><span title="Signature &#13;&#13;Default:&#13;<rgb: red green blue X Y, 1, 333>">`<rgb:red green blue X Y,*,ms,true- else->`</span>  (X Y optional) <br><br>Press `P + ESC` then `R + ESC` to get and print `<xy:><rgb:>` <br><br><span title="Desktop -> Display settings -> Scale and layout -> Change the size of text apps, and other items -> 100% (RgbScaleLayout: 1.00)&#13;&#13;E.g.&#13;[225%]&#13;RgbScaleLayout: 2.25">DPI: Display settings -> Scale and layout -> 100%</span> | `test1-><xy:0 0><rgb:255 255 255><+:1>`<br><span title="3 tries, 1000ms in between: If <rgb:> data @ <xy:> location then output <+:1> counter otherwise link to <else->."><br>`test2-><xy:0 0><rgb:255 255 255,3,1000,else-><+:1>`</span><br><br><span title='Use "<" to reconnect'>`test3-><xy:0 0><rgb:255 255 255,3,1000,<else->1`</span> <br><br>`<else->0`<br><br><span title='Self loop&#13;&#13;Use "-" or ":" to loop until true'>`test4-><rgb: 255 255 255, 1, 1000, ->1` | <span title="100%">`RgbScaleLayout: 1.00`</span>
 <span title="<RGB: red green blue X Y, *, milliseconds, else:>">`<RGB:>`</span> | Continue running code if <span title="<RGB: red green blue X Y>">`<RGB:>`</span> data is found in <span title="🖱️ Return pointer">`<XY:>`</span> location. <br><br>Place cursor in db.txt and press (`CAPS_LOCK`) `P + ESC` then `R + ESC` while over desired pixel to get and print `<XY:><RGB:>` <br><br><span title='Desktop -> Display settings -> Scale and layout -> Change the size of text apps, and other items -> 100% (RgbScaleLayout: 1.00)'>Display settings -> Scale and layout -> 100%</span> | `test1-><XY:0 0><RGB:255 255 255>1` <br><br>`test2-><RGB:255 255 255 0 0>1` | <span title="DPI 100%">`RgbScaleLayout: 1.00`</span>
 `<rgb>` | ⌨ Print rgb | `<test-><lt:>rgb:<rgb> <xy>>` <br>`<lt:><shift>,<shift->`
+`<RGB\|>` `<RGB&>` | ⌨ RGBXY to cb | `<test-><RGB&3><ctrl>v<ctrl->` (3 seconds)
 `<rand:>` | ⌨ Print random number | `test-><rand:>`
 `<rand:>` | ⌨ Print random number in range | `test-><rand:0,1>`
 `<rand>` | ⌨ Print random lowercase letter | `test-><rand>`
@@ -81,7 +85,7 @@
 `<ifhour:>` | Continue if hour <br><br>Operators: <br>`==` <span title="not">`!=`</span> `<` `<=` <span title="<">`g`</span> <span title=">=">`g=`</span> | `<test-><ifh:22>1`
 `<ifminute:>` | Continue if min | `<test-><'in one minute (ESC: Stop)...><ifm+:1>1`
 `<ifsecond:>` | Continue if sec (+5 option) | `<test-><'+ sec wait option (ESC: Stop)><ifs:+5,>1` <br><br>`<test1-><'hard five sec wait><ifs+:5>1`
-`<<:>` | Static output message <br><br>Options: <br>`\n` Newline<br>`\t` TAB <br>`\T` Time<br>`\g` ">" <br>`\a` Beep<br>`\c` Clipboard <br>`\1` 1-9 Color <br>`\'` Blank<br><br> | `<test-><<:\T\n\4<\1test\4\g\8\n?\a\n\'test>`
+`<<:>` | Static output message <br><br>Options: <br>`\n` Newline<br>`\t` TAB <br>`\T` Time<br>`\g` ">" <br>`\a` Beep<br>`\c` Clipboard <br>`\1` 1-9 Color <br>`\'` Blank<br>`\d` Run calc.<br>`\+` Print calc.<br><br> | `<test-><<:\T\n\4<\1test\4\g\8\n?\a\n\'test>`
 <span title="<ifcblen=:> or <ifcblene:>">`<ifcblen:>`</span> | Continue if clipboard length:  | `<test-><ifcblen:45>1`
 <span title="Or <ifcblenn:>">`<ifcblen!:>`</span> | Continue if cb length not equal to:
 `<ifcbleng:>` | Continue if cb length greater than:
@@ -126,6 +130,7 @@
 `<f11>`
 `<f12>`
 `<home>`
+`<if+:>`
 `<ifcb:>`
 `<ifcblen:>`
 `<ifhour:>`
@@ -159,6 +164,8 @@
 `<rgb:>`
 `<rgb>`
 `<RGB:>`
+`<RGB|>`
+`<RGB&>`
 `<se>`
 `<se:>`
 `<shift>`
