@@ -94,8 +94,9 @@
 <span title="<ifcblenl=:> or <ifcblen<=:>">`<ifcblenle:>`</span> | Continue if cb length less than or equal to:
 `<~m>` | se.txt `MultiStrand: 0`
 `<~~m>` | se.txt `Multistrand: 1`
-`<db:>` | Switch database | `<test-><db: C:\dna\database.txt>`
-`<se:>` | Switch settings | `<test-><se: C:\dna\settings.txt>`
+`<db:>` | Switch database <br>Uppercase: auto comment | `<test-><DB: C:\dna\database.txt>` | `Database: C:\dna\database.txt`
+`<se:>` | Switch settings | `<test-><se: C:\dna\settings.txt>` | `Settings: C:\dna\settings.txt`
+`<v:>` | Switch Variables database <br>Default: db.txt <br>First \s is ignored | `<test-><V: C:\dna\v.txt><'{test}>{test:}{test-}{test>}` <br> `test: 1` <br>`test- 1` <br>`test> 1` | `Variables: C:\dna\v.txt`
 `<dna>` | Run @ startup | `<dna><<:\nWelcome to dnaSpider\nH+ESC\t\tToggle Visibility\nX+ESC\t\tExit>`
 
 `<a:>`
@@ -182,6 +183,7 @@
 `<time:>`
 `<up>`
 `<v>`
+`<v:>`
 `<win>`
 `<win->`
 `<xy>`
