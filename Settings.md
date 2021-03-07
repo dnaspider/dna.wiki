@@ -10,8 +10,11 @@
 <br>`OutsTemplate: strand: `
 <br>`OutTabs: 1`
 <br>`Database: C:\dna\db.txt`
+<br>`Settings: C:\dna\se.txt`
+<br>`Variables: C:\dna\v.txt`
 <br>`CtrlScanOnlyMode: 1`
 <br>`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode: 0`
+<br>`RSHIFT+CtrlKey_ToggleKeep: 0`
 <br>`CtrlKey: 163`
 <br>`StrandLengthMode: 0`
 <br>`StrandLength: 3`
@@ -67,7 +70,7 @@
 ## Explained
 Setting | Value | Description
 --- | --- | ---
-`ShowSettings:` | <span title="false">`0`</span> | Show current settings (c:/dna/se.txt) after running <span title="RIGHT_CTRL S E">`<se`</span>.
+`ShowSettings:` | <span title="false">`0`</span> | Show current settings (c:/dna/se.txt) after running <span title="RIGHT_CTRL S E&#13;&#13;db.txt&#13;<se-><se>">`<se>`</span>.
 `ShowIntro:` | <span title="false">`0`</span> | Show beginner intro text when program starts.
 `ShowStrand:` | <span title="false">`0`</span> | Show <a href="https://github.com/dnaspider/dna/wiki/Input-map" title="===dnaspider.exe====&#13;strand: i&#13;strand: in&#13;strand: inp&#13;strand: inpu&#13;strand: input">⌨ input strand</a>.
 `ClearStrandKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;19: PAUSE_BREAK key">`19`</a></strong>  | PAUSE_BREAK: Reset strand <br>LEFT_SHIFT + PAUSE_BREAK: Clear strand
@@ -77,9 +80,12 @@ Setting | Value | Description
 `OutsTemplate:` | `strand: ` | Template text before ⌨ input strand.
 `OutTabs:` | <span title="true">`1`</span> | Show TAB in output messages.
 `Database:` | <span title="Cloud option&#13;&#13;C:\Users\USER_NAME\OneDrive\dna\db.txt">`C:\dna\db.txt`</span> | Db.txt location, extension.
+`Settings:` | `C:\dna\se.txt` | Settings
+`Variables:` | `C:\dna\v.txt` | Default: Db.txt (For replacer `{}`)
 `CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> | Press <a title="163: ⌨ RIGHT_CTRL key">`CtrlKey`</a> to Toggle <a title="CtrlKey input">`<`</a>.<br>LEFT_SHIFT + CtrlKey: `strand: <`
 `CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key">`CtrlKey`</a> is pressed first.
 <span title="RIGHT_SHIFT + CtrlKey: 163">`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode:`</span> | <span title="false">`0`</span> | Toggles `CtrlScanOnlyMode`
+`RSHIFT+CtrlKey_ToggleKeep:` | <span title="true">`1`</span> | If `1`, keep mode(s) active until next `RSHIFT + CtrlKey` press. <br>`0`: Reset back to original mode(s) after run. <br><br>`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode: 1` <br>`strand:  ` <br><br>`RSHIFT+RCTRL_ToggleCloseCtrlMode: 1` <br>`strand: <`
 `StrandLengthMode:` | <span title="true">`1`</span> | Auto scan <a title="C:\dna\db.txt">`Database`</a> if the input strand length equals <a title="3">`StrandLength`</a> and does not start with <a title="CtrlKey input">`<`</a>. Use `CloseCtrlMode: 1` to manually scan.
 `StrandLength:` | `3` | `StrandLenghthMode` option.
 `CloseCtrlMode:` | <span title="true">`1`</span> | `CtrlKey` or `COMMA + ESC` to manually scan c:/dna/db.txt.
