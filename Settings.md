@@ -79,9 +79,9 @@ Setting | Value | Description
 `ShowOuts:` | <span title="false">`0`</span> | Show ⌨ output messages. Debug.
 `OutsTemplate:` | `strand: ` | Template text before ⌨ input strand.
 `OutTabs:` | <span title="true">`1`</span> | Show TAB in output messages.
-`Database:` | <span title="Cloud option&#13;&#13;C:\Users\USER_NAME\OneDrive\dna\db.txt">`C:\dna\db.txt`</span> | Db.txt location, extension.
-`Settings:` | `C:\dna\se.txt` | Settings
-`Variables:` | `C:\dna\v.txt` | Default: Db.txt (For replacer `{}`)
+`Database:` | <span title="Cloud option&#13;&#13;C:\Users\USER_NAME\OneDrive\dna\db.txt">`C:\dna\db.txt`</span> | Db.txt location, extension.<br>Use `<db: c:\dna\database.txt>` to switch
+`Settings:` | `C:\dna\se.txt` | Settings <br>Use `<se: c:\dna\settings.txt>` to switch
+`Variables:` | `C:\dna\v.txt` | Default: Db.txt (For replacer `{}`) <br>Use `<v: c:\dna\settings.txt>` to switch
 `CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> | Press <a title="163: ⌨ RIGHT_CTRL key">`CtrlKey`</a> to Toggle <a title="CtrlKey input">`<`</a>.<br>LEFT_SHIFT + CtrlKey: `strand: <`
 `CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key">`CtrlKey`</a> is pressed first.
 <span title="RIGHT_SHIFT + CtrlKey: 163">`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode:`</span> | <span title="false">`0`</span> | Toggles `CtrlScanOnlyMode`
