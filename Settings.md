@@ -64,6 +64,7 @@
 <br>`SeDbClearStrand_CtrlS: 1`
 <br>`Assume: 0`
 <br>`Unicode: 1`
+<br>`Replacer: 1`
 <br>`Editor: Notepad`
 <br>`Editor1: Visual Studio Code`
 <br>`Exit_EscX: 1`
@@ -81,7 +82,8 @@ Setting | Value | Description
 `OutTabs:` | <span title="true">`1`</span> | Show TAB in output messages.
 `Database:` | <span title="Cloud option&#13;&#13;C:\Users\USER_NAME\OneDrive\dna\db.txt">`C:\dna\db.txt`</span> | Db.txt location, extension.<br>Use `<db: c:\dna\database.txt>` to switch
 `Settings:` | `C:\dna\se.txt` | Settings <br>Use `<se: c:\dna\settings.txt>` to switch
-`Variables:` | `C:\dna\v.txt` | Default: Db.txt (For replacer `{}`) <br>Use `<v: c:\dna\settings.txt>` to switch
+`Variables:` | `C:\dna\v.txt` | Default: db.txt (For Replacer `{}`) <br>Use `<v: c:\dna\???.txt>` to switch replacer database
+`Replacer:` | <span title="true">`1`</span> | Replacer. Use `{}` (Scans `<v:>`) <br><br>`<test-><v: C:\dna\db.txt>{test:}<cb:{test:}>` <br>`test:1`
 `CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> | Press <a title="163: ⌨ RIGHT_CTRL key">`CtrlKey`</a> to Toggle <a title="CtrlKey input">`<`</a>.<br>LEFT_SHIFT + CtrlKey: `strand: <`
 `CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key">`CtrlKey`</a> is pressed first.
 <span title="RIGHT_SHIFT + CtrlKey: 163">`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode:`</span> | <span title="false">`0`</span> | Toggles `CtrlScanOnlyMode`
@@ -140,9 +142,9 @@ Setting | Value | Description
 ## 🐱‍👤 Note
 To reset se.txt and db.txt, delete c:/dna folder then restart dnaspider.exe and press 1.
 <br><br>If settings se.txt does not auto create it must be created manually. 
-<br><br>To create se.txt, right click in c:/ root, new folder -> named dna, and in the dna folder, right click, new, text document -> named <strong>se.txt</strong>.
-<br><br>Might have to adjust a setting to show file name extensions before saving:
-<br><strong>WIN + E, CTRL + F1, view, check: file name extensions</strong>.
+<br><br>To create se.txt, right click in c:/ root, new folder -> named dna, and in the dna folder, right click, new, text document -> named <strong>se.txt</strong>. Requires <span title="WIN + E &#13;CTRL + F1 &#13;View Tab &#13;[✔] File name extensions">`Show file name extensions`</span>.
 <br><br>Copy <a href="#" title="Go to top">settings</a> from above to se.txt, save, then start dnaspider.exe.
 <br><br>To ignore a setting, put a space before it.
-<br><br>Press <span title="RIGHT_CTRL S E">`<se`</span> to update dnaspider.exe with c:/dna/se.txt settings.
+<br><br>Press <span title="RIGHT_CTRL S">`LEFT_CTRL + S`</span> inside `se.txt - Notepad` or `se.txt - Visual Studio Code` to push settings to dnaspider.exe.
+<br><br>To setup `SeHotReload_CtrlS: 1`, enable show file name extensions: 
+<br><strong>`WIN + E` `CTRL + F1` `View Tab` `[✔] File name extensions`</strong>.
