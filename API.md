@@ -97,7 +97,9 @@
 `<db:>` | Switch `Database` <br>Uppercase: auto comment | `<test-><DB: C:\dna\database.txt>` | `Database: C:\dna\database.txt`
 `<se:>` | Switch `Settings` | `<test-><se: C:\dna\settings.txt>` | `Settings: C:\dna\settings.txt`
 `<v:>` | Switch `Variables` database <br>Default: db.txt | `<test-><V: C:\dna\v.txt><'{test}>{test:}{test-}{test>}` <br> `test: 1` <br>`test-1` <br>`test>1` | `Variables: C:\dna\v.txt`
+`<^>` | Toggle settings back (for `RSHIFT + RCTRL`) after next run | `<test->1<^>` | `RSHIFT+CtrlKey_ToggleCloseCtrlMode: 1` <br>`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode: 1`
 `<dna>` | Run @ startup | `<dna><<:\nWelcome to dnaSpider\nH+ESC\t\tToggle Visibility\nX+ESC\t\tExit>`
+
 
 `<a:>`
 `<alt>`
@@ -207,4 +209,5 @@
 `<''>`
 `<'''>`
 `<<:>`
+`<^>`
 <span title="Get the latest dnaspider.exe release">👽</span>[dnaspider.exe](https://github.com/dnaspider/dna/releases "Programmable keyboard software")
