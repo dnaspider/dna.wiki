@@ -13,6 +13,10 @@ Use `|` for or:<br>
 <span title="If RGBXY or RGBXY">`<rgb: R G B X Y | R G B X Y, *, ms, true: false:>`</span><br>
 <br>
 <br>
+Use `&` for and:<br>
+<span title="If RGBXY and RGBXY">`<rgb: R G B X Y & R G B X Y, *, ms, true: false:>`</span><br>
+<br>
+<br>
 Use `:` `-` or `,` to loop<br>
 `<rgb: R G B X Y, *, ms, :>`<br>
 `<rgb: R G B X Y, *, ms, ->`<br>
