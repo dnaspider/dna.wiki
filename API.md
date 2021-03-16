@@ -65,7 +65,7 @@
 `<rand>` | ⌨ Print random lowercase letter | `test-><rand>`
 `<Rand>` | ⌨ Print random uppercase letter | `test-><Rand>`
 `<Rand:>` | ⌨ Print random lowercase or uppercase letter | `test-><Rand:>`
-`<cb:>` | Set clipboard | `test-><cb:Test>`
+`<cb:>` | Set clipboard (Auto CTRL + V if CAPS) | `test-><cb:Test>`
 `<replace:>` | Regex replace cb | `test-><replace:T,t>` <br><br><span title="Replace line feed">`<test-><replace:\r\n,>`</span>
 <span title="Signature &#13;&#13;<ifcb: clipboard data> or <ifcb: cb, 1, 333>  (default) &#13;<ifcb: cb, *, ms, else->  (If fail, run <else->) &#13;<ifcb: cb, *, ms, <else->  (If fail, run <else->, then reconnect)  &#13;<ifcb: cb, 1, 1000, ->  (Loop until true) ">`<ifcb:>`</span> | Continue running if clipboard is equal to: | `test-><ifcb: test>1`
 `<ifcb!:>` | Continue if cb not equal to:
