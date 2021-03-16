@@ -61,5 +61,5 @@ Misc. continue regardless.<br>
 <br>
 <br>
 Same signatures for `<RGB:>` `<app:>` `<App:>` `<ifcb:>` `<ift:>` .<br>
-`<app: TITLE| TITLE, *, MS, T: F:>`<br>
+<span title="A+ESC">`<app: TITLE | TITLE, *, MS, T: F:>`</span><br>
 `<ifcb: CLIPBOARD, *, MS, T: F:>`
