@@ -99,6 +99,7 @@
 `<se:>` | Switch `Settings` | `<test-><se: C:\dna\settings.txt>` | `Settings: C:\dna\settings.txt`
 `<v:>` | Switch `Variables` database <br>Default: db.txt | `<test-><V: C:\dna\v.txt><'{test}>{test:}{test-}{test>}` <br> `test: 1` <br>`test-1` <br>`test>1` | `Variables: C:\dna\v.txt`
 `<^>` | Toggle settings back (for `RSHIFT + RCTRL`) after next run | `<test->1<^>` | `RSHIFT+CtrlKey_ToggleCloseCtrlMode: 1` <br>`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode: 1`
+`<ml>` | Print `DbMultiLineDelimiter` | `<test-><ml>` | `DbMultiLineDelimiter: °`<br>`Unicode: 1`
 `<dna>` | Run @ startup | `<dna><<:\nWelcome to dnaSpider\nH+ESC\t\tToggle Visibility\nX+ESC\t\tExit>`
 
 
@@ -148,6 +149,7 @@
 `<lr>`
 `<left>`
 `<menu>`
+`<ml>`
 `<mc>`
 `<mh>`
 `<mr>`
