@@ -20,7 +20,6 @@
 `<x:>` | 🖱️ Move pointer X | `test:<x:7><'Current X coordinate + 7>`
 `<y:>` | 🖱️ Move pointer Y | `test:<y:-7><'Current Y coordinate - 7>`
 <span title="🖱️ Return pointer">`<rp>`</span> | 🖱️ Return pointer  | `test-><'rp is auto set in beginning><xy:0 0><,1000><rp>`
-<span title="Hide 🖱️ pointer">`<hp>`</span> | 🖱️ Hide pointer  | `<test-><,2000><hp>`
 <span title="🖱️ Return pointer">`<XY>`</span> | 🖱️ Move pointer to `<XY: X Y>` coordinates | `test-><XY: 0 0><yesno: Press yes to move 🖱 pointer to XY coordinates.><XY>` 
 <span title="🖱️ Return pointer">`<XY:>`</span> | 🖱️ Set `<XY: X Y>` in background for `<XY>` or `<RGB:>` <br><br>Press CAPS_LOCK then P + ESC to get and print `<XY:>` | `test-><XY: 0 0><RGB: 255 255  255><'found><yesno: Press yes to move 🖱 to rp:0 0><XY>`
 `<xy>` | ⌨ Print 🖱️ X Y | `<test-><xy>`
@@ -135,7 +134,6 @@
 `<f11>`
 `<f12>`
 `<home>`
-`<hp>`
 `<if+:>`
 `<ifcb:>`
 `<ifcblen:>`
