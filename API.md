@@ -52,7 +52,7 @@
 `<a:>` | ⌨ Alt codes, emoji | <span title='Press "test" to print the ⏱ emoji'>`test-<a:23F1>`</span><br> [⏱](https://github.com/dnaspider/dna/wiki/Alt-code,-emoji "More examples")
 `<+:><-:><*:></:><%:>` | ⌨ Calc. | <span title='Press "test" to auto increment a number + 1 and print the result. &#13;The number comes from <+> and can be reset with <*:0>'>`test-<+:1>`</span>
 `<+>` | ⌨ Total | `test:<+:1><*:7><+>`
-`<if+:>` | Stop if total | `<test-><*:0><if+:0>0` | <span title="Print&#13;Assume: 0">`Assume: 1`</span>
+`<if+:>` | If calc total, stop <br><br>Options: <br><span title=":, e, or =">`==`</span> <span title="not">`!=`</span> `< or l` `<=, le or l=` <span title=">">`g`</span> <span title=">= or ge">`g=`</span> <br><br>Use <span title="Space">` `</span>&nbsp; for true option `<t-<if+ge:3 true:>` <br>Use `<` to reconnect `<t-<if+:10 <true:>4` <br>Stop if true `<t-0<if+:0>1` | `<test-><*:0><if+:0>0` | <span title="Print&#13;Assume: 0">`Assume: 1`</span>
 `<se>` | Load settings | <span title="Press RIGHT_CTRL S E to load settings">`<se:<se>`</span> | <span title="Set ShowSettings to 1 to output all the settings to the console.">`ShowSettings: 1`</span>
 `<db>` | Print database | <span title="Press RIGHT_CTRL D B to show settings">`<db:<db>`</span>
 `<v>` | Toggle visibility | <span title="Press RIGHT_CTRL V to show/hide program">`<v:<v>`</span>
@@ -82,7 +82,7 @@
 `<time>` | ⌨ Output the time
 `<time:>` | ⌨ Output timestamp
 `<iftime:>` | Continue if time | `<test-><ift:22:29:55,>1` <br><br>`<test1-><ift:22:29:55,1,1000,:><'or><ift:22:29:55,>1`
-`<ifhour:>` | Continue if hour <br><br>Operators: <br>`==` <span title="not">`!=`</span> `<` `<=` <span title="<">`g`</span> <span title=">=">`g=`</span> | `<test-><ifh:22>1`
+`<ifhour:>` | Continue if hour <br><br>Operators: <br><span title=":, e, or =">`==`</span> <span title="not">`!=`</span> `< or l` `<=, le or l=` <span title=">">`g`</span> <span title=">= or ge">`g=`</span> | `<test-><ifh:22>1`
 `<ifminute:>` | Continue if min | `<test-><'in one minute (ESC: Stop)...><ifm+:1>1`
 `<ifsecond:>` | Continue if sec (+5 option) | `<test-><'+ sec wait option (ESC: Stop)><ifs:+5,>1` <br><br>`<test1-><'hard five sec wait><ifs+:5>1`
 `<<:>` | Static output message <br><br>Options: <br>`\n` Newline<br>`\t` TAB <br>`\T` Time<br>`\g` ">" <br>`\a` Beep<br>`\c` Clipboard <br>`\1` 1-9 Color <br>`\'` Blank<br>`\d` Run calc.<br>`\+` Print calc.<br><br> | `<test-><<:\T\n\4<\1test\4\g\8\n?\a\n\'test>`
@@ -99,6 +99,7 @@
 `<v:>` | Switch `Variables` database <br>Default: db.txt | `<test-><V: C:\dna\v.txt><'{test}>{test:}{test-}{test>}` <br> `test: 1` <br>`test-1` <br>`test>1` | `Variables: C:\dna\v.txt`
 `<^>` | Toggle settings back (for `RSHIFT + RCTRL`) after next run | `<test->1<^>` | `RSHIFT+CtrlKey_ToggleCloseCtrlMode: 1` <br>`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode: 1`
 `<ml>` | Print `DbMultiLineDelimiter` | `<test-><ml>` | `DbMultiLineDelimiter: °`<br>`Unicode: 1`
+`<!>` | No clear strand after run option | `+++:<<:+++\n>` <br>`++:<<:++\n>` <br>`+:<!><<:+\n>`<br><br>(F12, F12, F12) | `StrandLengthMode: 1` <br>`CloseCtrlMode: 0` <br>`CtrlScanOnlyMode: 0` <br>`Ignore_F1-F12: 0`
 `<dna>` | Run @ startup | `<dna><<:\nWelcome to dnaSpider\nH+ESC\t\tToggle Visibility\nX+ESC\t\tExit>`
 
 
@@ -212,4 +213,5 @@
 `<'''>`
 `<<:>`
 `<^>`
+`<!>`
 <span title="Get the latest dnaspider.exe release">👽</span>[dnaspider.exe](https://github.com/dnaspider/dna/releases "Programmable keyboard software")
