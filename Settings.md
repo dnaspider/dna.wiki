@@ -12,7 +12,8 @@
 <br>`Database: C:\dna\db.txt`
 <br>`DbMultiLineDelimiter: °`
 <br>`Settings: C:\dna\se.txt`
-<br>`Variables: C:\dna\v.txt`
+<br>`Replacer: 1`
+<br>`ReplacerDb: C:\dna\r.txt`
 <br>`CtrlScanOnlyMode: 1`
 <br>`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode: 0`
 <br>`RSHIFT+CtrlKey_ToggleKeep: 0`
@@ -65,7 +66,6 @@
 <br>`SeDbClearStrand_CtrlS: 1`
 <br>`Assume: 0`
 <br>`Unicode: 1`
-<br>`Replacer: 1`
 <br>`Editor: Notepad`
 <br>`Editor1: Visual Studio Code`
 <br>`Exit_EscX: 1`
@@ -84,7 +84,7 @@ Setting | Value | Description | db.txt | se.txt
 `Database:` | <span title="Cloud option&#13;&#13;C:\Users\USER_NAME\OneDrive\dna\db.txt">`C:\dna\db.txt`</span> | Db.txt location, extension.<br>Use `<db: c:\dna\database.txt>` to switch
 `DbMultiLineDelimiter:` | `°`<br><br>1st char only. If `\` then delimiter: `\n`| Db.txt multi-line mode <br><br>Ignore new-line and tab (\n, \t) characters<br><br>Note: If using `{replacer}`, wrap `°var°` with delimiter | `°<test0->`<br>`0`<br><br>`°<test1->`<br>`{test}`<br><br>`°test1°`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | `DbMultiLineDelimiter: °` <br>`Unicode: 1`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 `Settings:` | `C:\dna\se.txt` | Settings <br>Use `<se: c:\dna\settings.txt>` to switch
-`Variables:` | `C:\dna\v.txt` | Default: db.txt (For Replacer `{}`) <br>Use `<v: c:\dna\???.txt>` to switch replacer database
+`ReplacerDb:` | `C:\dna\r.txt` | Default: db.txt (For Replacer `{}`) <br>Use `<R: c:\dna\???.txt>` to switch replacer database
 `Replacer:` | <span title="true">`1`</span> | Replacer. Use `{}` (Scans `<v:>`) <br><br>`<test-><v: C:\dna\db.txt>{test:}<cb:{test:}>` <br>`test:1`
 `CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> | Press <a title="163: ⌨ RIGHT_CTRL key">`CtrlKey`</a> to Toggle <a title="CtrlKey input">`<`</a>.<br>LEFT_SHIFT + CtrlKey: `strand: <`
 `CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key">`CtrlKey`</a> is pressed first.
