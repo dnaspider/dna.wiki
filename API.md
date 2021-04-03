@@ -67,7 +67,7 @@
 `<Rand:>` | ⌨ Print random lowercase or uppercase letter | `test-><Rand:>`
 `<cb:>` | Set clipboard (Auto CTRL + V if CAPS) | `test-><cb:Test>`
 `<replace:>` | Regex replace cb | `test-><app:dnaspider.exe><replace:T,t><app:TITLE><ctrl>v<ctrl->` <br><br><span title="Replace line feed">`<test-><replace:\r\n,>`</span>
-<span title="Signature &#13;&#13;<ifcb: clipboard data> or <ifcb: cb, 1, 333>  (default) &#13;<ifcb: cb, *, ms, else->  (If fail, run <else->) &#13;<ifcb: cb, *, ms, <else->  (If fail, run <else->, then reconnect)  &#13;<ifcb: cb, 1, 1000, ->  (Loop until true) ">`<ifcb:>`</span> | Continue running if clipboard is equal to: | `test-><ifcb: test>1`
+<span title="Signature &#13;&#13;<ifcb: clipboard data> or <ifcb: cb, 1, 333>  (default) &#13;<ifcb: cb, *, ms, else->  (If fail, run <else->) &#13;<ifcb: cb, *, ms, <else->  (If fail, run <else->, then reconnect)  &#13;<ifcb: cb, 1, 1000, ->  (Loop until true) ">`<ifcb:>`</span> | Continue running if clipboard is equal to: <br><br>Options: <br><span title=":, e, or =">`==`</span> <span title="not&#13;&#13;n or !">`!=`</span> <span title="L">`<`</span> <span title="l= or le">`<=`</span> <span title=">">`g`</span> <span title=">= or ge">`g=`</span> | `test-><ifcb: test>1`
 `<ifcb!:>` | Continue if cb not equal to:
 `<ifcbg:>` | Continue if cb greater than:
 `<ifcbge:>` | Continue if cb greater than or equal to:
@@ -81,12 +81,12 @@
 `<ifcbA:>` | Continue if cb find + offset: | `<test-><ifcbA:1 x>1`
 `<time>` | ⌨ Output the time
 `<time:>` | ⌨ Output timestamp
-`<iftime:>` | Continue if time | `<test-><ift:22:29:55,>1` <br><br>`<test1-><ift:22:29:55,1,1000,:><'or><ift:22:29:55,>1`
-`<ifhour:>` | Continue if hour <br><br>Operators: <br><span title=":, e, or =">`==`</span> <span title="not">`!=`</span> `< or l` `<=, le or l=` <span title=">">`g`</span> <span title=">= or ge">`g=`</span> | `<test-><ifh:22>1`
-`<ifminute:>` | Continue if min | `<test-><'in one minute (ESC: Stop)...><ifm+:1>1`
-`<ifsecond:>` | Continue if sec (+5 option) | `<test-><'+ sec wait option (ESC: Stop)><ifs:+5,>1` <br><br>`<test1-><'hard five sec wait><ifs+:5>1`
+`<ift:>` | Continue if time <br><br>Options: <br><span title=":, e, or =">`==`</span> <span title="not &#13;&#13;n or !">`!=`</span> <span title="L">`<`</span> <span title="l= or le">`<=`</span> <span title=">">`g`</span> <span title=">= or ge">`g=`</span> | `<test-><ift:22:29:55,>1` <br><br>`<test1-><ift:22:29:55,1,1000,:><'or><ift:22:29:55,>1`
+`<ifh:>` | Continue if hour <br><br>Options: <br><span title=":, e, or =">`==`</span> <span title="not &#13;&#13;n or !">`!=`</span> <span title="L">`<`</span> <span title="l= or le">`<=`</span> <span title=">">`g`</span> <span title=">= or ge">`g=`</span> | `<test-><ifh:22>1`
+`<ifm:>` | Continue if minute <br><br>Options: <br><span title=":, e, or =">`==`</span> <span title="not &#13;&#13;n or !">`!=`</span> <span title="L">`<`</span> <span title="l= or le">`<=`</span> <span title=">">`g`</span> <span title=">= or ge">`g=`</span> | `<test-><'in one minute (ESC: Stop)...><ifm+:1>1`
+`<ifs:>` | Continue if second (+5 option) <br><br>Options: <br><span title=":, e, or =">`==`</span> <span title="not &#13;&#13;n or !">`!=`</span> <span title="L">`<`</span> <span title="l= or le">`<=`</span> <span title=">">`g`</span> <span title=">= or ge">`g=`</span> | `<test-><'+ sec wait option (ESC: Stop)><ifs:+5,>1` <br><br>`<test1-><'hard five sec wait><ifs+:5>1`
 `<<:>` | Static output message <br><br>Options: <br>`\n` Newline<br>`\t` TAB <br>`\T` Time<br>`\g` ">" <br>`\a` Beep<br>`\c` Clipboard <br>`\1` 1-9 Color <br>`\'` Blank<br>`\d` Run calc.<br>`\+` Print calc.<br><br> | `<test-><<:\T\n\4<\1test\4\g\8\n?\a\n\'test>`
-<span title="<ifcblen=:> or <ifcblene:>">`<ifcblen:>`</span> | Continue if clipboard length:  | `<test-><ifcblen:45>1`
+<span title="<ifcblen=:> or <ifcblene:>">`<ifcblen:>`</span> | Continue if clipboard length: <br><br>Options: <br><span title=":, e, or =">`==`</span> <span title="not&#13;&#13;n or !">`!=`</span> <span title="L">`<`</span> <span title="l= or le">`<=`</span> <span title=">">`g`</span> <span title=">= or ge">`g=`</span> | `<test-><ifcblen:45>1`
 <span title="Or <ifcblenn:>">`<ifcblen!:>`</span> | Continue if cb length not equal to:
 `<ifcbleng:>` | Continue if cb length greater than:
 <span title="<ifcbleng=:>">`<ifcblenge:>`</span> | Continue if cb length greater than or equal to:
@@ -96,7 +96,7 @@
 `<~~m>` | se.txt `Multistrand: 1`
 `<db:>` | Switch `Database` <br>Uppercase: auto comment | `<test-><DB: C:\dna\database.txt>` | `Database: C:\dna\database.txt`
 `<se:>` | Switch `Settings` | `<test-><se: C:\dna\settings.txt>` | `Settings: C:\dna\settings.txt`
-`<v:>` | Switch `Variables` database <br>Default: db.txt | `<test-><V: C:\dna\v.txt><'{test}>{test:}{test-}{test>}` <br> `test: 1` <br>`test-1` <br>`test>1` | `Variables: C:\dna\v.txt`
+`<r:>` | Switch `ReplacerDb` database <br>Default: db.txt | `<test-><R: C:\dna\r.txt><'{test}>{test:}{test-}{test>}` <br> `test: 1` <br>`test-1` <br>`test>1` | `ReplacerDb: C:\dna\r.txt`
 `<^>` | Toggle settings back (for `RSHIFT + RCTRL`) after next run | `<test->1<^>` | `RSHIFT+CtrlKey_ToggleCloseCtrlMode: 1` <br>`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode: 1`
 `<ml>` | Print `DbMultiLineDelimiter` | `<test-><ml>` | `DbMultiLineDelimiter: °`<br>`Unicode: 1`
 `<!>` | No clear strand after run option | `+++:<<:+++\n>` <br>`++:<<:++\n>` <br>`+:<!><<:+\n>`<br><br>(F12, F12, F12) | `StrandLengthMode: 1` <br>`CloseCtrlMode: 0` <br>`CtrlScanOnlyMode: 0` <br>`Ignore_F1-F12: 0`
@@ -157,6 +157,7 @@
 `<pd>`
 `<ps>`
 `<pu>`
+`<r:>`
 `<rand:>`
 `<rand>`
 `<Rand>`
@@ -188,7 +189,6 @@
 `<time:>`
 `<up>`
 `<v>`
-`<v:>`
 `<win>`
 `<win->`
 `<xy>`
