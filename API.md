@@ -103,6 +103,7 @@
 `<dna>` | ⌨ Run @ startup | `<dna><<:\nWelcome to dnaSpider\nH+ESC\t\tToggle Visibility\nX+ESC\t\tExit>`
 `{}` | ⌨ Replacer | `<test->{test:}`<br>`test:1` | `Replacer: 1`<br>`ReplacerDb: c:\dna\db.txt`
 `{'}` | `{'ignore}` | `<test->0{'comment}1` | `Replacer: 1`
+`<dna:>` | Change program title | `<test-><dna: Program>`
 
 
 `<a:>`
@@ -120,6 +121,7 @@
 `<db:>`
 `<delete>`
 `<dna>`
+`<dna:>`
 `<down>`
 `<enter>`
 `<end>`
