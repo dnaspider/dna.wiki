@@ -12,7 +12,7 @@ Keyboard Shortcut | Command | db.txt
 <span title="Select dnaspider.exe then press F11">`F11`</span> | Full screen
 `H + ESC` | Toggle visibility
 `P + ESC` | Print 🖱️ `<xy:>`
-`R + ESC` | Print `<rgb:>` <br><br><span title="Right click desktop > Display settings > Scale and layout > Change the size of text apps, and other items > 100% or if other than 100%, edit se.txt [RgbScaleLayout: 1.00] (100%) to match display. 125% is 1.25...">Display settings: <strong>Scale 100%</strong><br><sub><sub>se.txt</sub></sub><br><span title="100%">`RgbScaleLayout: 1.00`</span></span>
+`R + ESC (LSHIFT)` | Print `<rgb:>` <br><br><span title="Right click desktop > Display settings > Scale and layout > Change the size of text apps, and other items > 100% or if other than 100%, edit se.txt [RgbScaleLayout: 1.00] (100%) to match display. 125% is 1.25...">Display settings: <strong>Scale 100%</strong><br><sub><sub>se.txt</sub></sub><br><span title="100%">`RgbScaleLayout: 1.00`</span></span>
 `A + ESC` | Print `<app:TITLE>` <br><br>Select an app then select <br>db.txt and press `A + ESC` 
 `X + ESC` <br>`CTRL + C`<br>`CTRL + PAUSE` | Exit
 `EQUAL + ESC` | Repeat
