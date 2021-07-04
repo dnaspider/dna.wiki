@@ -5,8 +5,12 @@ Signature:<br>
 `<rgb: R G B X Y, *, ms, else:>`<br>
 <br>
 <br>
-Use <span title="Space">` `</span>&nbsp;to expand `else:` option:<br>
+Use <span title="Space">` `</span>&nbsp;to expand <span title="true: false:">`else:`</span> option:<br>
 `<rgb: R G B X Y, *, ms, true: false:>`<br>
+<br>
+<br>
+Use `<` for reconnect:<br>
+`<rgb: R G B X Y, *, ms, <true: <false:>1`<br>
 <br>
 <br>
 Use `|` for or:<br>
@@ -21,10 +25,6 @@ Use `:` `-` or `,` to loop<br>
 `<rgb: R G B X Y, *, ms, :>`<br>
 `<rgb: R G B X Y, *, ms, ->`<br>
 <span title="Default: 333ms">`<rgb: R G B X Y,>`</span><br>
-<br>
-<br>
-Use `<` for reconnect:<br>
-`<rgb: R G B X Y, *, ms, <true:, <else:>1`<br>
 <br>
 <br>
 Few examples (db.txt):<br>
