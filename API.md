@@ -106,7 +106,8 @@
 `{'}` | `{'ignore}` | `<test->0{'comment}1` | `Replacer: 1`
 `<dna:>` | Change program title | `<test-><dna: Program>`
 <span title="Signature&#13;<ifxy:X Y,*,ms,T: F:>">`<ifxy:>`</span> | 🖱️ Continue if xy<br><sub>Use <span title="<ifxy:0 .>">`.`</span> instead of actual x or y for current position<br>Use <span title="<ifxy: 0 0,3,1000,< f:>1">`<`</span> in the true or false slot for continue</sub> | <span title="Pacman mouse">`<t-><ifxy:0 .,1,150,<l: <><ifxy:. 0,1,150,<u: <><ifxy:1638 .,1,150,<r: <><ifxy:. 864,1,150,<d: <><,150><t->`<br>`<l:><xy:1637 .>`<br>`<u:><xy:. 863>`<br>`<r:><xy:1 .>`<br>`<d:><xy:. 1>`</span> | <sub><span title="Desktop">🖥️ Display settings<br>Scale [250%]<br>Resolution [4096 x 2160]</span></sub>
-
+`<~esc>` | se.txt `NoEscapeOrPause: 1`
+`<~~esc>` | se.txt `NoEscapeOrPause: 0`
 
 `<a:>`
 `<alt>`
@@ -206,6 +207,8 @@
 `<yesno:>`
 `<~>`
 `<~~>`
+`<~esc>`
+`<~~esc>`
 `<~m>`
 `<~~m>`
 `<+>`
