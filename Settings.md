@@ -250,7 +250,7 @@ Setting | Value | Description | db.txt | se.txt
 `Editor1:` | `Visual Studio Code` | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
 `Exit_EscX:` | <span title="true">`1`</span> | Press `X + ESC` to exit.
 `R+ESC_A+ESC_Loop_Insert:` | <span title="true">`1`</span> | Auto insert/print the loop (comma) syntax for `<rgb:>` or `<app:>` after pressing `R + ESC` or `A + ESC` in db.txt. E.g., `<app:Calculator,>`
-`NoEscapeOrPause:` | <span title="true">`1`</span> | No `ESCAPE` or `PAUSE_BREAK` loop.
+`NoEscapeOrPause:` | <span title="true">`1`</span> | No `ESCAPE` and `PAUSE_BREAK`
 ## 🐱‍👤 Note
 To reset se.txt and db.txt, delete c:/dna folder then restart dnaspider.exe and press 1.
 <br><br>If settings se.txt does not auto create it must be created manually. 
