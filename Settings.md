@@ -206,7 +206,7 @@ Setting | Value | Description | db.txt | se.txt
 `CloseCtrlSpacer:` | <span title="ms">`115`</span> | `CloseCtrlMode: 1` `CtrlKey` `CloseCtrlSpacer` (115 milliseconds).
 `RepeatKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong> | Press `RepeatKey` or `EQUAL + ESC` to repeat. <br>145: `SCROLL_LOCK` key.
 `AutoBs_RepeatKey:` | <span title="false">`0`</span> | If <span title="true">`AutoBs_RepeatKey: 1`</span>, auto press BACKSPACE once right after <span title="RepeatKey: 145 &#13;Pause_Break">`RepeatKey`</span> is pressed.
-`PauseKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`123`</a></strong> | Press `F12` to Pause/Resume. <br>123: `F12` key.
+`PauseKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`123`</a></strong> | Press `F12` to Pause/Resume. <br>123: `F12` key. | | `NoEscapeOrPause: 0`
 `RgbScaleLayout:` | <a title='100%&#13;&#13;Desktop -> Display settings -> Scale and layout -> 100%'>`1.00`</a> | Setting for <span title="R + ESC">`<rgb:>`</span>
 `Frequency:` | <a title="ms">`150`</a> | Input frequency
 `Ignore_0-9:` | <span title="true">`1`</span> | Ignore 0-9 input
