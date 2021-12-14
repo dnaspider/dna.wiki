@@ -60,6 +60,7 @@
 <span title="<RGB: red green blue X Y, *, milliseconds, else:>">`<RGB:>`</span> | Continue running code if <span title="<RGB: red green blue X Y>">`<RGB:>`</span> data is found in <span title="🖱️ Return pointer">`<XY:>`</span> location. <br><br>Place cursor in db.txt and press (`CAPS_LOCK`) `P + ESC` then `R + ESC` while over desired pixel to get and print `<XY:><RGB:>` <br><br><span title='Desktop -> Display settings -> Scale and layout -> Change the size of text apps, and other items -> 100% (RgbScaleLayout: 1.00)'>Display settings -> Scale and layout -> 100%</span> | `test1-><XY:0 0><RGB:255 255 255>1` <br><br>`test2-><RGB:255 255 255 0 0>1` | <span title="DPI 100%">`RgbScaleLayout: 1.00`</span>
 `<rgb>` | ⌨ Print rgb | `<test-><lt:>rgb:<rgb> <xy>>` <br>`<lt:><shift>,<shift->`
 `<RGB\|>` `<RGB&>` | ⌨ RGBXY to cb | `<test-><RGB&3><ctrl>v<ctrl->` (3 seconds)
+`<rgbxy>` | ⌨ <span title="Hover over pixel. Run code (will get current X Y), then reposition cursor elsewhere. Wait 3 seconds.">`<RGB: R G B X Y,>` to cb<br>(3 Second delay)</span> | `<test-><rgbxy><ctrl>v<ctrl->`
 `<rand:>` | ⌨ Print random number | `test-><rand:>`
 `<rand:>` | ⌨ Print random number in range | `test-><rand:0,1>`
 `<rand>` | ⌨ Print random lowercase letter | `test-><rand>`
@@ -79,6 +80,7 @@
 `<ifcbE:>` | Continue if cb ends with:
 `<ifcba:>` | Continue if cb substr: | `<test-><ifcba:0 1 x>1`
 `<ifcbA:>` | Continue if cb find + offset: | `<test-><ifcbA:1 x>1`
+<span title="Clipboard length">`<cl>`</span> | ⌨ Cb length to cb | `<t-><cl><,><ctrl>v<ctrl->`
 `<time>` | ⌨ Output the time
 `<time:>` | ⌨ Output timestamp
 `<ift:>` | Continue if time <br><br>Options: <br><span title=":, e, or =">`==`</span> <span title="not &#13;&#13;n or !">`!=`</span> <span title="L">`<`</span> <span title="l= or le">`<=`</span> <span title=">">`g`</span> <span title=">= or ge">`g=`</span> | `<test-><ift:22:29:55,>1` <br><br>`<test1-><ift:22:29:55,1,1000,:><'or><ift:22:29:55,>1`
@@ -181,6 +183,7 @@
 `<RGB:>`
 `<RGB|>`
 `<RGB&>`
+`<rgbxy>`
 `<se>`
 `<se:>`
 `<shift>`
