@@ -6,6 +6,7 @@
 <br>`ClearStrandKey: 19`
 <br>`MultiStrand: 0`
 <br>`ShowMultiStrand: 0`
+<br>`ShowMultiStrandElapsedOnly: 0`
 <br>`ShowOuts: 0`
 <br>`OutsTemplate: \Gstrand:\t\t\7`
 <br>`OutTabs: 1`
@@ -187,6 +188,7 @@ Setting | Value | Description | db.txt | se.txt
 `ClearStrandKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;19: PAUSE_BREAK key">`19`</a></strong>  | PAUSE_BREAK: Reset strand <br>LEFT_SHIFT + PAUSE_BREAK: Clear strand
 `MultiStrand:` | <span title="true">`1`</span> | Run multiple input strands <br><strong>`CloseCtrlMode: 1`</strong>
 `ShowMultiStrand:` | <span title="true">`1`</span> | Show multi strand input output messages
+`ShowMultiStrandElapsedOnly:` | <span title="true">`1`</span> | Show multi strand output elapsed only message <br><br>e.g., `<t->(420ms elapsed)` | | `MultiStrand: 1`<br> `ShowMultiStrandElapsedOnly: 1` <br><span title="Or ShowMultiStrand: 1">`ShowMultiStrand: 0`</span> <br><span title="Or ShowStrand: 1">`ShowStrand: 0`</span>
 `ShowOuts:` | <span title="false">`0`</span> | Show ⌨ output messages. Debug.
 `OutsTemplate:` | `strand: ` | Template text before ⌨ input strand.
 `OutTabs:` | <span title="true">`1`</span> | Show TAB in output messages.
