@@ -58,6 +58,7 @@
 `<v>` | Toggle visibility | <span title="Press RIGHT_CTRL V to show/hide program">`<v:<v>`</span>
 <span title='Signature &#13;&#13;<rgb: red green blue X Y, *, ms, else->&#13;or <rgb: red green blue X Y, *, ms, true- false->&#13;&#13;Use "<" to reconnect &#13;<rgb: 255 255 255, 5, 1000, <else->&#13;&#13;Use "-" or ":" to loop until true &#13;<rgb: 255 255 255, 1, 1000, ->&#13;&#13;<rgb: 255 255 255 0 0, 1, 1000, true- false->&#13;Use " " for <true:> <false:> connect &#13;'>`<rgb:>`</span> | Continue running code if `<rgb:>` data found in `<xy:>` location <br><span title="Signature &#13;&#13;Default:&#13;<rgb: red green blue X Y, 1, 333>">`<rgb:red green blue X Y,*,ms,true- else->`</span>  (X Y optional) <br><br>Press `P + ESC` then `R + ESC` to get and print `<xy:><rgb:>` <br><br><span title="Desktop -> Display settings -> Scale and layout -> Change the size of text apps, and other items -> 100% (RgbScaleLayout: 1.00)&#13;&#13;E.g.&#13;[225%]&#13;RgbScaleLayout: 2.25">DPI: Display settings -> Scale and layout -> 100%</span> | `test1-><xy:0 0><rgb:255 255 255><+:1>`<br><span title="3 tries, 1000ms in between: If <rgb:> data @ <xy:> location then output <+:1> counter otherwise link to <else->."><br>`test2-><xy:0 0><rgb:255 255 255,3,1000,else-><+:1>`</span><br><br><span title='Use "<" to reconnect'>`test3-><xy:0 0><rgb:255 255 255,3,1000,<else->1`</span> <br><br>`<else->0`<br><br><span title='Self loop&#13;&#13;Use "-" or ":" to loop until true'>`test4-><rgb: 255 255 255, 1, 1000, ->1` | <span title="100%">`RgbScaleLayout: 1.00`</span>
 <span title="<RGB: red green blue X Y, *, milliseconds, else:>">`<RGB:>`</span> | Continue running code if <span title="<RGB: red green blue X Y>">`<RGB:>`</span> data is found in <span title="🖱️ Return pointer">`<XY:>`</span> location. <br><br>Place cursor in db.txt and press (`CAPS_LOCK`) `P + ESC` then `R + ESC` while over desired pixel to get and print `<XY:><RGB:>` <br><br><span title='Desktop -> Display settings -> Scale and layout -> Change the size of text apps, and other items -> 100% (RgbScaleLayout: 1.00)'>Display settings -> Scale and layout -> 100%</span> | `test1-><XY:0 0><RGB:255 255 255>1` <br><br>`test2-><RGB:255 255 255 0 0>1` | <span title="DPI 100%">`RgbScaleLayout: 1.00`</span>
+`<RGB~:>` | If RGB is true, goto its XY | `<test-><RGB~: 0 0 0 0 0 \| 1 1 1 0 0,><rc>`
 `<rgb>` | ⌨ Print rgb | `<test-><lt:>rgb:<rgb> <xy>>` <br>`<lt:><shift>,<shift->`
 `<RGB\|>` `<RGB&>` | ⌨ RGBXY to cb | `<test-><RGB&3><ctrl>v<ctrl->` (3 seconds)
 `<rgbxy>` | ⌨ <span title="Hover over pixel. Run code (will get current X Y), then reposition cursor elsewhere. Wait 3 seconds.">`<RGB: R G B X Y,>` to cb<br>(3 Second delay)</span> | `<test-><rgbxy><ctrl>v<ctrl->`
@@ -182,6 +183,7 @@
 `<rgb:>`
 `<rgb>`
 `<RGB:>`
+`<RGB~:>`
 `<RGB|>`
 `<RGB&>`
 `<rgbxy>`
