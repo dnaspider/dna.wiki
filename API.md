@@ -105,6 +105,8 @@
 `<ml>` | ⌨ Print `DbMultiLineDelimiter` | <hr><pre><span title="Newline">°</span><span title="RCTRL T E S T RCTRL">&lt;test-></span><span title="Ignore TAB">	</span><span title="⌨ Output DbMultiLineDelimiter (first character)">&lt;ml></span><br><span title="Newline">°</span></pre><hr> | <hr><pre><span title="db.txt multi line delimiter (first character)&#13;&#13;Auto ignore new lines and tabs (\n \t)&#13;&#13;Default: \n">DbMultiLineDelimiter</span>	<span title="Delimiter for newline&#13;&#13;First character only">°</span><br>Unicode			<span title="True">1</span><br>CloseCtrlMode		1</pre><hr>
 `<!>` | No clear strand after run | `+++:<<:+++\n>` <br>`++:<!><<:++\n>` <br>`+:<!><<:+\n>`<br><br>(F12, F12, F12) | `StrandLengthMode: 1` 
 `<!:>` | Set strand after run | `<t-<!:<test>` | `CloseCtrlMode: 0` <br>`CtrlScanOnlyMode: 0` <br>`Ignore_F1-F12: 0`
+`<!!:>` | Multi run in background <br><br><sub>syntax</sub> <br><span title="or &lt;!!: connect- ms&gt;">`<!!: connect: ms>`</span> <br><br>`connect:` will connect to `<2:>`<br><br> `ms` (milliseconds) spacer will be `2222`<br> | `<!!: <2: 2222>` | `CloseCtrlSpacer: 120` <br><sub>(Default `ms`)</sub>
+`<!!!:>` | Set repeat; end | `<t->1<!!:<2:><!!:<2:>3<!!!:<t->` <br>`<2:><,1000>2` 
 `<dna>` | ⌨ Run @ startup | `<dna><<:\nWelcome to dnaSpider\nH+ESC\t\tToggle Visibility\nX+ESC\t\tExit>`
 `{}` | ⌨ Replacer | `<test->{test:}`<br>`test:1` | `Replacer: 1`<br>`ReplacerDb: c:\dna\db.txt`
 `{'}` | `{'ignore}` | `<test->0{'comment}1` | `Replacer: 1`
@@ -233,6 +235,8 @@
 `<^^>`
 `<!>`
 `<!:>`
+`<!!:>`
+`<!!!:>`
 `<#:>`
 `{}`
 `{'}`
