@@ -95,6 +95,8 @@
 <span title="<ifcbleng=:>">`<ifcblenge:>`</span> | Continue if cb length greater than or equal to:
 <span title="Or <ifcblen<:>">`<ifcblenl:>`</span> | Continue if cb length less than:
 <span title="<ifcblenl=:> or <ifcblen<=:>">`<ifcblenle:>`</span> | Continue if cb length less than or equal to:
+`<upper>` | uppercase cb contents
+`<lower>` | lowercase cb
 `<~m>` | se.txt `MultiStrand: 0`
 `<~~m>` | se.txt `Multistrand: 1`
 `<db:>` | Switch `Database` <br>Uppercase: auto comment | `<test-><DB: C:\dna\database.txt>` | `Database: C:\dna\database.txt`
