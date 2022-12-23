@@ -177,7 +177,10 @@
 <br>`Unicode: 1`
 <br>`Editor: Notepad`
 <br>`Editor1: Visual Studio Code`
+<br>`EditorDb: - Notepad`
+<br>`EditorSe: - Notepad`
 <br>`R+ESC_A+ESC_Loop_Insert: 1`
+<br>`Loop_Insert_Text: ,>`
 <br>`NoEscapeOrPause: 0`
 ## Explained
 Setting | Value | Description | db.txt | se.txt
@@ -250,10 +253,13 @@ Setting | Value | Description | db.txt | se.txt
 `SeDbClearStrand_CtrlS:` |  <span title="true">`1`</span> | If in se.txt or db.txt via Notepad or VSCode and pressed `LEFT_CTRL + S`, auto clear input strand.
 `Assume:` | <span title="true">`1`</span> | Assume will be writing error free code in db.txt.
 `Unicode:` | <span title="true">`1`</span> | If false, output ASCII text only
-`Editor:` | `Notepad` | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
-`Editor1:` | `Visual Studio Code` | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
+`Editor:` | `Notepad` | For `CTRL + S` in se.txt or db.txt |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
+`Editor1:` | `Visual Studio Code` | For `CTRL + S` in se.txt or db.txt |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
+`EditorDb:` | ` - Notepad` | No show file extensions mode option for `CTRL + S` in se or db |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
+`EditorSe:` | ` - Notepad` | No show file extensions mode option for `CTRL + S` in se or db |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
 `Exit_EscX:` | <span title="true">`1`</span> | Press `X + ESC` to exit.
 `R+ESC_A+ESC_Loop_Insert:` | <span title="true">`1`</span> | Auto insert/print the loop (comma) syntax for `<rgb:>` or `<app:>` after pressing `R + ESC` or `A + ESC` in db.txt. E.g., `<app:Calculator,>`
+`Loop_Insert_Text:` | <span title="This is a second loop option with parameters vs. just the ,> option">` ,1,1000,:>`</span> | For `R + ESC` `A + ESC` |  | `R+ESC_A+ESC_Loop_Insert: 1`
 `NoEscapeOrPause:` | <span title="true">`1`</span> | No `ESCAPE` and `PAUSE_BREAK`
 ## 🐱‍👤 Note
 To reset se.txt and db.txt, delete c:/dna folder then restart dnaspider.exe and press 1.
