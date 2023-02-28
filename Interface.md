@@ -16,7 +16,7 @@ Keyboard Shortcut | Command | db.txt
 <span title="Hover over pixel, press and hold [RSHIFT + R + ESC] for a sec. (will get current X Y), then reposition cursor elsewhere. After 3 seconds, press [CTRL + V]">`R + ESC (RSHIFT)`</span> | `<RGB:R G B X Y,>` to clipboard<br>(3 second delay)
 `A + ESC` | Print `<app:TITLE>` <br><br>Select an app then select <br>db.txt and press `A + ESC` 
 `X + ESC` <br>`CTRL + C`<br>`CTRL + PAUSE` | Exit
-`EQUAL + ESC` | Repeat
+<span title="Hold LCTRL, Press (se.txt CtrlKey: 163) RCTRL, Release LCTRL for Repeat">`LCTRL + CtrlKey`</span>  <br>`EQUAL + ESC` | Repeat
 `COMMA + ESC` | <span title="====dnaspider.exe====&#13;strand: <">`<`</span> <span title="==========se.txt====&#13;CloseCtrlMode: 1">`>`
 <span title="LEFT_SHIFT + CtrlKey: 163">`LEFT_SHIFT + RIGHT_CTRL` | <span title="====dnaspider.exe====&#13;strand: <">`<`</span> <br><sub><sub>se.txt</sub></sub><br><span title="Settings C:/dna/se.txt">`CtrlKey:`</span><strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;&#13;163: RIGHT_CTRL">`163`</a></strong>
 <span title="CtrlKey: 163">`RIGHT_CTRL`</span> | Toggle <span title="====dnaspider.exe====&#13;strand: <&#13;strand: &#13;strand: <&#13;strand: ">`<`</span><br><sub><sub>se.txt</sub></sub><br><span title="Settings C:/dna/se.txt">`CtrlKey:`</span><strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;&#13;163: RIGHT_CTRL">`163`</a></strong>
