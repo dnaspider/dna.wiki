@@ -182,6 +182,7 @@
 <br>`R+ESC_A+ESC_Loop_Insert: 1`
 <br>`Loop_Insert_Text: ,>`
 <br>`NoEscapeOrPause: 0`
+<br>`ManualRepeat: 0`
 ## Explained
 Setting | Value | Description | db.txt | se.txt
 --- | --- | --- | --- | ---
@@ -257,6 +258,7 @@ Setting | Value | Description | db.txt | se.txt
 `Editor1:` | `Visual Studio Code` | For `CTRL + S` in se.txt or db.txt |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
 `EditorDb:` | ` - Notepad` | No show file extensions mode option for `CTRL + S` in se or db |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
 `EditorSe:` | ` - Notepad` | No show file extensions mode option for `CTRL + S` in se or db |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
+`ManualRepeat:` | <span title="true">`1`</span> | Enable to use `<repeat>` |  | `ManualRepeat: 1`
 `Exit_EscX:` | <span title="true">`1`</span> | Press `X + ESC` to exit.
 `R+ESC_A+ESC_Loop_Insert:` | <span title="true">`1`</span> | Auto insert/print the loop (comma) syntax for `<rgb:>` or `<app:>` after pressing `R + ESC` or `A + ESC` in db.txt. E.g., `<app:Calculator,>`
 `Loop_Insert_Text:` | <span title="This is a second loop option with parameters vs. just the ,> option">` ,1,1000,:>`</span> | For `R + ESC` `A + ESC` |  | `R+ESC_A+ESC_Loop_Insert: 1`
