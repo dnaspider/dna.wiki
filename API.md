@@ -117,6 +117,7 @@
 `<~~esc>` | Enable `ESC` and `PAUSE_BREAK` | | `NoEscapeOrPause: 0`
 `<~esc>` | Disable `ESC` and `PAUSE_BREAK` | | `NoEscapeOrPause: 1`
 `<#:>` | ASCII Calculator (to cb) | `<test-><#: x>`
+`<repeat>` | ⌨ Repeat previous | `<test-><repeat>` | `ManualRepeat: 1`
 
 `<a:>`
 `<alt>`
@@ -185,6 +186,7 @@
 `<rr>`
 `<rp>`
 `<right>`
+`<repeat>`
 `<rgb:>`
 `<rgb>`
 `<RGB:>`
