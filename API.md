@@ -118,6 +118,8 @@
 `<~esc>` | Disable `ESC` and `PAUSE_BREAK` | | `NoEscapeOrPause: 1`
 `<#:>` | ASCII Calculator (to cb) | `<test-><#: x>`
 `<repeat>` | ⌨ Repeat previous | `<test-><repeat>` | `ManualRepeat: 1`
+`<audio:>` | 🔊 Play audio | `<test-><audio: play c:\dna\1.mp3>`
+
 
 `<a:>`
 `<alt>`
@@ -125,6 +127,7 @@
 `<app>`
 `<app:>`
 `<App:>`
+`<audio:>`
 `<bs>`
 `<caps>`
 `<cb:>`
