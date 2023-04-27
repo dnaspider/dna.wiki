@@ -119,6 +119,7 @@
 `<#:>` | ASCII Calculator (to cb) | `<test-><#: x>`
 `<repeat>` | ⌨ Repeat previous | `<test-><repeat>` | `ManualRepeat: 1`
 `<audio:>` | 🔊 Play audio | `<test-><audio: play c:\dna\1.mp3>`
+`<Audio:>` | 🔊 Play .wav | `<test-><Audio: c:\dna\1.wav>`
 
 
 `<a:>`
@@ -128,6 +129,7 @@
 `<app:>`
 `<App:>`
 `<audio:>`
+`<Audio:>`
 `<bs>`
 `<caps>`
 `<cb:>`
