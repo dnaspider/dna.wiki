@@ -169,7 +169,6 @@
 <br>`AutoBs_EscEqual: 1`
 <br>`Kb_Key_Equal: =`
 <br>`CommaSleep: 150`
-<br>`BackslashLogicals: 0`
 <br>`SeHotReload_CtrlS: 1`
 <br>`SeDbClearStrand_CtrlS: 1`
 <br>`Exit_EscX: 1`
@@ -247,7 +246,6 @@ Setting | Value | Description | db.txt | se.txt
 `SlightPauseInBetweenConnects:` | <span title="true">`1`</span> | 150ms pause.
 `AutoBs_EscComma:` | <span title="true">`1`</span> | Auto press backspace once right after `COMMA + ESC` is pressed (`<` or <span title="CloseCtrlMode: 1">`>`</span>).
 `AutoBs_EscEqual:` | <span title="true">`1`</span> | Auto press backspace once right after `EQUAL + ESC` is pressed (Repeat).
-`BackslashLogicals:` | <span title="false">`0`</span> | <span title="BackslashLogicals: 0">`<ifcb:a\|b\|c>`</span> vs. <span title="BackslashLogicals: 1">`<ifcb:a\\|b\\|c>`</span> (If <span title="true">`1`</span> use <span title="AND">`\&`</span> or <span title="OR">`\\|`</span>)
 `AutoBs_EscH:` | <span title="true">`1`</span> | Auto press backspace once right after `H + ESC` is pressed (Toggle visibility).
 `CommaSleep:` | `150` | `<,>` 150ms sleep.
 `SeHotReload_CtrlS:` |  <span title="true">`1`</span> | If in se.txt via Notepad or VSCode and pressed `LEFT_CTRL + S` on the keyboard, auto reload se.txt. <br><br>Note: The window title must read `se.txt - Notepad` or `se.txt - Visual Studio Code` for `LEFT_CTRL + S`.
