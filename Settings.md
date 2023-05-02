@@ -174,10 +174,9 @@
 <br>`Exit_EscX: 1`
 <br>`Assume: 0`
 <br>`Unicode: 1`
-<br>`Editor: Notepad`
-<br>`Editor1: Visual Studio Code`
-<br>`EditorDb: - Notepad`
-<br>`EditorSe: - Notepad`
+<br>`Editor: Visual Studio Code`
+<br>`EditorDb: db.txt - Visual Studio Code`
+<br>`EditorSe: se.txt - Visual Studio Code`
 <br>`R+ESC_A+ESC_Loop_Insert: 1`
 <br>`Loop_Insert_Text: ,>`
 <br>`NoEscapeOrPause: 0`
@@ -248,14 +247,13 @@ Setting | Value | Description | db.txt | se.txt
 `AutoBs_EscEqual:` | <span title="true">`1`</span> | Auto press backspace once right after `EQUAL + ESC` is pressed (Repeat).
 `AutoBs_EscH:` | <span title="true">`1`</span> | Auto press backspace once right after `H + ESC` is pressed (Toggle visibility).
 `CommaSleep:` | `150` | `<,>` 150ms sleep.
-`SeHotReload_CtrlS:` |  <span title="true">`1`</span> | If in se.txt via Notepad or VSCode and pressed `LEFT_CTRL + S` on the keyboard, auto reload se.txt. <br><br>Note: The window title must read `se.txt - Notepad` or `se.txt - Visual Studio Code` for `LEFT_CTRL + S`.
-`SeDbClearStrand_CtrlS:` |  <span title="true">`1`</span> | If in se.txt or db.txt via Notepad or VSCode and pressed `LEFT_CTRL + S`, auto clear input strand.
+`SeHotReload_CtrlS:` |  <span title="true">`1`</span> | Auto reload se.txt if in se.txt and pressed `LEFT_CTRL + S` on the keyboard. <br><br>Note: The window title must read `se.txt - Visual Studio Code` or `se - Visual Studio Code` for `LEFT_CTRL + S`. Or use `<se>` option.
+`SeDbClearStrand_CtrlS:` |  <span title="true">`1`</span> | Auto clear input strand if in se.txt or db.txt and pressed `LEFT_CTRL + S`.
 `Assume:` | <span title="true">`1`</span> | Assume will be writing error free code in db.txt.
 `Unicode:` | <span title="true">`1`</span> | If false, output ASCII text only
-`Editor:` | `Notepad` | For `CTRL + S` in se.txt or db.txt |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
-`Editor1:` | `Visual Studio Code` | For `CTRL + S` in se.txt or db.txt |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
-`EditorDb:` | ` - Notepad` | No show file extensions mode option for `CTRL + S` in se or db |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
-`EditorSe:` | ` - Notepad` | No show file extensions mode option for `CTRL + S` in se or db |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
+`Editor:` | `Visual Studio Code` | For `CTRL + S` in se.txt or db.txt |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
+`EditorDb:` | `db.txt - Visual Studio Code` | No show file extensions mode option for `CTRL + S` in se or db |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
+`EditorSe:` | `se.txt - Visual Studio Code` | No show file extensions mode option for `CTRL + S` in se or db |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
 `ManualRepeat:` | <span title="true">`1`</span> | Enable to use `<repeat>` |  | `ManualRepeat: 1`
 `Exit_EscX:` | <span title="true">`1`</span> | Press `X + ESC` to exit.
 `R+ESC_A+ESC_Loop_Insert:` | <span title="true">`1`</span> | Auto insert/print the loop (comma) syntax for `<rgb:>` or `<app:>` after pressing `R + ESC` or `A + ESC` in db.txt. E.g., `<app:Calculator,>`
@@ -267,6 +265,6 @@ To reset se.txt and db.txt, delete c:/dna folder then restart dnaspider.exe and 
 <br><br>To create se.txt, right click in c:/ root, new folder -> named dna, and in the dna folder, right click, new, text document -> named <strong>se.txt</strong>. Requires <span title="WIN + E &#13;CTRL + F1 &#13;View Tab &#13;[✔] File name extensions">`Show file name extensions`</span>.
 <br><br>Copy <a href="#" title="Go to top">settings</a> from above to se.txt, save, then start dnaspider.exe.
 <br><br>To ignore a setting, put a space before it.
-<br><br>Press <span title="RIGHT_CTRL S">`LEFT_CTRL + S`</span> inside `se.txt - Notepad` or `se.txt - Visual Studio Code` to push settings to dnaspider.exe.
+<br><br>Press <span title="RIGHT_CTRL S">`LEFT_CTRL + S`</span> inside `se.txt - Visual Studio Code` to push settings to dnaspider.exe.
 <br><br>To setup `SeHotReload_CtrlS: 1`, enable show file name extensions: 
 <br><strong>`WIN + E` `CTRL + F1` `View Tab` `[✔] File name extensions`</strong>.
