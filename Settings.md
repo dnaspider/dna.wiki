@@ -17,6 +17,7 @@
 <br>`ReplacerDb: C:\dna\db.txt`
 <br>`CtrlKey: 163`
 <br>`CloseCtrlMode: 0`
+<br>`RSHIFT+CtrlKey_Mode: 0`
 <br>`RSHIFT+CtrlKey_ToggleCloseCtrlMode: 0`
 <br>`RSHIFT+CtrlKey_ToggleKeep: 0`
 <br>`CloseCtrlSpacer: 120`
@@ -177,7 +178,6 @@
 <br>`Editor: Visual Studio Code`
 <br>`EditorDb: db.txt - Visual Studio Code`
 <br>`EditorSe: se.txt - Visual Studio Code`
-<br>`R+ESC_A+ESC_Loop_Insert: 1`
 <br>`Loop_Insert_Text: ,>`
 <br>`NoEscapeOrPause: 0`
 <br>`ManualRepeat: 0`
@@ -201,6 +201,7 @@ Setting | Value | Description | db.txt | se.txt
 `Replacer:` | <span title="true">`1`</span> | Replacer. Use `{}` (Scans `<r:>`) <br><br>`<test-><v: C:\dna\db.txt>{test:}<cb:{test:}>` <br>`test:1`
 `CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> | Press <a title="163: ⌨ RIGHT_CTRL key">`CtrlKey`</a> to Toggle <a title="CtrlKey input">`<`</a>.<br>LEFT_SHIFT + CtrlKey: `strand: <`
 `CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key">`CtrlKey`</a> is pressed first.
+`RSHIFT+CtrlKey_Mode:` | <span title="true">`1`</span> | Hold `RSHIFT`, press `CtrlKey`, release `RSHIFT` for this mode | 
 <span title="RIGHT_SHIFT + CtrlKey: 163">`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode:`</span> | <span title="false">`0`</span> | Toggles `CtrlScanOnlyMode`
 `RSHIFT+CtrlKey_ToggleKeep:` | <span title="true">`1`</span> | If `1`, keep mode(s) active until next `RSHIFT + CtrlKey` press. <br>`0`: Reset back to original mode(s) after run. <br><br>`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode: 1` <br>`strand:  ` <br><br>`RSHIFT+RCTRL_ToggleCloseCtrlMode: 1` <br>`strand: <`
 `StrandLengthMode:` | <span title="true">`1`</span> | Auto scan <a title="C:\dna\db.txt">`Database`</a> if the input strand length equals <a title="3">`StrandLength`</a> and does not start with <a title="CtrlKey input">`<`</a>. Use `CloseCtrlMode: 1` to manually scan.
@@ -256,8 +257,7 @@ Setting | Value | Description | db.txt | se.txt
 `EditorSe:` | `se.txt - Visual Studio Code` | No show file extensions mode option for `CTRL + S` in se or db |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
 `ManualRepeat:` | <span title="true">`1`</span> | Enable to use `<repeat>` |  | `ManualRepeat: 1`
 `Exit_EscX:` | <span title="true">`1`</span> | Press `X + ESC` to exit.
-`R+ESC_A+ESC_Loop_Insert:` | <span title="true">`1`</span> | Auto insert/print the loop (comma) syntax for `<rgb:>` or `<app:>` after pressing `R + ESC` or `A + ESC` in db.txt. E.g., `<app:Calculator,>`
-`Loop_Insert_Text:` | <span title="This is a second loop option with parameters vs. just the ,> option">` ,1,1000,:>`</span> | For `R + ESC` `A + ESC` |  | `R+ESC_A+ESC_Loop_Insert: 1`
+`Loop_Insert_Text:` | <span title="value">`,1,1000,-`</span> | Auto insert/print the loop (comma) syntax for `<rgb:>` or `<app:>` after pressing `R + ESC` or `A + ESC` in db.txt. E.g., `<app:Calculator,>` <span title="This is a second loop option with parameters vs. just the ,> option"> or `<app:Calculator,1,1000,:>`</span>. For `R + ESC` `A + ESC`</span>
 `NoEscapeOrPause:` | <span title="true">`1`</span> | No `ESCAPE` and `PAUSE_BREAK`
 ## 🐱‍👤 Note
 To reset se.txt and db.txt, delete c:/dna folder then restart dnaspider.exe and press 1.
