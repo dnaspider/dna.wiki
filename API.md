@@ -102,8 +102,6 @@
 `<db:>` | Switch `Database` <br>Uppercase: auto comment | `<test-><DB: C:\dna\database.txt>` | `Database: C:\dna\database.txt`
 `<se:>` | Switch `Settings` | `<test-><se: C:\dna\settings.txt>` | `Settings: C:\dna\settings.txt`
 `<r:>` | Switch `ReplacerDb` database <br>Default: db.txt | `<test-><R: C:\dna\r.txt><'{test}>{test:}{test-}{test>}` <br> `test: 1` <br>`test-1` <br>`test>1` | `ReplacerDb: C:\dna\r.txt`
-`<^>` | Flip, then toggle settings back (for `RSHIFT + RCTRL`) after next run | `<test->1<^>` | `RSHIFT+CtrlKey_ToggleCloseCtrlMode: 1` <br>`RSHIFT+CtrlKey_ToggleCtrlScanOnlyMode: 1` <br>`RSHIFT+CtrlKey_ToggleKeep: 1`
-`<^^>` | Flip `CloseCtrlMode` `CtrlScanOnlyMode` <br><sub>(for `RSHIFT + RCTRL`)</sub>
 `<ml>` | ⌨ Print `DbMultiLineDelimiter` | <hr><pre><span title="Newline">°</span><span title="RCTRL T E S T RCTRL">&lt;test-></span><span title="Ignore TAB">	</span><span title="⌨ Output DbMultiLineDelimiter (first character)">&lt;ml></span><br><span title="Newline">°</span></pre><hr> | <hr><pre><span title="db.txt multi line delimiter (first character)&#13;&#13;Auto ignore new lines and tabs (\n \t)&#13;&#13;Default: \n">DbMultiLineDelimiter</span>	<span title="Delimiter for newline&#13;&#13;First character only">°</span><br>Unicode			<span title="True">1</span><br>CloseCtrlMode		1</pre><hr>
 `<!>` | No clear strand after run | `+++:<<:+++\n>` <br>`++:<!><<:++\n>` <br>`+:<!><<:+\n>`<br><br>(F12, F12, F12) | `StrandLengthMode: 1` 
 `<!:>` | Set strand after run | `<t-<!:<test>` | `CloseCtrlMode: 0` <br>`CtrlScanOnlyMode: 0` <br>`Ignore_F1-F12: 0`
@@ -240,8 +238,6 @@
 `<''>`
 `<'''>`
 `<<:>`
-`<^>`
-`<^^>`
 `<!>`
 `<!:>`
 `<!!:>`
