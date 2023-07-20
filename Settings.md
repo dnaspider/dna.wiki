@@ -176,7 +176,6 @@
 <br>`Assume: 0`
 <br>`Unicode: 1`
 <br>`Editor: Visual Studio Code`
-<br>`Editor1: Notepad`
 <br>`EditorDb: db.txt - Visual Studio Code`
 <br>`EditorSe: se.txt - Visual Studio Code`
 <br>`Loop_Insert_Text: ,1,1000,->`
@@ -217,7 +216,7 @@ Setting | Value | Description | db.txt | se.txt
 `StrandLength:` | `3` | `StrandLenghthMode` option.
 `RepeatKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong> | Press <kbd>RepeatKey</kbd> or <kbd>EQUAL+ESC</kbd> to repeat. <br>145: <kbd>SCROLL_LOCK</kbd> key.
 `PauseKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`123`</a></strong> | Press <kbd>F12</kbd> to Pause/Resume. <br>123: <kbd>F12</kbd> key. | | `NoEscapeOrPause: 0`
-`RgbScaleLayout:` | <a title='100%&#13;&#13;Desktop -> Display settings -> Scale and layout -> 100%'>`1.00`</a> | Setting for <span title="R + ESC">`<rgb:>`</span>
+`RgbScaleLayout:` | <a title='100%&#13;&#13;Desktop -> Display settings -> Scale and layout -> 100%'>`1.00`</a> | Setting for <span title="R+ESC">`<rgb:>`</span>
 `Frequency:` | <a title="ms">`150`</a> | Input frequency
 `Ignore_0-9:` | <span title="true">`1`</span> | Ignore 0-9 input
 `Ignore_A-Z:` | <span title="true">`1`</span> | Ignore A-Z input
@@ -254,13 +253,13 @@ Setting | Value | Description | db.txt | se.txt
 `AutoBs_EscH:` | <span title="true">`1`</span> | Auto press <kbd>BACKSPACE</kbd> once right after <kbd>H+ESC</kbd> is pressed (Toggle visibility).
 `AutoBs_RepeatKey:` | <span title="false">`0`</span> | If <span title="true">`AutoBs_RepeatKey: 1`</span>, auto press <kbd>BACKSPACE</kbd> once right after <span title="RepeatKey: 145 &#13;Pause_Break"><kbd>RepeatKey</kbd></span> is pressed.
 `CommaSleep:` | `150` | `<,>` 150ms sleep.
-`SeHotReload_CtrlS:` |  <span title="true">`1`</span> | Auto reload se.txt if in se.txt and pressed <kbd>LEFT_CTRL+S</kbd> on the keyboard. <br><br>Note: The window title must read `se.txt - Visual Studio Code` or `se - Visual Studio Code` for <kbd>LEFT_CTRL+S</kbd>. Or use `<se>` option.
-`SeDbClearStrand_CtrlS:` |  <span title="true">`1`</span> | Auto clear input strand if in se.txt or db.txt and pressed <kbd>LEFT_CTRL+S</kbd>.
-`Assume:` | <span title="true">`1`</span> | Assume will be writing error free code in db.txt.
+`SeHotReload_CtrlS:` |  <span title="true">`1`</span> | Auto reload se.txt if in se.txt and pressed <kbd>LEFT_CTRL+S</kbd>. <br><br>Note: The window title must read `se.txt - Visual Studio Code` or `se - Visual Studio Code` for <kbd>LEFT_CTRL+S</kbd>. Or use `<se>` option.
+`SeDbClearStrand_CtrlS:` |  <span title="true">`1`</span> | Press <kbd>LCTRL+S</kbd> in se.txt or db.txt to auto clear input strand.
+`Assume:` | <span title="true">`1`</span> | Assume error free code in db.txt.
 `Unicode:` | <span title="true">`1`</span> | If false, output ASCII text only
-`Editor:` | `Visual Studio Code` | For <kbd>CTRL+S</kbd> in se.txt or db.txt |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
-`EditorDb:` | `db.txt - Visual Studio Code` | No show file extensions mode option for <kbd>CTRL+S</kbd> in se or db |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
-`EditorSe:` | `se.txt - Visual Studio Code` | No show file extensions mode option for <kbd>CTRL+S</kbd> in se or db |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
+`Editor:` | `Visual Studio Code` | Press <kbd>CTRL+S</kbd> in se.txt or db.txt to push settings. |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
+`EditorDb:` | `db.txt - Visual Studio Code` | Press <kbd>CTRL+S</kbd> in `EditorDb:` or `EditorSe:`. |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
+`EditorSe:` | `se.txt - Visual Studio Code`
 `Loop_Insert_Text:` | <span title="value">`,1,1000,-`</span> | Auto insert/print the loop (comma) syntax for `<rgb:>` or `<app:>` after pressing <kbd>R+ESC</kbd> or <kbd>A+ESC</kbd> in db.txt. E.g., `<app:Calculator,>` <span title="This is a second loop option with parameters vs. just the ,> option"> or `<app:Calculator,1,1000,:>`</span>. For <kbd>R+ESC</kbd> <kbd>A+ESC</kbd></span>
 `NoEscapeOrPause:` | <span title="true">`1`</span> | No <kbd>ESCAPE</kbd> and <kbd>PAUSE_BREAK</kbd>
 `io:` | <span title='Or use " " instead'>`*`</span> |  | `<test*>1`  | `io: *`
