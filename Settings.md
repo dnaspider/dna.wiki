@@ -249,9 +249,9 @@ Setting | Value | Description | db.txt | se.txt
 `Ignore_Tab:` | <span title="true">`1`</span> | Ignore <kbd>TAB</kbd> key input
 `StartHidden:` | <span title="false">`0`</span> | Hide dnaspider.exe on start.
 `SlightPauseInBetweenConnects:` | <span title="true">`1`</span> | 150ms pause.
-`AutoBs_EscComma:` | <span title="true">`1`</span> | Auto press <kbd>backspace</kbd> once right after <kbd>COMMA+ESC</kbd> is pressed (`<` or <span title="CloseCtrlMode: 1">`>`</span>).
-`AutoBs_EscEqual:` | <span title="true">`1`</span> | Auto press <kbd>backspace</kbd> once right after <kbd>EQUAL+ESC</kbd> is pressed (Repeat).
-`AutoBs_EscH:` | <span title="true">`1`</span> | Auto press <kbd>backspace</kbd> once right after <kbd>H+ESC</kbd> is pressed (Toggle visibility).
+`AutoBs_EscComma:` | <span title="true">`1`</span> | Auto press <kbd>BACKSPACE</kbd> once right after <kbd>COMMA+ESC</kbd> is pressed (`<` or <span title="CloseCtrlMode: 1">`>`</span>).
+`AutoBs_EscEqual:` | <span title="true">`1`</span> | Auto press <kbd>BACKSPACE</kbd> once right after <kbd>EQUAL+ESC</kbd> is pressed (Repeat).
+`AutoBs_EscH:` | <span title="true">`1`</span> | Auto press <kbd>BACKSPACE</kbd> once right after <kbd>H+ESC</kbd> is pressed (Toggle visibility).
 `AutoBs_RepeatKey:` | <span title="false">`0`</span> | If <span title="true">`AutoBs_RepeatKey: 1`</span>, auto press <kbd>BACKSPACE</kbd> once right after <span title="RepeatKey: 145 &#13;Pause_Break"><kbd>RepeatKey</kbd></span> is pressed.
 `CommaSleep:` | `150` | `<,>` 150ms sleep.
 `SeHotReload_CtrlS:` |  <span title="true">`1`</span> | Auto reload se.txt if in se.txt and pressed <kbd>LEFT_CTRL+S</kbd> on the keyboard. <br><br>Note: The window title must read `se.txt - Visual Studio Code` or `se - Visual Studio Code` for <kbd>LEFT_CTRL+S</kbd>. Or use `<se>` option.
