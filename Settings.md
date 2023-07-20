@@ -223,7 +223,7 @@ Setting | Value | Description | db.txt | se.txt
 `Ignore_A-Z:` | <span title="true">`1`</span> | Ignore A-Z input
 `Ignore_Arrows:` | <span title="true">`1`</span> | Ignore <kbd>LEFT</kbd> <kbd>UP</kbd> <kbd>RIGHT</kbd> <kbd>DOWN</kbd> input
 `Ignore_Backslash:` | <span title="true">`1`</span> | Ignore <kbd>\</kbd> input
-`Ignore_Caps:` | <span title="true">`1`</span> | Ignore <kbd><kbd>CAPS_LOCK</kbd></kbd> input
+`Ignore_Caps:` | <span title="true">`1`</span> | Ignore <kbd>CAPS_LOCK</kbd> input
 `Ignore_Comma:` | <span title="true">`1`</span> | Ignore <kbd>,</kbd> input
 `Ignore_Enter:` | <span title="true">`1`</span> | Ignore <kbd>ENTER</kbd> input
 `Ignore_Equal:` | <span title="true">`1`</span> | Ignore <kbd>=</kbd> input
