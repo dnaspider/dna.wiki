@@ -1,6 +1,6 @@
 Press <kbd>ESC</kbd> when program first starts.<br>
 Create `c:\dna` folder and two files in there `c:\dna\db.txt` and `c:\dna\se.txt`.<br>
-(Optional) Press <kbd>H</kbd>+<kbd>ESC</kbd> to toggle visibility.<br>
+(Optional) Press <kbd>H+ESC</kbd> to toggle visibility.<br>
 <br>
 
 <h3>⚙️Settings (se.txt)</h3><sub>optional</sub>
@@ -11,12 +11,12 @@ StartHidden: <span title="false">0</span></pre>
 
 <h3>💾Database (db.txt)</h3>
 
-<pre><span title="se.txt CtrlKey: 32 &#13;&#13;(32 is enum for SPACEBAR) &#13;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/&#13;When LSHIFT+CtrlKey is pressed, dnaspider.exe opens up for input until CtrlKey is pressed again (CloseCtrlMode: 1)">&lt;</span><span title="Input strand">test</span><span title="se.txt &#13;io: &nbsp;&#13;&#13;(Using ' ' for io) &#13;&#13;Stock: &#13;: &nbsp;&nbsp;(t:1) &#13;- &nbsp;(Auto BACKSPACE option | t-1) &#13;&gt; (Remember input for Repeat | t&gt;1) &#13;: &nbsp;&nbsp;(Connect options | <t:>1 | <t->1 | <t >1) &#13;^ (Auto toggle back option. Toggles se.txt CtrlScanOnlyMode, CloseCtrlMode | for RCTRL+CtrlKey | t^1 | <t^>1)"> </span><span title="CtrlKey to run &#13;&#13;Scans beginning of each line db.txt for matching input">&gt;</span><span title="Output">`°·.(▀Ĺ̯▀ ̿).·°´</span></pre>
+<pre><span title="When RSHIFT+LSHIFT is pressed, &#13;dnaspider.exe opens up for <input">&lt;</span><span title='Input "test"'>test</span><span title="se.txt &#13;io: &nbsp;&#13;&#13;(Using ' ' for io) &#13;&#13;Stock: &#13;: &nbsp;&nbsp;(t:1) &#13;- &nbsp;(Auto BACKSPACE option | t-1) &#13;&gt; (Remember input for Repeat | t&gt;1) &#13;: &nbsp;&nbsp;(Connect options | <t:>1 | <t->1 | <t >1) &#13;^ (RSHIFT+LSHIFT+CtrlKey auto toggle back option | t^1 | <t^>1) &#13;-----------------------------&#13; >(io option. Remember input for Repeat | t&nbsp;>1) &#13;&nbsp; &nbsp;(io option with auto BACKSPACE | t 1 | <t >)"> </span><span title="Press CtrlKey:32 (SPACEBAR), or COMMA+ESC to run the output &#13;&#13;Run: &#13;Scans beginning of each line db.txt for matching input">&gt;</span><span title="Output: `°·.(▀Ĺ̯▀ ̿).·°´ &#13;&#13;To repeat output, press RCTRL+LCTRL, EQUAL+ESC, or PAUSE">`°·.(▀Ĺ̯▀ ̿).·°´</span></pre>
 <br>
 
 <h3>Run</h3>
 
-Hold <span title="Can also: &#13;&#13;hold LSHIFT, press SPACE &#13;&#13;or press COMMA+ESC for &lt;"><kbd>RSHIFT</kbd>, press <kbd>LSHIFT</kbd></span>, release <kbd>RSHIFT</kbd> <span title="se.txt &#13;&#13;LSHIFT+CtrlKey: 1 &#13;(is set to True)&#13;&#13;If need more time to press LSHIFT+CtrlKey &#13;&#13;LSHIFT+CtrlKey: 9 &#13;(is set to a few more milliseconds)"></span><br>
+Hold <span title="Can also press COMMA+ESC for &lt;"><kbd>RSHIFT</kbd>, press <kbd>LSHIFT</kbd></span>, release <kbd>RSHIFT</kbd> <span title="se.txt &#13;&#13;LSHIFT+CtrlKey: 1 &#13;(is set to True)&#13;&#13;If need more time to press LSHIFT+CtrlKey &#13;&#13;LSHIFT+CtrlKey: 9 &#13;(is set to a few more milliseconds)"></span><br>
 Type <kbd>test</kbd><br>
 Press <kbd title="se.txt &#13;CtrlKey: 32 &#13;&#13;Or press COMMA+ESC to run">SPACE</kbd><br>
 <br>
@@ -36,10 +36,10 @@ Delete `c:\dna`<br>
 
 <h3>dnaspider.exe</h3>
 
-<kbd>?</kbd>+<kbd>ESC</kbd>
+<kbd>?+ESC</kbd>
 <br>
 <br>
 
 <h3>Exit</h3>
 
-<kbd>X</kbd>+<kbd>ESC</kbd>
+<kbd>X+ESC</kbd>
