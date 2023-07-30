@@ -24,8 +24,7 @@
 <br>`CloseCtrlSpacer: 120`
 <br>`CtrlScanOnlyMode: 0`
 <br>`RSHIFT+LSHIFT_Only: 0`
-<br>`StrandLengthMode: 0`
-<br>`StrandLength: 3`
+<br>`StrandLengthMode: 3`
 <br>`RepeatKey: 145`
 <br>`PauseKey: 123`
 <br>`RgbScaleLayout: 1.00`
@@ -73,20 +72,12 @@
 <br>`Kb_Key_Up: U`
 <br>`Kb_Key_Right: R`
 <br>`Kb_Key_Down: D`
-<br>`Ignore_Backslash: 1`
 <br>`Kb_Key_Backslash: \`
-<br>`Ignore_Caps: 1`
 <br>`Kb_Key_Caps: P`
-<br>`Ignore_Comma: 1`
 <br>`Kb_Key_Comma: ,`
-<br>`Ignore_Delete: 1`
 <br>`Kb_Key_Delete: ?`
-<br>`Ignore_End: 1`
 <br>`Kb_Key_End: ?`
-<br>`Ignore_Enter: 1`
 <br>`Kb_Key_Enter: E`
-<br>`Ignore_Equal: 1`
-<br>`Ignore_Esc: 1`
 <br>`Kb_Key_Esc: 0`
 <br>`Ignore_F1-F12: 0`
 <br>`Kb_Key_F1: !`
@@ -101,75 +92,52 @@
 <br>`Kb_Key_F10: )`
 <br>`Kb_Key_F11: _`
 <br>`Kb_Key_F12: +`
-<br>`Ignore_Forwardslash: 1`
-<br>`Kb_Key_Forwardslash: /`
-<br>`Ignore_Print_Screen: 1`
-<br>`Kb_Key_Print_Screen: ?`
-<br>`Ignore_GraveAccent: 1`
-<br>`Kb_Key_Grave_Accent:` &grave;
-<br>`Ignore_Home: 1`
-<br>`Kb_Key_Home: ?`
-<br>`Ignore_Insert: 1`
-<br>`Kb_Key_Insert: ?`
-<br>`Ignore_LAlt: 1`
-<br>`Kb_Key_Left_Alt: A`
-<br>`Ignore_LBracket: 1`
-<br>`Kb_Key_Left_Bracket: [`
-<br>`Ignore_LCtrl: 1`
-<br>`Kb_Key_Left_Ctrl: C`
-<br>`Ignore_LShift: 1`
-<br>`Kb_Key_Left_Shift: S`
-<br>`Ignore_Menu: 1`
-<br>`Kb_Key_Menu: ?`
-<br>`Ignore_Minus: 1`
-<br>`Kb_Key_Minus: -`
-<br>`Ignore_NumPad: 1`
-<br>`Kb_Key_Numpad_0: Z`
-<br>`Kb_Key_Numpad_1: Q`
-<br>`Kb_Key_Numpad_2: V`
-<br>`Kb_Key_Numpad_3: W`
-<br>`Kb_Key_Numpad_4: X`
-<br>`Kb_Key_Numpad_5: Y`
-<br>`Kb_Key_Numpad_6: B`
-<br>`Kb_Key_Numpad_7: F`
-<br>`Kb_Key_Numpad_8: G`
-<br>`Kb_Key_Numpad_9: I`
-<br>`Kb_Key_Numlock: N`
-<br>`Kb_Key_Numpad_Divide: J`
-<br>`Kb_Key_Numpad_Multiply: K`
-<br>`Kb_Key_Numpad_Minus: {`
-<br>`Kb_Key_Numpad_Add: }`
-<br>`Kb_Key_Numpad_Period: "`
-<br>`Kb_Key_Numpad_Enter: :`
-<br>`Ignore_PgDn: 1`
-<br>`Kb_Key_PgDn: ?`
-<br>`Ignore_PgUp: 1`
-<br>`Kb_Key_PgUp: ?`
-<br>`Ignore_Period: 1`
+<br>`Kb_Key_Forwardslash: `
+<br>`Kb_Key_Print_Screen: `
+<br>`Kb_Key_Grave_Accent: `
+<br>`Kb_Key_Home: `
+<br>`Kb_Key_Insert: `
+<br>`Kb_Key_Left_Alt: `
+<br>`Kb_Key_Left_Bracket: `
+<br>`Kb_Key_Left_Ctrl: `
+<br>`Kb_Key_Left_Shift: `
+<br>`Kb_Key_Menu: `
+<br>`Kb_Key_Minus: `
+<br>`Kb_Key_Numpad_0: `
+<br>`Kb_Key_Numpad_1: `
+<br>`Kb_Key_Numpad_2: `
+<br>`Kb_Key_Numpad_3: `
+<br>`Kb_Key_Numpad_4: `
+<br>`Kb_Key_Numpad_5: `
+<br>`Kb_Key_Numpad_6: `
+<br>`Kb_Key_Numpad_7: `
+<br>`Kb_Key_Numpad_8: `
+<br>`Kb_Key_Numpad_9: `
+<br>`Kb_Key_Numlock: `
+<br>`Kb_Key_Numpad_Divide: `
+<br>`Kb_Key_Numpad_Multiply: `
+<br>`Kb_Key_Numpad_Minus: `
+<br>`Kb_Key_Numpad_Add: `
+<br>`Kb_Key_Numpad_Period: `
+<br>`Kb_Key_Numpad_Enter: `
+<br>`Kb_Key_PgDn: `
+<br>`Kb_Key_PgUp: `
 <br>`Kb_Key_Period: .`
-<br>`Ignore_Quote: 1`
 <br>`Kb_Key_Quote: '`
-<br>`Ignore_RAlt: 1`
-<br>`Kb_Key_Right_Alt: M`
-<br>`Ignore_RBracket: 1`
-<br>`Kb_Key_Right_Bracket: ]`
-<br>`Ignore_RCtrl: 1`
-<br>`Kb_Key_Right_Ctrl: O`
-<br>`Ignore_RShift: 1`
-<br>`Kb_Key_Right_Shift: H`
-<br>`Ignore_Semicolon: 1`
-<br>`Kb_Key_Semicolon: ;`
-<br>`Ignore_Space: 0`
+<br>`Kb_Key_Right_Alt: `
+<br>`Kb_Key_Right_Bracket: `
+<br>`Kb_Key_Right_Ctrl: `
+<br>`Kb_Key_Right_Shift: `
+<br>`Kb_Key_Semicolon: `
 <br>`Kb_Key_Space:  `
-<br>`Ignore_Tab: 1`
-<br>`Kb_Key_Tab: T`
+<br>`Kb_Key_Tab: `
+<br>`Kb_Key_Equal: `
 <br>`StartHidden: 0`
 <br>`SlightPauseInBetweenConnects: 1`
 <br>`AutoBs_EscH: 1`
 <br>`AutoBs_EscComma: 1`
 <br>`AutoBs_EscEqual: 1`
 <br>`AutoBs_RepeatKey: 0`
-<br>`Kb_Key_Equal: =`
 <br>`CommaSleep: 150`
 <br>`SeHotReload_CtrlS: 1`
 <br>`SeDbClearStrand_CtrlS: 1`
@@ -212,8 +180,7 @@ Setting | Value | Description | db.txt | se.txt
 `CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key"><kbd>CtrlKey</kbd></a> is pressed first.
 `RSHIFT+LSHIFT_Only:` | <span title="true">`1`</span> | Hold <kbd>RSHIFT</kbd>, press <kbd>LSHIFT</kbd>, release <kbd>RSHIFT</kbd> for `<`<br><br>Press again to clear or type <kbd>T</kbd>, <span title="CtrlKey: 32"><kbd>SPACEBAR</kbd></span> to run | <span title="Hold LSHIFT, press RSHIFT, release LSHIFT, T">`<t >1`</span> | <span title="true">`RSHIFT+LSHIFT_Only: 1`</span> <br><span title="32 is the enum for Spacebar">`CtrlKey: 32`</span> <br><span title="use ' ' for space &lt;i &gt;o">`io:  `</span> <br>`CtrlScanOnlyMode: 1` <br>`CloseCtrlMode: 1`
  | | | Hold <kbd>RSHIFT</kbd>, press <kbd>LSHIFT</kbd>, press <kbd title="se.txt CtrlKey: 163 &#13;&#13;163 is the enum for RIGHT_CTRL">CtrlKey</kbd>, release <kbd>RSHIFT</kbd> to toggle `CtrlScanOnlyMode` & `CloseCtrlMode` | <span title="Auto untoggle">`t^1`</span>
-`StrandLengthMode:` | <span title="true">`1`</span> | Auto scan <a title="C:\dna\db.txt">`Database`</a> if the input strand length equals <a title="3">`StrandLength`</a> and does not start with <a title="CtrlKey input">`<`</a>. Use `CloseCtrlMode: 1` to manually scan.
-`StrandLength:` | `3` | `StrandLenghthMode` option.
+`StrandLengthMode:` | <span title="On. Strand length is set to 1.">`1`</span> | 0 for off. | `test` <br>Press <kbd>T</kbd><kbd title="CtrlKey: 163">RCTRL</kbd> to run | `StrandLengthMode 1` <br>`RSHIFT+LSHIFT_Only 0` <br>`CtrlKey 163` <br>`CtrlScanOnlyMode 0`
 `RepeatKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong> | Press <kbd>RepeatKey</kbd> or <kbd>EQUAL+ESC</kbd> to repeat. <br>145: <kbd>SCROLL_LOCK</kbd> key.
 `PauseKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`123`</a></strong> | Press <kbd>F12</kbd> to Pause/Resume. <br>123: <kbd>F12</kbd> key. | | `NoEscapeOrPause: 0`
 `RgbScaleLayout:` | <a title='100%&#13;&#13;Desktop -> Display settings -> Scale and layout -> 100%'>`1.00`</a> | Setting for <span title="R+ESC">`<rgb:>`</span>
@@ -221,31 +188,8 @@ Setting | Value | Description | db.txt | se.txt
 `Ignore_0-9:` | <span title="true">`1`</span> | Ignore 0-9 input
 `Ignore_A-Z:` | <span title="true">`1`</span> | Ignore A-Z input
 `Ignore_Arrows:` | <span title="true">`1`</span> | Ignore <kbd>LEFT</kbd> <kbd>UP</kbd> <kbd>RIGHT</kbd> <kbd>DOWN</kbd> input
-`Ignore_Backslash:` | <span title="true">`1`</span> | Ignore <kbd>\</kbd> input
-`Ignore_Caps:` | <span title="true">`1`</span> | Ignore <kbd>CAPS_LOCK</kbd> input
-`Ignore_Comma:` | <span title="true">`1`</span> | Ignore <kbd>,</kbd> input
-`Ignore_Enter:` | <span title="true">`1`</span> | Ignore <kbd>ENTER</kbd> input
-`Ignore_Equal:` | <span title="true">`1`</span> | Ignore <kbd>=</kbd> input
-`Ignore_Esc:` | <span title="true">`1`</span> | Ignore <kbd>ESC</kbd> input
 `Ignore_F1-F12:` | <span title="true">`1`</span> | Ignore <kbd>F1-F12</kbd> input
-`Ignore_Forwardslash:` | <span title="true">`1`</span> | Ignore <kbd>/</kbd> input
-`Ignore_GraveAccent:` | <span title="true">`1`</span> | Ignore <kbd>`</kbd> input
-`Ignore_LAlt:` | <span title="true">`1`</span> | Ignore <kbd>LEFT_ALT</kbd> input
-`Ignore_LBracket:` | <span title="true">`1`</span> | Ignore <kbd>[</kbd> input
-`Ignore_LCtrl:` | <span title="true">`1`</span> | Ignore <kbd>LEFT_CTRL</kbd> input
-`Ignore_LShift:` | <span title="true">`1`</span> | Ignore <kbd>LEFT_SHIFT</kbd> input
-`Ignore_Menu:` | <span title="true">`1`</span> | Ignore <kbd>MENU</kbd> key input
-`Ignore_Minus:` | <span title="true">`1`</span> | Ignore <kbd>-</kbd> input
-`Ignore_NumPad:` | <span title="true">`1`</span> | Ignore <kbd>NUM_PAD</kbd> input
-`Ignore_Period:` | <span title="true">`1`</span> | Ignore <kbd>.</kbd> input
-`Ignore_Quote:` | <span title="true">`1`</span> | Ignore <kbd>'</kbd> input
-`Ignore_RAlt:` | <span title="true">`1`</span> | Ignore <kbd>RIGHT_ALT</kbd> input
-`Ignore_RBracket:` | <span title="true">`1`</span> | Ignore <kbd>]</kbd> input
-`Ignore_RCtrl:` | <span title="true">`1`</span> | Ignore <kbd>RIGHT_CTRL</kbd> input
-`Ignore_RShift:` | <span title="true">`1`</span> | Ignore <kbd>RIGHT_SHIFT</kbd> input
-`Ignore_Semicolon:` | <span title="true">`1`</span> | Ignore <kbd>;</kbd> input
-`Ignore_Space:` | <span title="true">`1`</span> | Ignore <kbd>SPACEBAR</kbd> input
-`Ignore_Tab:` | <span title="true">`1`</span> | Ignore <kbd>TAB</kbd> key input
+`Kb_Key_Equal: ` | <span title="Set">`=`</span> | Set input strand. <br><br>Ignore `Kb_Key` if no value. | `<=>1`
 `StartHidden:` | <span title="false">`0`</span> | Hide dnaspider.exe on start.
 `SlightPauseInBetweenConnects:` | <span title="true">`1`</span> | 150ms pause.
 `AutoBs_EscComma:` | <span title="true">`1`</span> | Auto press <kbd>BACKSPACE</kbd> once right after <kbd>COMMA+ESC</kbd> is pressed (`<` or <span title="CloseCtrlMode: 1">`>`</span>).
