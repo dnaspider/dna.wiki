@@ -43,3 +43,14 @@ Delete `c:\dna`<br>
 <h3>Exit</h3>
 
 <kbd>X+ESC</kbd>
+
+<hr/>
+
+<h3>Hacker Mode</h3><sub>se.txt</sub>
+<pre>StrandLengthMode <span title="Increase for more">1</span>
+RSHIFT+LSHIFT_Only 0
+CtrlKey <span title="RCTRL">163</span>
+CtrlScanOnlyMode 0
+Ignore_F1-F12 0</pre>
+<sub>db.txt</sub>
+<pre><span title="Press X, RCTRL to run">x </span><span title="Connect^">&lt;test &gt;</span></pre>
