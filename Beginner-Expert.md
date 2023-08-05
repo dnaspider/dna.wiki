@@ -11,7 +11,7 @@ StartHidden: <span title="False">0</span></pre>
 
 <h3>💾Database (db.txt)</h3>
 
-<pre title="db.txt"><span title="When RSHIFT+LSHIFT is pressed, &#13;dnaspider.exe opens up for <input">&lt;</span><span title='Input "test"'>test</span><span title="se.txt &#13;io: &nbsp;&#13;&#13;(Using ' ' for io) &#13;&#13;Stock: &#13;: &nbsp;&nbsp;(t:1) &#13;- &nbsp;(Auto BACKSPACE option | t-1) &#13;&gt; (Remember input for Repeat | t&gt;1) &#13;: &nbsp;&nbsp;(Connect options | <t:>1 | <t->1 | <t >1) &#13;^ (RSHIFT+LSHIFT+CtrlKey auto toggle back option | t^1 | <t^>1) &#13;-----------------------------&#13; >(io option. Remember input for Repeat | t&nbsp;>1) &#13;&nbsp; &nbsp;(io option with auto BACKSPACE | t 1 | <t >)"> </span><span title="Press CtrlKey:32 (SPACEBAR), or COMMA+ESC to run the output &#13;&#13;Run: &#13;Scans beginning of each line db.txt for matching input">&gt;</span><span title="Output: `°·.(▀Ĺ̯▀ ̿).·°´ &#13;&#13;To repeat output, press RCTRL+LCTRL, EQUAL+ESC, or PAUSE">`°·.(▀Ĺ̯▀ ̿).·°´</span></pre>
+<pre title="db.txt"><span title="When RSHIFT+LSHIFT is pressed, &#13;dnaspider.exe opens up for &lt;input">&lt;</span><span title='Input "test"'>test</span><span title="se.txt &#13;io: &nbsp;&#13;&#13;(Using ' ' for io) &#13;&#13;Stock: &#13;: &nbsp;&nbsp;(t:1) &#13;- &nbsp;(Auto BACKSPACE option | t-1) &#13;&gt; (Remember input for Repeat | t&gt;1) &#13;: &nbsp;&nbsp;(Connect options | <t:>1 | <t->1 | <t >1) &#13;^ (RSHIFT+LSHIFT+CtrlKey auto toggle back option | t^1 | <t^>1) &#13;-----------------------------&#13; >(io option. Remember input for Repeat | t&nbsp;>1) &#13;&nbsp; &nbsp;(io option with auto BACKSPACE | t 1 | <t >)"> </span><span title="Press CtrlKey:32 (SPACEBAR), or COMMA+ESC to run the output &#13;&#13;Run: &#13;Scans beginning of each line db.txt for matching input">&gt;</span><span title="Output: `°·.(▀Ĺ̯▀ ̿).·°´ &#13;&#13;To repeat output, press RCTRL+LCTRL, EQUAL+ESC, or PAUSE">`°·.(▀Ĺ̯▀ ̿).·°´</span></pre>
 <br>
 
 <h3>✨Run</h3>
@@ -29,28 +29,33 @@ or press <kbd title="se.txt &#13RepeatKey: 19">PAUSE</kbd>
 <br>
 <br>
 
-<h3>Reset</h3>
-
-Delete `c:\dna`<br>
-<br>
-
 <h3>dnaspider.exe</h3>
-
 <kbd>?+ESC</kbd>
-<br>
-<br>
+
+<h3>🔧Reset</h3>
+
+Delete `c:\dna` <br>
 
 <h3>Exit</h3>
-
 <kbd>X+ESC</kbd>
 
+<br>
 <hr/>
+<br>
+<h3>Hacker Mode</h3><!-- copy -->
 
-<h3>Hacker Mode</h3><sub>se.txt</sub>
-<pre title="se.txt">StrandLengthMode <span title="Increase for more">1</span>
+`StrandLengthMode` can be increased...
+
+<sub>se.txt</sub><span><pre>`StrandLengthMode 1`
 RSHIFT+LSHIFT_Only 0
-CtrlKey <span title="RCTRL">163</span>
-CtrlScanOnlyMode 0
-Ignore_F1-F12 0</pre>
-<sub>db.txt</sub>
-<pre title="db.txt"><span title="Press X, RCTRL to run">x </span><span title="Connect^">&lt;test &gt;</span></pre>
+CtrlKey 163
+CtrlScanOnlyMode 0</pre></span>
+
+`CtrlKey` is now <kbd title="163">RCTRL</kbd> instead of <kbd title="32">SPACE</kbd>.
+
+<br>
+
+<sub>db.txt</sub><span><pre>&lt;test &gt;`` ` ``°·.(▀Ĺ̯▀ ̿).·°´
+ x &lt;test &gt;</pre></span>
+
+Press <kbd>X</kbd>, <kbd>RCTRL</kbd>to run
