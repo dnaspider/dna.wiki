@@ -1,5 +1,9 @@
 # dnaspider.exe Settings
-<h3>C:\dna\se.txt</h3>
+
+Use <span title="db.txt &#13;&#13;s &lt;se&gt; &#13;&#13;Press S, CtrlKey to run">`<se>`</span> to show current settings. <br><br>
+<kbd>LCTRL</kbd>+<kbd>S</kbd> inside <span title="EditorSe: se.txt - Visual Studio Code">`EditorSe`</span> to push settings to the program.
+
+### C:\dna\se.txt
 
 `ShowSettings: 1`
 <br>`ShowIntro: 1`
@@ -14,7 +18,6 @@
 <br>`Settings: C:\dna\se.txt`
 <br>`Database: C:\dna\db.txt`
 <br>`DbMultiLineDelimiter: \n`
-<br>`Replacer: 0`
 <br>`ReplacerDb: C:\dna\db.txt`
 <br>`CtrlKey: 163 1`
 <br>`LSHIFT+CtrlKey: 0`
@@ -169,18 +172,17 @@ Setting | Value | Description | db.txt | se.txt
 `Database:` | <span title="Cloud option&#13;&#13;C:\Users\USER_NAME\OneDrive\dna\db.txt">`C:\dna\db.txt`</span> | Db.txt location, extension.<br>Use `<db: c:\dna\database.txt>` to switch
 `DbMultiLineDelimiter:` | `°`<br><br>1st char only. If `\` then delimiter: `\n`| Db.txt multi-line mode <br><br>Ignore new-line and tab (\n, \t) characters<br><br>Note: If using `{replacer}`, wrap `°var°` with delimiter | `°<test0->`<br>`0`<br><br>`°<test1->`<br>`{test}`<br><br>`°test1°`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | `DbMultiLineDelimiter: °` <br>`Unicode: 1`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 `Settings:` | `C:\dna\se.txt` | Settings <br>Use `<se: c:\dna\settings.txt>` to switch
-`ReplacerDb:` | `C:\dna\r.txt` | Default: db.txt (For Replacer `{}`) <br>Use `<R: c:\dna\???.txt>` to switch replacer database
-`Replacer:` | <span title="true">`1`</span> | Replacer. Use `{}` (Scans `<r:>`) <br><br>`<test-><v: C:\dna\db.txt>{test:}<cb:{test:}>` <br>`test:1`
-`CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> <span title="Increase for more time">`1`</span> | Press <kbd title="163: ⌨ RIGHT_CTRL key">CtrlKey</kbd> to Toggle <a title="CtrlKey input">`<`</a>.<br><kbd>LEFT_SHIFT+CtrlKey</kbd>: `strand: <`
-`LSHIFT+CtrlKey:` | `0` | Hard `<` | | `LSHIFT+CtrlKey: 1` <br>Increase for more time <br>0 for off
+`ReplacerDb:` | <span title="Disable: Use no value">`C:\dna\r.txt`</span> | Use `<R: c:\dna\???.txt>` to switch replacer database <br><br>Use `{}` to scan `<r:>` <br><br> | `<test-><r: C:\dna\db.txt>{test:}<cb:{test:}>` <br>`test:1` | `ReplacerDb: C:\dna\db.txt`
+`CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> <span title="Increase for more time to press CtrlKey  &#13;&#13;0 for Off">`1`</span> | Press <kbd title="163: ⌨ RIGHT_CTRL key">CtrlKey</kbd> to Toggle <a title="CtrlKey input">`<`</a>.<br><kbd>LEFT_SHIFT+CtrlKey</kbd>: `strand: <`
+`LSHIFT+CtrlKey:` | <span title="0: Off">`0`</span> | Hard `<` | | <span title="LSHIFT+CtrlKey: 9">`LSHIFT+CtrlKey: 1`</span> <br>Increase for more time <br>0 for off
 `CloseCtrlMode:` | <span title="true">`1`</span> | <kbd>CtrlKey</kbd> or <kbd>COMMA+ESC</kbd> to manually scan c:/dna/db.txt.
 `CloseCtrlSpacer:` | <span title="ms">`120`</span> 
-`RSHIFT+CtrlKey_Toggle:` | <span title="false">`0`</span> | Use <kbd title="se.txt CtrlKey">RSHIFT+CtrlKey</kbd> to toggle `CtrlScanOnlyMode` & `CloseCtrlMode` <br>For running `i^o` codes | | `RSHIFT+CtrlKey_Toggle: 1` <br>Increase for more time <br>0 for off
+`RSHIFT+CtrlKey_Toggle:` | <span title="0: Off">`0`</span> | Use <kbd title="se.txt CtrlKey">RSHIFT+CtrlKey</kbd> to toggle `CtrlScanOnlyMode` & `CloseCtrlMode` <br>For running `i^o` codes | | `RSHIFT+CtrlKey_Toggle: 1` <br>Increase for more time <br>0 for off
 `RSHIFT+CtrlKey_Keep:` | <span title="false">`0`</span> | <kbd>RSHIFT+CtrlKey</kbd> for otherwise |  | `RSHIFT+CtrlKey_Toggle: 1` <br>`RSHIFT+CtrlKey_Keep: 1`
 `CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key"><kbd>CtrlKey</kbd></a> is pressed first.
-`RSHIFT+LSHIFT_Only:` | <span title="true">`1`</span> | Hold <kbd>RSHIFT</kbd>, press <kbd>LSHIFT</kbd>, release <kbd>RSHIFT</kbd> for `<`<br><br>Press again to clear or type <kbd>T</kbd>, <span title="CtrlKey: 32"><kbd>SPACEBAR</kbd></span> to run | <span title="Hold LSHIFT, press RSHIFT, release LSHIFT, T">`<t >1`</span> | <span title="true">`RSHIFT+LSHIFT_Only: 1`</span> <br><span title="32 is the enum for Spacebar">`CtrlKey: 32`</span> <br><span title="use ' ' for space &lt;i &gt;o">`io:  `</span> <br>`CtrlScanOnlyMode: 1` <br>`CloseCtrlMode: 1`
+`RSHIFT+LSHIFT_Only:` | <span title="1: On">`1`</span> <span title="Second slot to enable/disable [RSHIFT+LSHIFT+CtrlKey] &#13;&#13;RSHIFT+LSHIFT_Only: 0 0">`1`</span> | Hold <kbd>RSHIFT</kbd>, press <kbd>LSHIFT</kbd>, release <kbd>RSHIFT</kbd> for `<`<br><br>Press again to clear or type <kbd>T</kbd>, <span title="CtrlKey: 32"><kbd>SPACEBAR</kbd></span> to run | <span title="Hold LSHIFT, press RSHIFT, release LSHIFT, T">`<t >1`</span> | <span title="true">`RSHIFT+LSHIFT_Only: 1`</span> <br><span title="32 is the enum for Spacebar">`CtrlKey: 32`</span> <br><span title="use ' ' for space &lt;i &gt;o">`io:  `</span> <br>`CtrlScanOnlyMode: 1` <br>`CloseCtrlMode: 1`
  | | | Hold <kbd>RSHIFT</kbd>, press <kbd>LSHIFT</kbd>, press <kbd title="se.txt CtrlKey: 163 &#13;&#13;163 is the enum for RIGHT_CTRL">CtrlKey</kbd>, release <kbd>RSHIFT</kbd> to toggle `CtrlScanOnlyMode` & `CloseCtrlMode` | <span title="Auto untoggle">`t^1`</span>
-`StrandLengthMode:` | <span title="On. Strand length is set to 1.">`1`</span> | 0 for off. | `test` <br>Press <kbd>T</kbd><kbd title="CtrlKey: 163">RCTRL</kbd> to run | `StrandLengthMode 1` <br>`RSHIFT+LSHIFT_Only 0` <br>`CtrlKey 163` <br>`CtrlScanOnlyMode 0`
+`StrandLengthMode:` | <span title="On. Strand length is set to 1. &#13;&#13;Increase for more inputs">`1`</span> | 0 for off. | `test` <br>Press <kbd>T</kbd><kbd title="CtrlKey: 163">RCTRL</kbd> to run | `StrandLengthMode 1` <br>`RSHIFT+LSHIFT_Only 0` <br>`CtrlKey 163` <br>`CtrlScanOnlyMode 0`
 `RepeatKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong> | Press <kbd>RepeatKey</kbd> or <kbd>EQUAL+ESC</kbd> to repeat. <br>145: <kbd>SCROLL_LOCK</kbd> key.
 `PauseKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`123`</a></strong> | Press <kbd>F12</kbd> to Pause/Resume. <br>123: <kbd>F12</kbd> key. | | `NoEscapeOrPause: 0`
 `RgbScaleLayout:` | <a title='100%&#13;&#13;Desktop -> Display settings -> Scale and layout -> 100%'>`1.00`</a> | Setting for <span title="R+ESC">`<rgb:>`</span>
@@ -212,6 +214,10 @@ Setting | Value | Description | db.txt | se.txt
 `Exit_EscX:` | <span title="true">`1`</span> | Press <kbd>X+ESC</kbd> to exit.
 <h3>Note</h3>
 
+For `Kb_Key_???`'s, there is the second slot for codes that will run after an input. <br>
+Limit this to only <span title="se.txt &#13;CtrlScanOnlyMode 1 &#13;&#13;(Codes that start with &lt; only)">`<`'s</span> by using the `'` option: <span title="se.txt &#13;&#13;Kb_Key_B b '<bs>🔥 &#13;&#13;db.txt &#13;&lt;b &gt;&lt;br&gt; &#13;&#13;">`Kb_Key_G g '<bs>🔥`</span>. <br>
+Setting `Kb_Key_???` to `>` will act as a close `CtrlKey` and run your code. `Kb_Key_Q > '<bs>`
+<br><br>
 To reset se.txt and db.txt, delete c:/dna folder then restart dnaspider.exe and press <kbd>1</kbd>.
 <br><br>If settings se.txt does not auto create it must be created manually. 
 <br><br>To create se.txt, right click in c:/ root, new folder -> named dna, and in the dna folder, right click, new, text document -> named <strong>se.txt</strong>. Requires <span title="WIN + E &#13;CTRL + F1 &#13;View Tab &#13;[✔] File name extensions">`Show file name extensions`</span>.
