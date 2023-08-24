@@ -31,27 +31,33 @@ or press <kbd title="se.txt &#13RepeatKey: 19">PAUSE</kbd>
 
 <h3>dnaspider.exe</h3>
 <kbd>?+ESC</kbd>
+<br>
+<br>
 
 <h3>🔧Reset</h3>
-
-Delete `c:\dna` <br>
+Delete `c:\dna`
+<br>
+<br>
 
 <h3>Exit</h3>
 <kbd>X+ESC</kbd>
-
 <br>
-<hr/>
 <br>
-<h3>Hacker Mode</h3><!-- copy -->
+<hr>
+<br>
+<h3>⌨️Hacker Mode</h3><!-- copy -->
 
 `StrandLengthMode` can be increased...
 
 <sub>se.txt</sub><span><pre>`StrandLengthMode 1`
 RSHIFT+LSHIFT_Only 0
-CtrlKey 163
+CtrlKey 163 1
 CtrlScanOnlyMode 0</pre></span>
 
 `CtrlKey` is now <kbd title="163">RCTRL</kbd> instead of <kbd title="32">SPACE</kbd>.
+<br>
+<br>
+To enable more time for the `CtrlKey` press, <br>increase the second value.
 
 <br>
 
@@ -59,3 +65,15 @@ CtrlScanOnlyMode 0</pre></span>
  x &lt;test &gt;</pre></span>
 
 Press <kbd>X</kbd>, <kbd>RCTRL</kbd>to run
+
+<br>
+<h3>✨Run using <kbd>Q</kbd></h3><sub>se.txt</sub>
+
+<pre>Kb_Key_Q <span title='Kb_Key_Q is set to "q" but has &gt; functionality'>&gt;q</span> <span title="Run &lt;bs&gt; after the Q is pressed &#13;&#13;Using ' in the beginning means for it to only run if the code starts with &lt;">'&lt;bs&gt;</span></pre>
+<kbd>Q</kbd> <kbd>Q</kbd> <kbd>test</kbd> <kbd>Q</kbd>
+
+<br>
+<h3>⚙️Show settings</h3><sub>db.txt</sub>
+
+<span><pre>`s <se>`</pre></span>
+<kbd>S</kbd> <kbd>CtrlKey</kbd>
