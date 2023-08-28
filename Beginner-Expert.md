@@ -1,6 +1,6 @@
 Press <kbd>ESC</kbd> when program first starts.<br>
 Create `c:\dna` folder and two files in there `c:\dna\db.txt` and `c:\dna\se.txt`.<br>
-(Optional) Press <kbd>H+ESC</kbd> to toggle visibility.<br>
+(Optional) Press <kbd title="Or &#13;&#13;db.txt &#13;v &lt;v&gt;&lt;,333&gt;&lt;app:dnaspider.exe&gt;&lt;f12&gt; &#13;&#13;V CtrlKey">H+ESC</kbd> to toggle visibility.<br>
 <br>
 
 <h3>⚙️Settings (se.txt)</h3><sub>optional</sub>
@@ -35,7 +35,7 @@ or press <kbd title="se.txt &#13RepeatKey: 19">PAUSE</kbd>
 <br>
 
 <h3>🔧Reset</h3>
-Delete `c:\dna`
+Delete c:\dna
 <br>
 <br>
 
@@ -57,7 +57,7 @@ CtrlScanOnlyMode 0</pre></span>
 `CtrlKey` is now <kbd title="163">RCTRL</kbd> instead of <kbd title="32">SPACE</kbd>.
 <br>
 <br>
-To enable more time for the `CtrlKey` press, <br>increase the second value.
+To enable more time for the <span title="CtrlKey 163 6">`CtrlKey`</span> press, <br>increase its second value.
 
 <br>
 
@@ -67,13 +67,14 @@ To enable more time for the `CtrlKey` press, <br>increase the second value.
 Press <kbd>X</kbd>, <kbd>RCTRL</kbd>to run
 
 <br>
-<h3>✨Run using <kbd>Q</kbd></h3><sub>se.txt</sub>
+<h3>✨Run using <kbd>Q</kbd> or <kbd>,</kbd></h3><sub>se.txt</sub>
 
-<pre>Kb_Key_Q <span title='Kb_Key_Q is set to "q" but has &gt; functionality'>&gt;q</span> <span title="Run &lt;bs&gt; after the Q is pressed &#13;&#13;Using ' in the beginning means for it to only run if the code starts with &lt;">'&lt;bs&gt;</span></pre>
+<pre>Kb_Key_Q <span title='Kb_Key_Q is set to "q" but has &gt; functionality'>&gt;q</span> <span title="Run &lt;bs&gt; after the Q is pressed &#13;&#13;Using ' in the beginning means for it to only run if the code starts with &lt;">'&lt;bs&gt;
+<span title="Or press , , test ,">Kb_Key_Comma &gt;, '&lt;bs&gt;</span></pre>
 <kbd>Q</kbd> <kbd>Q</kbd> <kbd>test</kbd> <kbd>Q</kbd>
 
 <br>
-<h3>⚙️Show settings</h3><sub>db.txt</sub>
+<h3>⚙️Show settings</h3>
 
-<span><pre>`s <se>`</pre></span>
+<sub>db.txt</sub><span><pre>`s <se>`</pre></span>
 <kbd>S</kbd> <kbd>CtrlKey</kbd>
