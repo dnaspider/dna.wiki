@@ -1,30 +1,108 @@
-<a href="https://github.com/dnaspider/dna/wiki/Settings" title="c:\dna\se.txt">Settings</a> | <span title="Change value to 1 for true or 0 for false.  &#13;Save se.txt.  &#13;Press [right ctrl] [s] [e] to update settings.">Ignore? | <span title="Type `hello` in a text area to run.&#13;&#13;==db.txt========&#13;hello: world&#13;==============&#13;&#13;==dnaspider.exe===&#13;strand: h&#13;strand: he&#13;strand: hel&#13;strand: hell&#13;strand: hello&#13;strand: *found*&#13;==============">Input strand</span>
---- | --- | ---
-`Ignore_A-Z:` | <span title="False">`0`</span> | <span title="strand: a&#13;(a key was pressed)">`a`</span> <span title="strand: b&#13;(b key was pressed)">`b`</span> <span title="strand: c&#13;(c key was pressed)">`c`</span> <span title="strand: d&#13;(d key was pressed)">`d`</span> <span title="strand: e&#13;(e key was pressed)">`e`</span> <span title="strand: f&#13;(f key was pressed)">`f`</span> <span title="strand: g&#13;(g key was pressed)">`g`</span> <span title="strand: h&#13;(h key was pressed)">`h`</span> <span title="strand: i&#13;(i key was pressed)">`i`</span> <span title="strand: j&#13;(j key was pressed)">`j`</span> <span title="strand: k&#13;(k key was pressed)">`k`</span> <span title="strand: l&#13;(l key was pressed)">`l`</span> <span title="strand: m&#13;(m key was pressed)">`m`</span> <span title="strand: n&#13;(n key was pressed)">`n`</span> <span title="strand: o&#13;(o key was pressed)">`o`</span> <span title="strand: p&#13;(p key was pressed)">`p`</span> <span title="strand: q&#13;(q key was pressed)">`q`</span> <span title="strand: r&#13;(r key was pressed)">`r`</span> <span title="strand: s&#13;(s key was pressed)">`s`</span> <span title="strand: t&#13;(t key was pressed)">`t`</span> <span title="strand: u&#13;(u key was pressed)">`u`</span> <span title="strand: v&#13;(v key was pressed)">`v`</span> <span title="strand: w&#13;(w key was pressed)">`w`</span> <span title="strand: x&#13;(x key was pressed)">`x`</span> <span title="strand: y&#13;(y key was pressed)">`y`</span> <span title="strand: z&#13;(z key was pressed)">`z`</span>
-`Ignore_0-9:` | <span title="True">`1`</span> | <span title="strand: 0&#13;(0 key was pressed)">`0`</span> <span title="strand: 1&#13;(1 key was pressed)">`1`</span> <span title="strand: 2&#13;(2 key was pressed)">`2`</span> <span title="strand: 3&#13;(3 key was pressed)">`3`</span> <span title="strand: 4&#13;(4 key was pressed)">`4`</span> <span title="strand: 5&#13;(5 key was pressed)">`5`</span> <span title="strand: 6&#13;(6 key was pressed)">`6`</span> <span title="strand: 7&#13;(7 key was pressed)">`7`</span> <span title="strand: 8&#13;(8 key was pressed)">`8`</span> <span title="strand: 9&#13;(9 key was pressed)">`9`</span>
-`Ignore_F1-F12:` | <span title="True">`1`</span> | <span title="strand: !&#13;(F1 key was pressed)">`!`</span> <span title="strand: @&#13;(F2 key was pressed)">`@`</span> <span title="strand: #&#13;(F3 key was pressed)">`#`</span> <span title="strand: $&#13;(F4 key was pressed)">`$`</span> <span title="strand: %&#13;(F5 key was pressed)">`%`</span> <span title="strand: ^&#13;(F6 key was pressed)">`^`</span> <span title="strand: &&#13;(F7 key was pressed)">`&`</span> <span title="strand: *&#13;(F8 key was pressed)">`*`</span> <span title="strand: (&#13;(F9 key was pressed)">`(`</span> <span title="strand: )&#13;(F10 key was pressed)">`)`</span> <span title="strand: _&#13;(F11 key was pressed)">`_`</span> <span title="strand: +&#13;(F12 key was pressed)">`+`</span>
-`Ignore_Arrows:` | <span title="True">`1`</span> | <span title="strand: L&#13;(Left arrow key was pressed)">`L`</span> <span title="strand: U&#13;(Up arrow key was pressed)">`U`</span> <span title="strand: R&#13;(Right arrow key was pressed)">`R`</span> <span title="strand: D&#13;(Down arrow key was pressed)">`D`</span>
-`Ignore_Esc:` | <span title="True">`1`</span> | <span title="(Escape key was pressed)&#13;strand: ~">`~`
-`Ignore_Space:` | <span title="True">`1`</span> | <span title="(Space bar key was pressed)&#13;strand:  ">` `
-`Ignore_Tab:` | <span title="True">`1`</span> | <span title="strand: T&#13;(Tab key was pressed)">`T`
-`Ignore_Enter:` | <span title="True">`1`</span> | <span title="strand: E&#13;(Enter key was pressed)">`E`
-`Ignore_Caps:` | <span title="True">`1`</span> | <span title="strand: P&#13;(Caps key was pressed)">`P`
-`Ignore_LShift:` | <span title="True">`1`</span> | <span title="strand: S&#13;(Left-Shift key was pressed)">`S`
-`Ignore_RShift:` | <span title="True">`1`</span> | <span title="strand: H&#13;(Right-Shift key was pressed)">`H`
-`Ignore_LAlt:` | <span title="True">`1`</span> | <span title="strand: A&#13;(Left-Alt key was pressed)">`A`
-`Ignore_RAlt:` | <span title="True">`1`</span> | <span title="strand: M&#13;(Right-Alt key was pressed)">`M`
-`Ignore_LCtrl:` | <span title="True">`1`</span> | <span title="strand: C&#13;(Left-Ctrl key was pressed)">`C`
-`Ignore_RCtrl:` | <span title="True">`1`</span> | <span title="strand: O&#13;(Right-Ctrl key was pressed)">`O`
-`Ignore_GraveAccent:` | <span title="True">`1`</span> | <sub>&nbsp;&nbsp;<strong><span title="strand: `&#13;(` key was pressed)">`</span></strong></sub>
-`Ignore_Minus:` | <span title="True">`1`</span> | <span title="(Minus key was pressed)&#13;strand: -">`-`</span>
-`Ignore_Equal:` | <span title="True">`1`</span> | <span title="(Equals key was pressed)&#13;strand: =">`=`</span>
-`Ignore_LBracket:` | <span title="True">`1`</span> | <span title="(Left-bracket key was pressed)&#13;strand: [">`[`</span>
-`Ignore_RBracket:` | <span title="True">`1`</span> | <span title="(Right-bracket key was pressed)&#13;strand: ]">`]`</span>
-`Ignore_Backslash:` | <span title="True">`1`</span> | <span title="(Backslash key was pressed)&#13;strand: \">`\`</span>
-`Ignore_Semicolon:` | <span title="True">`1`</span> | <span title="(Semicolon key was pressed)&#13;strand: :">`:`</span>
-`Ignore_Quote:` | <span title="True">`1`</span> | <span title="(Quote key was pressed)&#13;strand: '">`'`</span>
-`Ignore_Comma:` | <span title="True">`1`</span> | <span title="(Comma key was pressed)&#13;strand: ,">`,`</span>
-`Ignore_Period:` | <span title="True">`1`</span> | <span title="(Period key was pressed)&#13;strand: .">`.`</span>
+<span><pre>Frequency: 128
+Ignore_0-9: 0
+Kb_Key_0: 0
+Kb_Key_1: 1
+Kb_Key_2: 2
+Kb_Key_3: 3
+Kb_Key_4: 4
+Kb_Key_5: 5
+Kb_Key_6: 6
+Kb_Key_7: 7
+Kb_Key_8: 8
+Kb_Key_9: 9
+Ignore_A-Z: 0
+Kb_Key_A: a '&lt;bs&gt;🔥
+Kb_Key_B: b '&lt;bs&gt;🔥
+Kb_Key_C: c
+Kb_Key_D: d
+Kb_Key_E: e
+Kb_Key_F: f
+Kb_Key_G: g '&lt;bs&gt;🔥
+Kb_Key_H: h
+Kb_Key_I: i
+Kb_Key_J: j
+Kb_Key_K: k
+Kb_Key_L: l
+Kb_Key_M: m
+Kb_Key_N: n
+Kb_Key_O: o
+Kb_Key_P: p
+Kb_Key_Q: &gt;q '&lt;bs&gt;
+Kb_Key_R: r
+Kb_Key_S: s
+Kb_Key_T: t
+Kb_Key_U: u
+Kb_Key_V: v
+Kb_Key_W: w
+Kb_Key_X: x
+Kb_Key_Y: y
+Kb_Key_Z: z
+Ignore_Arrows: 1
+Kb_Key_Left: L
+Kb_Key_Up: U
+Kb_Key_Right: R
+Kb_Key_Down: D
+Kb_Key_Backslash:
+Kb_Key_Caps: &gt; '&lt;,&gt;&lt;caps&gt;
+Kb_Key_Comma: &gt;, '&lt;bs&gt;
+Kb_Key_Delete:
+Kb_Key_End:
+Kb_Key_Enter:
+Kb_Key_Equal:
+Kb_Key_Esc:
+Ignore_F1-F12: 1
+Kb_Key_F1: !
+Kb_Key_F2: @
+Kb_Key_F3: #
+Kb_Key_F4: $
+Kb_Key_F5: %
+Kb_Key_F6: ^
+Kb_Key_F7: &
+Kb_Key_F8: *
+Kb_Key_F9: (
+Kb_Key_F10: )
+Kb_Key_F11: _
+Kb_Key_F12: +
+Kb_Key_Print_Screen:
+Kb_Key_Forwardslash:
+Kb_Key_Grave_Accent:
+Kb_Key_Home:
+Kb_Key_Insert:
+Kb_Key_Left_Alt:
+Kb_Key_Left_Bracket:
+Kb_Key_Left_Ctrl:
+Kb_Key_Left_Shift:
+Kb_Key_Menu:
+Kb_Key_Minus:
+Ignore_NumPad: 1
+Kb_Key_Numpad_0:
+Kb_Key_Numpad_1:
+Kb_Key_Numpad_2:
+Kb_Key_Numpad_3:
+Kb_Key_Numpad_4:
+Kb_Key_Numpad_5:
+Kb_Key_Numpad_6:
+Kb_Key_Numpad_7:
+Kb_Key_Numpad_8:
+Kb_Key_Numpad_9:
+Kb_Key_Numlock:
+Kb_Key_Numpad_Divide:
+Kb_Key_Numpad_Multiply:
+Kb_Key_Numpad_Minus:
+Kb_Key_Numpad_Add:
+Kb_Key_Numpad_Period:
+Kb_Key_Numpad_Enter:
+Kb_Key_Period:
+Kb_Key_PgDn:
+Kb_Key_PgUp:
+Kb_Key_Quote:
+Kb_Key_Right_Alt:
+Kb_Key_Right_Bracket:
+Kb_Key_Right_Ctrl:
+Kb_Key_Right_Shift:
+Kb_Key_Semicolon:
+Kb_Key_Space:
+Kb_Key_Tab:</pre></span>
 
 &nbsp;<h1><span href="https://github.com/dnaspider/dna/releases" title="Get the latest dnaspider.exe release">`🕷`</span>[dnaspider.exe](https://github.com/dnaspider/dna/releases "Programmable keyboard software")</h1>
 <!--
