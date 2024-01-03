@@ -50,14 +50,14 @@ Delete c:\dna
 `StrandLengthMode` can be increased...
 
 <sub>se.txt</sub><span><pre>`StrandLengthMode 1`
-RSHIFT+LSHIFT_Only 0
+RSHIFT+LSHIFT_Only 0 0
 CtrlKey 163 1
 CtrlScanOnlyMode 0</pre></span>
 
 `CtrlKey` is now <kbd title="163">RCTRL</kbd> instead of <kbd title="32">SPACE</kbd>.
 <br>
 <br>
-To enable more time for the <span title="CtrlKey 163 6">`CtrlKey`</span> press, <br>increase its second value.
+To enable more time for the <span title="CtrlKey 163 9">`CtrlKey`</span> press, <br>increase its second value.
 
 <br>
 
@@ -71,7 +71,7 @@ Press <kbd>X</kbd>, <kbd>RCTRL</kbd>to run
 
 <pre>Kb_Key_Q <span title='Kb_Key_Q is set to "q" but has &gt; functionality'>&gt;q</span> <span title="Run &lt;bs&gt; after the Q is pressed &#13;&#13;Using ' in the beginning means for it to only run if the code starts with &lt;">'&lt;bs&gt;
 <span title="Or press , , test ,">Kb_Key_Comma &gt;, '&lt;bs&gt;</span></pre>
-<kbd>Q</kbd> <kbd>Q</kbd> <kbd>test</kbd> <kbd>Q</kbd>
+<span title="For three Q's, use Kb_Key_Q &gt;qq '&lt;bs&gt;"><kbd>Q</kbd> <kbd>Q</kbd> <kbd>test</kbd> <kbd>Q</kbd></sjpan>
 
 <br>
 <h3>⚙️Show settings</h3>
