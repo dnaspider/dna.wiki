@@ -6,30 +6,30 @@ Use <span title="db.txt &#13;&#13;s &lt;se&gt; &#13;&#13;Press S, CtrlKey to run
 ### C:\dna\se.txt
 
 `ShowSettings: 1`
-<br>`ShowIntro: 1`
-<br>`ShowStrand: 1`
-<br>`ClearStrandKey: 19`
-<br>`MultiStrand: 0`
+<br>`ShowIntro: 0`
+<br>`ShowStrand: 0`
+<br>`ClearStrandKey: 123`
+<br>`MultiStrand: 1`
 <br>`ShowMultiStrandElapsedOnly: 0`
-<br>`OutsTemplate: \\R\\7strand:\\t\\t\\G`
+<br>`OutsTemplate:`
 <br>`OutTabs: 1`
 <br>`Settings: C:\dna\se.txt`
 <br>`Database: C:\dna\db.txt`
 <br>`DbMultiLineDelimiter: \n`
 <br>`ReplacerDb: C:\dna\db.txt`
-<br>`CtrlKey: 163 1`
+<br>`CtrlKey: 163 9`
 <br>`LSHIFT+CtrlKey: 0`
-<br>`CloseCtrlMode: 0`
+<br>`CloseCtrlMode: 1`
+<br>`CloseCtrlSpacer: 96`
 <br>`RSHIFT+CtrlKey_Toggle: 0`
 <br>`RSHIFT+CtrlKey_Keep: 0`
-<br>`CloseCtrlSpacer: 120`
 <br>`CtrlScanOnlyMode: 0`
-<br>`RSHIFT+LSHIFT_Only: 0`
-<br>`StrandLengthMode: 3`
-<br>`RepeatKey: 145`
+<br>`RSHIFT+LSHIFT_Only: 0 0`
+<br>`StrandLengthMode: 1`
+<br>`RepeatKey: 19`
 <br>`PauseKey: 123`
-<br>`RgbScaleLayout: 1.00`
-<br>`Frequency: 150`
+<br>`RgbScaleLayout: 2.5`
+<br>`Frequency: 128`
 <br>`Ignore_0-9: 0`
 <br>`Kb_Key_0: 0`
 <br>`Kb_Key_1: 1`
@@ -58,7 +58,7 @@ Use <span title="db.txt &#13;&#13;s &lt;se&gt; &#13;&#13;Press S, CtrlKey to run
 <br>`Kb_Key_N: n`
 <br>`Kb_Key_O: o`
 <br>`Kb_Key_P: p`
-<br>`Kb_Key_Q: q`
+<br>`Kb_Key_Q: >q '<bs>`
 <br>`Kb_Key_R: r`
 <br>`Kb_Key_S: s`
 <br>`Kb_Key_T: t`
@@ -69,18 +69,19 @@ Use <span title="db.txt &#13;&#13;s &lt;se&gt; &#13;&#13;Press S, CtrlKey to run
 <br>`Kb_Key_Y: y`
 <br>`Kb_Key_Z: z`
 <br>`Ignore_Arrows: 1`
-<br>`Kb_Key_Left: `
-<br>`Kb_Key_Up: `
-<br>`Kb_Key_Right: `
-<br>`Kb_Key_Down: `
-<br>`Kb_Key_Backslash: `
-<br>`Kb_Key_Caps: `
-<br>`Kb_Key_Comma: `
-<br>`Kb_Key_Delete: `
-<br>`Kb_Key_End: `
-<br>`Kb_Key_Enter: `
-<br>`Kb_Key_Esc: `
-<br>`Ignore_F1-F12: 0`
+<br>`Kb_Key_Left: L`
+<br>`Kb_Key_Up: U`
+<br>`Kb_Key_Right: R`
+<br>`Kb_Key_Down: D`
+<br>`Kb_Key_Backslash:`
+<br>`Kb_Key_Caps:`
+<br>`Kb_Key_Comma: >, '<bs>`
+<br>`Kb_Key_Delete:`
+<br>`Kb_Key_End:`
+<br>`Kb_Key_Enter:`
+<br>`Kb_Key_Equal:`
+<br>`Kb_Key_Esc:`
+<br>`Ignore_F1-F12: 1`
 <br>`Kb_Key_F1: !`
 <br>`Kb_Key_F2: @`
 <br>`Kb_Key_F3: #`
@@ -93,77 +94,80 @@ Use <span title="db.txt &#13;&#13;s &lt;se&gt; &#13;&#13;Press S, CtrlKey to run
 <br>`Kb_Key_F10: )`
 <br>`Kb_Key_F11: _`
 <br>`Kb_Key_F12: +`
-<br>`Kb_Key_Forwardslash: `
-<br>`Kb_Key_Print_Screen: `
-<br>`Kb_Key_Grave_Accent: `
-<br>`Kb_Key_Home: `
-<br>`Kb_Key_Insert: `
-<br>`Kb_Key_Left_Alt: `
-<br>`Kb_Key_Left_Bracket: `
-<br>`Kb_Key_Left_Ctrl: `
-<br>`Kb_Key_Left_Shift: `
-<br>`Kb_Key_Menu: `
-<br>`Kb_Key_Minus: `
-<br>`Kb_Key_Numpad_0: `
-<br>`Kb_Key_Numpad_1: `
-<br>`Kb_Key_Numpad_2: `
-<br>`Kb_Key_Numpad_3: `
-<br>`Kb_Key_Numpad_4: `
-<br>`Kb_Key_Numpad_5: `
-<br>`Kb_Key_Numpad_6: `
-<br>`Kb_Key_Numpad_7: `
-<br>`Kb_Key_Numpad_8: `
-<br>`Kb_Key_Numpad_9: `
-<br>`Kb_Key_Numlock: `
-<br>`Kb_Key_Numpad_Divide: `
-<br>`Kb_Key_Numpad_Multiply: `
-<br>`Kb_Key_Numpad_Minus: `
-<br>`Kb_Key_Numpad_Add: `
-<br>`Kb_Key_Numpad_Period: `
-<br>`Kb_Key_Numpad_Enter: `
-<br>`Kb_Key_PgDn: `
-<br>`Kb_Key_PgUp: `
-<br>`Kb_Key_Period: .`
-<br>`Kb_Key_Quote: '`
-<br>`Kb_Key_Right_Alt: `
-<br>`Kb_Key_Right_Bracket: `
-<br>`Kb_Key_Right_Ctrl: `
-<br>`Kb_Key_Right_Shift: `
-<br>`Kb_Key_Semicolon: `
-<br>`Kb_Key_Space:  `
-<br>`Kb_Key_Tab: `
-<br>`Kb_Key_Equal: `
-<br>`StartHidden: 0`
-<br>`SlightPauseInBetweenConnects: 1`
+<br>`Kb_Key_Print_Screen:`
+<br>`Kb_Key_Forwardslash:`
+<br>`Kb_Key_Grave_Accent:`
+<br>`Kb_Key_Home:`
+<br>`Kb_Key_Insert:`
+<br>`Kb_Key_Left_Alt:`
+<br>`Kb_Key_Left_Bracket:`
+<br>`Kb_Key_Left_Ctrl:`
+<br>`Kb_Key_Left_Shift:`
+<br>`Kb_Key_Menu:`
+<br>`Kb_Key_Minus:`
+<br>`Ignore_NumPad: 1`
+<br>`Kb_Key_Numpad_0:`
+<br>`Kb_Key_Numpad_1:`
+<br>`Kb_Key_Numpad_2:`
+<br>`Kb_Key_Numpad_3:`
+<br>`Kb_Key_Numpad_4:`
+<br>`Kb_Key_Numpad_5:`
+<br>`Kb_Key_Numpad_6:`
+<br>`Kb_Key_Numpad_7:`
+<br>`Kb_Key_Numpad_8:`
+<br>`Kb_Key_Numpad_9:`
+<br>`Kb_Key_Numlock:`
+<br>`Kb_Key_Numpad_Divide:`
+<br>`Kb_Key_Numpad_Multiply:`
+<br>`Kb_Key_Numpad_Minus:`
+<br>`Kb_Key_Numpad_Add:`
+<br>`Kb_Key_Numpad_Period:`
+<br>`Kb_Key_Numpad_Enter:`
+<br>`Kb_Key_Period:`
+<br>`Kb_Key_PgDn:`
+<br>`Kb_Key_PgUp:`
+<br>`Kb_Key_Quote:`
+<br>`Kb_Key_Right_Alt:`
+<br>`Kb_Key_Right_Bracket:`
+<br>`Kb_Key_Right_Ctrl:`
+<br>`Kb_Key_Right_Shift:`
+<br>`Kb_Key_Semicolon:`
+<br>`Kb_Key_Space:`
+<br>`Kb_Key_Tab:`
+<br>`StartHidden: 1`
+<br>`SlightPauseInBetweenConnects: 0`
+<br>`CommaSleep: 128`
 <br>`AutoBs_EscH: 1`
 <br>`AutoBs_EscComma: 1`
 <br>`AutoBs_EscEqual: 1`
 <br>`AutoBs_RepeatKey: 0`
-<br>`CommaSleep: 150`
 <br>`SeHotReload_CtrlS: 1`
 <br>`SeDbClearStrand_CtrlS: 1`
-<br>`Assume: 0`
+<br>`Assume: 1`
 <br>`Unicode: 1`
 <br>`Editor: Visual Studio Code`
+<br>`Editor1: Notepad`
 <br>`EditorDb: db.txt - Visual Studio Code`
 <br>`EditorSe: se.txt - Visual Studio Code`
-<br>`Loop_Insert_Text: ,1,1000,->`
+<br>`Loop_Insert_Text:`
 <br>`NoEscapeOrPause: 0`
-<br>`io: *`
-<br>`AutoBs_io: 0`
+<br>`io:`
+<br>`AutoBs_io: 1`
 <br>`ManualRepeat: 0`
 <br>`Exit_EscX: 1`
+
+
 <h3>Explained</h3>
 
 Setting | Value | Description | db.txt | se.txt
 --- | --- | --- | --- | ---
-`ShowSettings:` | <span title="false">`0`</span> | Show current settings (c:/dna/se.txt) after running <span title="RIGHT_CTRL S E&#13;&#13;db.txt&#13;<se-><se>">`<se>`</span>.
+`ShowSettings:` | <span title="true">`1`</span> | Show current settings (c:/dna/se.txt) | `s <se>`
 `ShowIntro:` | <span title="false">`0`</span> | Show beginner intro text when program starts.
 `ShowStrand:` | <span title="false">`0`</span> | Show <a href="https://github.com/dnaspider/dna/wiki/Input-map" title="===dnaspider.exe====&#13;strand: i&#13;strand: in&#13;strand: inp&#13;strand: inpu&#13;strand: input">⌨ input strand</a>.
 `ClearStrandKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration&#13;19: PAUSE_BREAK key">`19`</a></strong>  | <kbd>PAUSE_BREAK</kbd>: Clear strand
 `MultiStrand:` | <span title="true">`1`</span> | Run multiple input strands | | `CloseCtrlMode: 1`
 `ShowMultiStrandElapsedOnly:` | <span title="true">`1`</span> | Show multi strand output elapsed only message <br><br>e.g., `<t->(420ms elapsed)` | | `MultiStrand: 1`<br> `ShowMultiStrandElapsedOnly: 1` <br><span title="Or ShowStrand: 1">`ShowStrand: 0`</span>
-`OutsTemplate:` | `strand: ` | Template text before ⌨ input strand.
+`OutsTemplate:` | `\R\7strand:\t\t\G` | Template text before ⌨ input strand.
 `OutTabs:` | <span title="true">`1`</span> | Show `\t` in output messages.
 `Database:` | <span title="Cloud option&#13;&#13;C:\Users\USER_NAME\OneDrive\dna\db.txt">`C:\dna\db.txt`</span> | Db.txt location, extension.<br>Use `<db: c:\dna\database.txt>` to switch
 `DbMultiLineDelimiter:` | `°`<br><br>1st char only. If `\` then delimiter: `\n`| Db.txt multi-line mode <br><br>Ignore new-line and tab (\n, \t) characters<br><br>Note: If using `{replacer}`, wrap `°var°` with delimiter | `°<test0->`<br>`0`<br><br>`°<test1->`<br>`{test}`<br><br>`°test1°`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | `DbMultiLineDelimiter: °` <br>`Unicode: 1`<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -188,7 +192,7 @@ Setting | Value | Description | db.txt | se.txt
 `Ignore_Arrows:` | <span title="true">`1`</span> | Ignore <kbd>LEFT</kbd> <kbd>UP</kbd> <kbd>RIGHT</kbd> <kbd>DOWN</kbd> input
 `Ignore_F1-F12:` | <span title="true">`1`</span> | Ignore <kbd>F1-F12</kbd> input
 <a href="#Note">`Kb_Key_Equal: `</a> | <span title="Set">`=`</span> | Set input strand. <br><br>Ignore `Kb_Key` if no value. | `<=>1`
-`StartHidden:` | <span title="false">`0`</span> | Hide dnaspider.exe on start.
+`StartHidden:` | <span title="false">`0`</span> | Hide dnaspider.exe on start. <br><br>`H+ESC` (toggle)
 `SlightPauseInBetweenConnects:` | <span title="true">`1`</span> | 150ms pause.
 `AutoBs_EscComma:` | <span title="true">`1`</span> | Auto press <kbd>BACKSPACE</kbd> once right after <kbd>COMMA+ESC</kbd> is pressed (`<` or <span title="CloseCtrlMode: 1">`>`</span>).
 `AutoBs_EscEqual:` | <span title="true">`1`</span> | Auto press <kbd>BACKSPACE</kbd> once right after <kbd>EQUAL+ESC</kbd> is pressed (Repeat).
@@ -213,8 +217,9 @@ Setting | Value | Description | db.txt | se.txt
 For `Kb_Key_???`'s, there is the second slot for codes that will run after an input. <br>
 Limit this to only <span title="se.txt &#13;CtrlScanOnlyMode 1 &#13;&#13;(Codes that start with &lt; only)">`<`'s</span> by using the `'` option: <span title="se.txt &#13;&#13;Kb_Key_B b '<bs>🔥 &#13;&#13;db.txt &#13;&lt;b &gt;&lt;br&gt; &#13;&#13;">`Kb_Key_G g '<bs>🔥`</span>. <br>
 Setting `Kb_Key_???` to `>` will make the key act as a `>` and run your code. `Kb_Key_Q > '<bs>`. <br>Setting it to `Kb_Key_Q >q '<bs>`, or `Kb_Key_Comma >, '<bs>` lets you press the key twice for `<` and once more for `>`. If the second value is there, it will signal a <kbd>Backspace</kbd>.
+<br> (Press three times or more option) `Kb_Key_Comma >,, '<bs>`
 <br><br>
-To reset se.txt and db.txt, delete c:/dna folder then restart dnaspider.exe and press <kbd>1</kbd>.
+To reset se.txt and db.txt, delete c:/dna folder then restart dnaspider.exe.
 <br><br>Press <span title="LCTRL+S"><kbd>LEFT_CTRL+S</kbd></span> inside `se.txt - Visual Studio Code` to push settings to dnaspider.exe.
 <br><br>To setup `SeHotReload_CtrlS: 1`, enable show file name extensions: 
 <br><strong><kbd>WIN+E</kbd> <kbd>CTRL+F1</kbd> `View Tab` `[✔] File name extensions`</strong>.
