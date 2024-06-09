@@ -1,7 +1,7 @@
 # Database file: C:\dna\db.txt
 
 ### Troubleshooting
-To reset db.txt and se.txt, delete dna folder in c:/ drive then open dnaspider.exe and press 1.
+To reset db.txt and se.txt, delete dna folder in c:/ drive (X + ESC to make sure program is closed first) then open dnaspider.exe and press 1.
 
 If db.txt is saved with <strong>Encoding</strong> other than <strong>ANSI</strong> and the code from the first line failed to run, skip the first line in db.txt and start the code on the second.
 <br><sub><sub>===db.txt=======</sub></sub>
@@ -33,8 +33,7 @@ Each line in c:\dna\db.txt is for its own custom shortcut (input)
 <br>
 <br><strong>Mode one:</strong>
 <br>In this mode, all you have to do is press `H` in a text area for output.
-<br>Strand must be cleared first for this to work.
-<br>To clear strand press `SHIFT + PAUSE_BREAK`, `BACKSPACE` or double press `RIGHT_CTRL`.
+<br>Strand must be cleared first for this to work (`BACKSPACE` or double press `RIGHT_CTRL`).
 <br>
 <br><strong>db.txt Mode one options:</strong>
 <br>`h:ello`
@@ -44,7 +43,7 @@ Each line in c:\dna\db.txt is for its own custom shortcut (input)
 <br><strong>Mode two:</strong>
 <br>`<e->Enjoy` 
 <br>In this mode shortcuts must start with a <span title="====dnaspider.exe====&#13;strand: <">`<`</span>.
-<br>To initialize mode two you must press `LEFT_SHIFT + RIGHT_CTRL`, `COMMA + ESCAPE`, or `RIGHT_CTRL` first.
+<br>To initialize mode two you must press `RIGHT_SHIFT + LEFT_SHIFT`, `COMMA + ESCAPE`, or `RIGHT_CTRL` first.
 <br><sub><sub>dnaspider.exe</sub></sub>
 <br>`strand: <`
 <br>
@@ -65,8 +64,8 @@ Each line in c:\dna\db.txt is for its own custom shortcut (input)
 <br>
 <br><strong>Mode three:</strong>
 <br><sub><sub>se.txt</sub></sub>
-<br>`StrandLengthMode: 1`
-<br>`StrandLength: 3`
+<br>`StrandLengthMode: 3`
+<br>`CloseCtrlMode: 0`
 <br>`CtrlScanOnlyMode: 0`
 <br>
 <br>The shortcut is the first three keys.
@@ -88,13 +87,13 @@ Each line in c:\dna\db.txt is for its own custom shortcut (input)
 <br><sub><sub>dnaspider.exe</sub></sub>
 <br>`strand:` `h` <strong>`>`</strong>
 <br>
-<br><strong>🐱‍👤 Note:</strong>
-<br>After changing a setting in <strong>se.txt</strong>, press `RIGHT_CTRL` `S` `E ` or `<se` for settings to take effect without restarting program or press `CTRL + S` if editing se.txt in Notepad or Code. Title must read `se.txt - Notepad` or `Se.txt - Visual Studio Code` for `CTRL + S`.
+<br><strong>Note:</strong>
+<br>After changing a setting in <strong>se.txt</strong>, press `RIGHT_CTRL` `S` `E ` or `<se` for settings to take effect without restarting program or press `LCTRL + S` if editing se.txt in Notepad or Code. Title must read `se.txt - Notepad` or `Se.txt - Visual Studio Code` for `LCTRL + S`.
 <br><sub><sub>dnaspider.exe</sub></sub>
 <br>`strand: <se`
 <br>
 <br><strong>Repeat</strong>
-<br>Press `SCROLL_LOCK` or `EQUAL + ESC` to repeat the last code that ran.
+<br>Press `RCTRL + LCTRL`, `SCROLL_LOCK`, or `EQUAL + ESC` to repeat the last code that ran.
 <br>Repeat key will remember the strand if you use `>` between input and output or are in `StrandLengthMode: 1`.
 <br><sub><sub>db.txt</sub></sub>
 <br>`h>ello`
