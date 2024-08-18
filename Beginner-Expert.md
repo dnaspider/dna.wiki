@@ -71,7 +71,7 @@ Press <kbd>X</kbd>, <kbd>RCTRL</kbd>to run
 
 <pre>Kb_Key_Q <span title='Kb_Key_Q is set to "q" but has &gt; functionality'>&gt;q</span> <span title="Run &lt;bs&gt; after the Q is pressed &#13;&#13;Using ' in the beginning means for it to only run if the code starts with &lt;">'&lt;bs&gt;
 <span title="Or press , , test ,">Kb_Key_Comma &gt;, '&lt;bs&gt;</span></pre>
-<span title="For three Q's, use Kb_Key_Q &gt;qq '&lt;bs&gt;"><kbd>Q</kbd> <kbd>Q</kbd> <kbd>test</kbd> <kbd>Q</kbd></sjpan>
+<span title="For three Q's, use Kb_Key_Q &gt;qq '&lt;bs&gt;"><kbd>Q</kbd> <kbd>Q</kbd> <kbd>test</kbd> <kbd>Q</kbd></span>
 
 <br>
 <h3>⚙️Show settings</h3>
