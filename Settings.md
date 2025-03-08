@@ -22,10 +22,9 @@ Use <span title="db.txt &#13;&#13;s &lt;se&gt; &#13;&#13;Press S, CtrlKey to run
 <br>`CloseCtrlMode: 1`
 <br>`CloseCtrlSpacer: 96`
 <br>`RSHIFT+CtrlKey_Toggle: 0`
-<br>`RSHIFT+CtrlKey_Keep: 0`
 <br>`CtrlScanOnlyMode: 0`
-<br>`RSHIFT+LSHIFT_Only: 0 0`
-<br>`StrandLengthMode: 1`
+<br>`RSHIFT+LSHIFT_Only: 0`
+<br>`StrandLengthMode: 2`
 <br>`RepeatKey: 19`
 <br>`PauseKey: 123`
 <br>`RgbScaleLayout: 2.5`
@@ -81,9 +80,9 @@ Use <span title="db.txt &#13;&#13;s &lt;se&gt; &#13;&#13;Press S, CtrlKey to run
 <br>`Kb_Key_Enter:`
 <br>`Kb_Key_Equal:`
 <br>`Kb_Key_Esc:`
-<br>`Ignore_F1-F12: 1`
+<br>`Ignore_F1-F12: 0`
 <br>`Kb_Key_F1: !`
-<br>`Kb_Key_F2: @`
+<br><strong title="Use &gt; for CtrlKey alternative">`Kb_Key_F2: >`</strong>
 <br>`Kb_Key_F3: #`
 <br>`Kb_Key_F4: $`
 <br>`Kb_Key_F5: %`
@@ -176,11 +175,10 @@ Setting | Value | Description | db.txt | se.txt
 `CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> <span title="Increase for more time to press CtrlKey  &#13;&#13;0 for Off">`1`</span> | Press <kbd title="163: ⌨ RIGHT_CTRL key">CtrlKey</kbd> to Toggle <a title="CtrlKey input">`<`</a>.<br><kbd>LEFT_SHIFT+CtrlKey</kbd>: `strand: <`
 `LSHIFT+CtrlKey:` | <span title="0: Off">`0`</span> | Hard `<` | | <span title="LSHIFT+CtrlKey: 9">`LSHIFT+CtrlKey: 1`</span> <br>Increase for more time <br>0 for off
 `CloseCtrlMode:` | <span title="true">`1`</span> | <kbd>CtrlKey</kbd> or <kbd>COMMA+ESC</kbd> to manually scan c:/dna/db.txt.
-`CloseCtrlSpacer:` | <span title="ms">`120`</span> 
-`RSHIFT+CtrlKey_Toggle:` | <span title="0: Off">`0`</span> | Use <kbd title="se.txt CtrlKey">RSHIFT+CtrlKey</kbd> to toggle `CtrlScanOnlyMode` & `CloseCtrlMode` <br>For running `i^o` codes | | `RSHIFT+CtrlKey_Toggle: 1` <br>Increase for more time <br>0 for off
-`RSHIFT+CtrlKey_Keep:` | <span title="false">`0`</span> | <kbd>RSHIFT+CtrlKey</kbd> for otherwise |  | `RSHIFT+CtrlKey_Toggle: 1` <br>`RSHIFT+CtrlKey_Keep: 1`
+`CloseCtrlSpacer:` | <span title="ms">`96`</span> 
+`RSHIFT+CtrlKey_Toggle:` | <span title="0: Off">`9`</span> | Use <kbd title="se.txt CtrlKey">RSHIFT+CtrlKey</kbd> to toggle `CloseCtrlMode` | | `RSHIFT+CtrlKey_Toggle: 9` <br>Increase for more time <br>0 for off
 `CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key"><kbd>CtrlKey</kbd></a> is pressed first.
-`RSHIFT+LSHIFT_Only:` | <span title="1: On">`1`</span> <span title="Second slot to enable/disable [RSHIFT+LSHIFT+CtrlKey] &#13;&#13;RSHIFT+LSHIFT_Only: 0 0">`1`</span> | Hold <kbd>RSHIFT</kbd>, press <kbd>LSHIFT</kbd>, release <kbd>RSHIFT</kbd> for `<`<br><br>Press again to clear or type <kbd>T</kbd>, <span title="CtrlKey: 32"><kbd>SPACEBAR</kbd></span> to run | <span title="Hold LSHIFT, press RSHIFT, release LSHIFT, T">`<t >1`</span> | <span title="true">`RSHIFT+LSHIFT_Only: 1`</span> <br><span title="32 is the enum for Spacebar">`CtrlKey: 32`</span> <br><span title="use ' ' for space &lt;i &gt;o">`io:  `</span> <br>`CtrlScanOnlyMode: 1` <br>`CloseCtrlMode: 1`
+`RSHIFT+LSHIFT_Only:` | <span title="1 or 2: On">`2`</span> | Hold <kbd>RSHIFT</kbd>, press <kbd>LSHIFT</kbd>, release <kbd>RSHIFT</kbd> for `<` (1). Use (2) for StrandLengthMode option<br><br>Press again to clear or type <kbd>T</kbd>, <span title="CtrlKey: 32"><kbd>SPACEBAR</kbd></span> to run | <span title="Hold LSHIFT, press RSHIFT, release LSHIFT, T">`<t >1`</span> | <span title="true">`RSHIFT+LSHIFT_Only: 1`</span> <br><span title="32 is the enum for Spacebar">`CtrlKey: 32`</span> <br><span title="use ' ' for space &lt;i &gt;o">`io:  `</span>
  | | | Hold <kbd>RSHIFT</kbd>, press <kbd>LSHIFT</kbd>, press <kbd title="se.txt CtrlKey: 163 &#13;&#13;163 is the enum for RIGHT_CTRL">CtrlKey</kbd>, release <kbd>RSHIFT</kbd> to toggle `CtrlScanOnlyMode` & `CloseCtrlMode` | <span title="Auto untoggle">`t^1`</span>
 `StrandLengthMode:` | <span title="On. Strand length is set to 1. &#13;&#13;Increase for more inputs">`1`</span> | 0 for off. <br><br>Increase for more length. | `test` <br>Press <kbd>T</kbd><kbd title="CtrlKey: 163">RCTRL</kbd> to run | `StrandLengthMode 1` <br>`RSHIFT+LSHIFT_Only 0` <br>`CtrlKey 163 9` <br>`CtrlScanOnlyMode 0`
 `RepeatKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong> | Press <kbd>RepeatKey</kbd> or <kbd>EQUAL+ESC</kbd> to repeat. <br>145: <kbd>SCROLL_LOCK</kbd> key.
