@@ -20,7 +20,6 @@ Use <span title="db.txt &#13;&#13;s &lt;se&gt; &#13;&#13;Press S, CtrlKey to run
 <br>`CtrlKey: 163 9`
 <br>`LSHIFT+CtrlKey: 0`
 <br>`CloseCtrlMode: 1`
-<br>`CloseCtrlSpacer: 96`
 <br>`RSHIFT+CtrlKey_Toggle: 0`
 <br>`CtrlScanOnlyMode: 0`
 <br>`RSHIFT+LSHIFT_Only: 0`
@@ -57,7 +56,7 @@ Use <span title="db.txt &#13;&#13;s &lt;se&gt; &#13;&#13;Press S, CtrlKey to run
 <br>`Kb_Key_N: n`
 <br>`Kb_Key_O: o`
 <br>`Kb_Key_P: p`
-<br>`Kb_Key_Q: >q '<bs>`
+<br><strong><span title="Double press Q for &lt; then Q again to close/run &gt; &#13;&#13;Expand with SPACE. &#13;If ' after the SPACE, then it will run whatever custom code (&lt;bs&gt;) after the ' only on close. &#13;This ' is the, 'only on close' option. &#13;Without the ', it will run every time when Q is pressed.">`Kb_Key_Q: >q '<bs>`</strong></span>
 <br>`Kb_Key_R: r`
 <br>`Kb_Key_S: s`
 <br>`Kb_Key_T: t`
@@ -81,18 +80,18 @@ Use <span title="db.txt &#13;&#13;s &lt;se&gt; &#13;&#13;Press S, CtrlKey to run
 <br>`Kb_Key_Equal:`
 <br>`Kb_Key_Esc:`
 <br>`Ignore_F1-F12: 0`
-<br>`Kb_Key_F1: !`
+<br>`Kb_Key_F1:`
 <br><strong title="Use &gt; for CtrlKey alternative">`Kb_Key_F2: >`</strong>
-<br>`Kb_Key_F3: #`
-<br>`Kb_Key_F4: $`
-<br>`Kb_Key_F5: %`
-<br>`Kb_Key_F6: ^`
-<br>`Kb_Key_F7: &`
-<br>`Kb_Key_F8: *`
-<br>`Kb_Key_F9: (`
-<br>`Kb_Key_F10: )`
-<br>`Kb_Key_F11: _`
-<br>`Kb_Key_F12: +`
+<br>`Kb_Key_F3:`
+<br>`Kb_Key_F4:`
+<br>`Kb_Key_F5:`
+<br>`Kb_Key_F6:`
+<br>`Kb_Key_F7:`
+<br>`Kb_Key_F8:`
+<br>`Kb_Key_F9:`
+<br>`Kb_Key_F10:`
+<br>`Kb_Key_F11:`
+<br>`Kb_Key_F12:`
 <br>`Kb_Key_Print_Screen:`
 <br>`Kb_Key_Forwardslash:`
 <br>`Kb_Key_Grave_Accent:`
@@ -133,15 +132,11 @@ Use <span title="db.txt &#13;&#13;s &lt;se&gt; &#13;&#13;Press S, CtrlKey to run
 <br>`Kb_Key_Semicolon:`
 <br>`Kb_Key_Space:`
 <br>`Kb_Key_Tab:`
-<br>`StartHidden: 1`
+<br>`StartHidden: 0`
 <br>`SlightPauseInBetweenConnects: 0`
 <br>`CommaSleep: 128`
-<br>`AutoBs_EscH: 1`
-<br>`AutoBs_EscComma: 1`
-<br>`AutoBs_EscEqual: 1`
 <br>`AutoBs_RepeatKey: 0`
 <br>`SeHotReload_CtrlS: 1`
-<br>`SeDbClearStrand_CtrlS: 1`
 <br>`Assume: 1`
 <br>`Unicode: 1`
 <br>`Editor: Visual Studio Code`
@@ -173,18 +168,17 @@ Setting | Value | Description | db.txt | se.txt
 `Settings:` | `C:\dna\se.txt` | Settings <br>Use `<se: c:\dna\settings.txt>` to switch
 `ReplacerDb:` | <span title="Disable: Use no value">`C:\dna\r.txt`</span> | Use `<R: c:\dna\???.txt>` to switch replacer database <br><br>Use `{}` to scan `<r:>` <br><br> | `<test-><r: C:\dna\db.txt>{test:}<cb:{test:}>` <br>`test:1` | `ReplacerDb: C:\dna\db.txt`
 `CtrlKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`163`</a></strong> <span title="Increase for more time to press CtrlKey  &#13;&#13;0 for Off">`1`</span> | Press <kbd title="163: ⌨ RIGHT_CTRL key">CtrlKey</kbd> to Toggle <a title="CtrlKey input">`<`</a>.<br><kbd>LEFT_SHIFT+CtrlKey</kbd>: `strand: <`
-`LSHIFT+CtrlKey:` | <span title="0: Off">`0`</span> | Hard `<` | | <span title="LSHIFT+CtrlKey: 9">`LSHIFT+CtrlKey: 1`</span> <br>Increase for more time <br>0 for off
+`LSHIFT+CtrlKey:` | <span title="0: Off">`9`</span> | Toggle or clear `<` | | <span title="LSHIFT+CtrlKey: 9">`LSHIFT+CtrlKey: 1`</span> <br>Increase for more time <br>0 for off
 `CloseCtrlMode:` | <span title="true">`1`</span> | <kbd>CtrlKey</kbd> or <kbd>COMMA+ESC</kbd> to manually scan c:/dna/db.txt.
-`CloseCtrlSpacer:` | <span title="ms">`96`</span> 
 `RSHIFT+CtrlKey_Toggle:` | <span title="0: Off">`9`</span> | Use <kbd title="se.txt CtrlKey">RSHIFT+CtrlKey</kbd> to toggle `CloseCtrlMode` | | `RSHIFT+CtrlKey_Toggle: 9` <br>Increase for more time <br>0 for off
 `CtrlScanOnlyMode:` | <span title="true">`1`</span> | If set to <span title="true">`1`</span>, Ignore input strand unless <a title="163: RIGHT_CTRL key"><kbd>CtrlKey</kbd></a> is pressed first.
-`RSHIFT+LSHIFT_Only:` | <span title="1 or 2: On">`2`</span> | Hold <kbd>RSHIFT</kbd>, press <kbd>LSHIFT</kbd>, release <kbd>RSHIFT</kbd> for `<` (1). Use (2) for StrandLengthMode option<br><br>Press again to clear or type <kbd>T</kbd>, <span title="CtrlKey: 32"><kbd>SPACEBAR</kbd></span> to run | <span title="Hold LSHIFT, press RSHIFT, release LSHIFT, T">`<t >1`</span> | <span title="true">`RSHIFT+LSHIFT_Only: 1`</span> <br><span title="32 is the enum for Spacebar">`CtrlKey: 32`</span> <br><span title="use ' ' for space &lt;i &gt;o">`io:  `</span>
+`RSHIFT+LSHIFT_Only:` | <span title="0 (off), 1 (&lt;) or 2 (clear)">`2`</span> | Hold <kbd>RSHIFT</kbd>, press <kbd>LSHIFT</kbd>, release <kbd>RSHIFT</kbd> for `<` (`RSHIFT+LSHIFT_Only: 2`). Use `RSHIFT+LSHIFT_Only: 1` for no `<` option or use <kbd>ESC+L</kbd> to toggle (0)<br><br>Press again to clear or type <kbd>T</kbd>, <span title="CtrlKey: 32"><kbd>SPACEBAR</kbd></span> to run | <span title="Hold LSHIFT, press RSHIFT, release LSHIFT, T">`<t >1`</span> | <span title="true">`RSHIFT+LSHIFT_Only: 2`</span> <br><span title="32 is the enum for Spacebar">`CtrlKey: 32`</span> <br><span title="use ' ' for space &lt;i &gt;o">`io:  `</span>
  | | | Hold <kbd>RSHIFT</kbd>, press <kbd>LSHIFT</kbd>, press <kbd title="se.txt CtrlKey: 163 &#13;&#13;163 is the enum for RIGHT_CTRL">CtrlKey</kbd>, release <kbd>RSHIFT</kbd> to toggle `CtrlScanOnlyMode` & `CloseCtrlMode` | <span title="Auto untoggle">`t^1`</span>
-`StrandLengthMode:` | <span title="On. Strand length is set to 1. &#13;&#13;Increase for more inputs">`1`</span> | 0 for off. <br><br>Increase for more length. | `test` <br>Press <kbd>T</kbd><kbd title="CtrlKey: 163">RCTRL</kbd> to run | `StrandLengthMode 1` <br>`RSHIFT+LSHIFT_Only 0` <br>`CtrlKey 163 9` <br>`CtrlScanOnlyMode 0`
+`StrandLengthMode:` | <span title="On. Strand length is set to 1. &#13;&#13;Increase for more inputs">`1`</span> | 0 for off. <br><br>Increase for more length. | `test` <br>Press <kbd>T</kbd><kbd title="CtrlKey: 163">RCTRL</kbd> to run | `StrandLengthMode 2` <br>`RSHIFT+LSHIFT_Only 0` <br>`CtrlKey 163 9` <br>`CtrlScanOnlyMode 0`
 `RepeatKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`145`</a></strong> | Press <kbd>RepeatKey</kbd> or <kbd>EQUAL+ESC</kbd> to repeat. <br>145: <kbd>SCROLL_LOCK</kbd> key.
 `PauseKey:` | <strong><a href="https://msdn.microsoft.com/en-us/library/system.windows.forms.keys" title="Key Enumeration">`123`</a></strong> | Press <kbd>F12</kbd> to Pause/Resume. <br>123: <kbd>F12</kbd> key. | | `NoEscapeOrPause: 0`
 `RgbScaleLayout:` | <a title='100%&#13;&#13;Desktop -> Display settings -> Scale and layout -> 100%'>`1.00`</a> | Setting for <span title="R+ESC">`<rgb:>`</span>
-`Frequency:` | <a title="ms">`150`</a> | Input frequency
+`Frequency:` | <a title="ms">`160`</a> | Input frequency
 `Ignore_0-9:` | <span title="true">`1`</span> | Ignore 0-9 input
 `Ignore_A-Z:` | <span title="true">`1`</span> | Ignore A-Z input
 `Ignore_Arrows:` | <span title="true">`1`</span> | Ignore <kbd>LEFT</kbd> <kbd>UP</kbd> <kbd>RIGHT</kbd> <kbd>DOWN</kbd> input
@@ -192,13 +186,9 @@ Setting | Value | Description | db.txt | se.txt
 <a href="#Note">`Kb_Key_Equal: `</a> | <span title="Set">`=`</span> | Set input strand. <br><br>Ignore `Kb_Key` if no value. | `<=>1`
 `StartHidden:` | <span title="false">`0`</span> | Hide dnaspider.exe on start. <br><br>`H+ESC` (toggle)
 `SlightPauseInBetweenConnects:` | <span title="true">`1`</span> | 150ms pause.
-`AutoBs_EscComma:` | <span title="true">`1`</span> | Auto press <kbd>BACKSPACE</kbd> once right after <kbd>COMMA+ESC</kbd> is pressed (`<` or <span title="CloseCtrlMode: 1">`>`</span>).
-`AutoBs_EscEqual:` | <span title="true">`1`</span> | Auto press <kbd>BACKSPACE</kbd> once right after <kbd>EQUAL+ESC</kbd> is pressed (Repeat).
-`AutoBs_EscH:` | <span title="true">`1`</span> | Auto press <kbd>BACKSPACE</kbd> once right after <kbd>H+ESC</kbd> is pressed (Toggle visibility).
 `AutoBs_RepeatKey:` | <span title="false">`0`</span> | If <span title="true">`AutoBs_RepeatKey: 1`</span>, auto press <kbd>BACKSPACE</kbd> once right after <span title="RepeatKey: 145 &#13;Pause_Break"><kbd>RepeatKey</kbd></span> is pressed.
 `CommaSleep:` | `150` | `<,>` 150ms sleep.
 `SeHotReload_CtrlS:` |  <span title="true">`1`</span> | Auto reload se.txt if in se.txt and pressed <kbd>LEFT_CTRL+S</kbd>. <br><br>Note: The window title must read `se.txt - Visual Studio Code` or `se - Visual Studio Code` for <kbd>LEFT_CTRL+S</kbd>. Or use `<se>` option.
-`SeDbClearStrand_CtrlS:` |  <span title="true">`1`</span> | Press <kbd>LCTRL+S</kbd> in se.txt or db.txt to auto clear input strand.
 `Assume:` | <span title="true">`1`</span> | Assume error free code in db.txt.
 `Unicode:` | <span title="true">`1`</span> | If false, output ASCII text only
 `Editor:` | `Visual Studio Code` | Press <kbd>LCTRL+S</kbd> in se.txt or db.txt to push settings. |  | `SeHotReload_CtrlS: 1`<br>`SeDbClearStrand_CtrlS: 1`
